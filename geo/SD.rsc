@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SD
-# Generated: 2026-11-28 20:09 UTC
+# Generated: 2026-11-28 23:18 UTC
 # Source: RIR delegated (5 registries)
 # Countries: SD | Subnets: 34 (was 35, collapsed 1) | IPs: ~1,891,072
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-27, arin=2026-11-28, lacnic=2026-11-27, ripencc=2026-11-27
+# RIR data dates: afrinic=2026-11-27, apnic=2026-11-27, arin=2026-11-28, lacnic=2026-11-27, ripencc=2026-11-28
 #
 /ip firewall address-list
 remove [find where list=GEO_SD and (comment~"^PANEL-TEMP-GEO:")=false]
