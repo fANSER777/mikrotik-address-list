@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BW
-# Generated: 2026-11-28 23:18 UTC
+# Generated: 2026-11-29 17:23 UTC
 # Source: RIR delegated (5 registries)
 # Countries: BW | Subnets: 56 (was 57, collapsed 1) | IPs: ~166,912
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-27, arin=2026-11-28, lacnic=2026-11-27, ripencc=2026-11-28
+# RIR data dates: afrinic=2026-11-27, apnic=2026-11-29, arin=2026-11-29, lacnic=2026-11-27, ripencc=2026-11-28
 #
 /ip firewall address-list
 remove [find where list=GEO_BW and (comment~"^PANEL-TEMP-GEO:")=false]
