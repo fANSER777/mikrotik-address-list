@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — LA
-# Generated: 2026-11-29 17:23 UTC
+# Generated: 2026-11-30 02:52 UTC
 # Source: RIR delegated (5 registries)
 # Countries: LA | Subnets: 62 (was 62, collapsed 0) | IPs: ~98,880
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-29, arin=2026-11-29, lacnic=2026-11-27, ripencc=2026-11-28
+# RIR data dates: afrinic=2026-11-27, apnic=2026-11-29, arin=2026-11-29, lacnic=2026-11-27, ripencc=2026-11-29
 #
 /ip firewall address-list
 remove [find where list=GEO_LA and (comment~"^PANEL-TEMP-GEO:")=false]
