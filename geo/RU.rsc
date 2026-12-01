@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — RU
-# Generated: 2026-11-30 02:52 UTC
+# Generated: 2026-12-01 02:46 UTC
 # Source: RIR delegated (5 registries)
-# Countries: RU | Subnets: 8690 (was 11515, collapsed 2825) | IPs: ~45,279,040
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-29, arin=2026-11-29, lacnic=2026-11-27, ripencc=2026-11-29
+# Countries: RU | Subnets: 8691 (was 11514, collapsed 2823) | IPs: ~45,278,784
+# RIR data dates: afrinic=2026-11-27, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-27, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_RU and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -7807,7 +7807,8 @@ add address=195.62.38.0/23 list=GEO_RU comment=RU
 add address=195.62.48.0/23 list=GEO_RU comment=RU
 add address=195.62.52.0/22 list=GEO_RU comment=RU
 add address=195.62.58.0/23 list=GEO_RU comment=RU
-add address=195.62.60.0/22 list=GEO_RU comment=RU
+add address=195.62.61.0/24 list=GEO_RU comment=RU
+add address=195.62.62.0/23 list=GEO_RU comment=RU
 add address=195.62.70.0/23 list=GEO_RU comment=RU
 add address=195.62.78.0/23 list=GEO_RU comment=RU
 add address=195.62.92.0/23 list=GEO_RU comment=RU

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — KH
-# Generated: 2026-11-30 02:52 UTC
+# Generated: 2026-12-01 02:46 UTC
 # Source: RIR delegated (5 registries)
-# Countries: KH | Subnets: 271 (was 282, collapsed 11) | IPs: ~440,320
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-29, arin=2026-11-29, lacnic=2026-11-27, ripencc=2026-11-29
+# Countries: KH | Subnets: 270 (was 281, collapsed 11) | IPs: ~439,808
+# RIR data dates: afrinic=2026-11-27, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-27, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_KH and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -133,7 +133,6 @@ add address=103.152.194.0/23 list=GEO_KH comment=KH
 add address=103.154.20.0/23 list=GEO_KH comment=KH
 add address=103.157.173.0/24 list=GEO_KH comment=KH
 add address=103.164.52.0/23 list=GEO_KH comment=KH
-add address=103.165.54.0/23 list=GEO_KH comment=KH
 add address=103.166.94.0/24 list=GEO_KH comment=KH
 add address=103.167.188.0/23 list=GEO_KH comment=KH
 add address=103.172.250.0/23 list=GEO_KH comment=KH
