@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SZ
-# Generated: 2026-12-01 02:46 UTC
+# Generated: 2026-12-01 08:47 UTC
 # Source: RIR delegated (5 registries)
-# Countries: SZ | Subnets: 26 (was 26, collapsed 0) | IPs: ~55,040
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-27, ripencc=2026-11-30
+# Countries: SZ | Subnets: 27 (was 27, collapsed 0) | IPs: ~55,296
+# RIR data dates: afrinic=2026-12-01, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-30, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_SZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -17,6 +17,7 @@ add address=102.23.132.0/22 list=GEO_SZ comment=SZ
 add address=102.36.181.0/24 list=GEO_SZ comment=SZ
 add address=102.67.144.0/22 list=GEO_SZ comment=SZ
 add address=102.68.48.0/22 list=GEO_SZ comment=SZ
+add address=102.200.170.0/24 list=GEO_SZ comment=SZ
 add address=102.203.114.0/23 list=GEO_SZ comment=SZ
 add address=102.204.96.0/24 list=GEO_SZ comment=SZ
 add address=102.209.176.0/22 list=GEO_SZ comment=SZ

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AO
-# Generated: 2026-12-01 02:45 UTC
+# Generated: 2026-12-01 08:47 UTC
 # Source: RIR delegated (5 registries)
-# Countries: AO | Subnets: 150 (was 159, collapsed 9) | IPs: ~1,294,080
-# RIR data dates: afrinic=2026-11-27, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-27, ripencc=2026-11-30
+# Countries: AO | Subnets: 152 (was 161, collapsed 9) | IPs: ~1,295,360
+# RIR data dates: afrinic=2026-12-01, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-30, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_AO and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -27,11 +27,13 @@ add address=102.36.224.0/22 list=GEO_AO comment=AO
 add address=102.64.60.0/22 list=GEO_AO comment=AO
 add address=102.130.64.0/21 list=GEO_AO comment=AO
 add address=102.130.192.0/19 list=GEO_AO comment=AO
+add address=102.200.126.0/24 list=GEO_AO comment=AO
 add address=102.200.200.0/22 list=GEO_AO comment=AO
 add address=102.201.52.0/22 list=GEO_AO comment=AO
 add address=102.201.200.0/22 list=GEO_AO comment=AO
 add address=102.201.212.0/22 list=GEO_AO comment=AO
 add address=102.201.216.0/21 list=GEO_AO comment=AO
+add address=102.201.224.0/22 list=GEO_AO comment=AO
 add address=102.202.0.0/22 list=GEO_AO comment=AO
 add address=102.202.4.0/24 list=GEO_AO comment=AO
 add address=102.202.244.0/22 list=GEO_AO comment=AO
