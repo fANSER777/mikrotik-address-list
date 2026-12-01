@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BD
-# Generated: 2026-12-01 14:48 UTC
+# Generated: 2026-12-01 20:56 UTC
 # Source: RIR delegated (5 registries)
-# Countries: BD | Subnets: 2178 (was 2365, collapsed 187) | IPs: ~2,095,936
-# RIR data dates: afrinic=2026-12-01, apnic=2026-11-30, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
+# Countries: BD | Subnets: 2182 (was 2369, collapsed 187) | IPs: ~2,099,008
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_BD and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -103,6 +103,7 @@ add address=45.248.116.0/24 list=GEO_BD comment=BD
 add address=45.248.148.0/22 list=GEO_BD comment=BD
 add address=45.248.152.0/22 list=GEO_BD comment=BD
 add address=45.248.176.0/22 list=GEO_BD comment=BD
+add address=45.249.100.0/22 list=GEO_BD comment=BD
 add address=45.249.104.0/22 list=GEO_BD comment=BD
 add address=45.249.184.0/22 list=GEO_BD comment=BD
 add address=45.250.20.0/22 list=GEO_BD comment=BD
@@ -860,6 +861,7 @@ add address=103.141.76.0/24 list=GEO_BD comment=BD
 add address=103.141.106.0/23 list=GEO_BD comment=BD
 add address=103.141.123.0/24 list=GEO_BD comment=BD
 add address=103.141.132.0/24 list=GEO_BD comment=BD
+add address=103.141.134.0/23 list=GEO_BD comment=BD
 add address=103.141.174.0/23 list=GEO_BD comment=BD
 add address=103.141.200.0/23 list=GEO_BD comment=BD
 add address=103.141.204.0/23 list=GEO_BD comment=BD
@@ -1479,6 +1481,7 @@ add address=103.217.98.0/23 list=GEO_BD comment=BD
 add address=103.217.108.0/22 list=GEO_BD comment=BD
 add address=103.217.112.0/22 list=GEO_BD comment=BD
 add address=103.217.250.0/23 list=GEO_BD comment=BD
+add address=103.218.24.0/22 list=GEO_BD comment=BD
 add address=103.218.120.0/23 list=GEO_BD comment=BD
 add address=103.218.136.0/23 list=GEO_BD comment=BD
 add address=103.218.164.0/24 list=GEO_BD comment=BD
@@ -1717,6 +1720,7 @@ add address=141.229.82.0/23 list=GEO_BD comment=BD
 add address=141.229.90.0/23 list=GEO_BD comment=BD
 add address=141.229.96.0/23 list=GEO_BD comment=BD
 add address=141.229.110.0/23 list=GEO_BD comment=BD
+add address=141.229.120.0/23 list=GEO_BD comment=BD
 add address=144.48.84.0/22 list=GEO_BD comment=BD
 add address=144.48.96.0/22 list=GEO_BD comment=BD
 add address=144.48.108.0/22 list=GEO_BD comment=BD

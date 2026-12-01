@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AU
-# Generated: 2026-12-01 14:48 UTC
+# Generated: 2026-12-01 20:56 UTC
 # Source: RIR delegated (5 registries)
-# Countries: AU | Subnets: 5673 (was 9964, collapsed 4291) | IPs: ~46,020,096
-# RIR data dates: afrinic=2026-12-01, apnic=2026-11-30, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
+# Countries: AU | Subnets: 5674 (was 9962, collapsed 4288) | IPs: ~46,014,464
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_AU and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -49,7 +49,6 @@ add address=23.106.240.0/21 list=GEO_AU comment=AU
 add address=23.142.164.0/24 list=GEO_AU comment=AU
 add address=24.233.128.0/20 list=GEO_AU comment=AU
 add address=27.0.64.0/20 list=GEO_AU comment=AU
-add address=27.0.80.0/21 list=GEO_AU comment=AU
 add address=27.32.0.0/15 list=GEO_AU comment=AU
 add address=27.34.224.0/21 list=GEO_AU comment=AU
 add address=27.50.8.0/22 list=GEO_AU comment=AU
@@ -2597,6 +2596,7 @@ add address=140.253.0.0/16 list=GEO_AU comment=AU
 add address=141.120.0.0/16 list=GEO_AU comment=AU
 add address=141.132.0.0/16 list=GEO_AU comment=AU
 add address=141.168.0.0/16 list=GEO_AU comment=AU
+add address=141.229.118.0/23 list=GEO_AU comment=AU
 add address=141.243.0.0/16 list=GEO_AU comment=AU
 add address=143.92.0.0/19 list=GEO_AU comment=AU
 add address=143.119.0.0/16 list=GEO_AU comment=AU
@@ -2785,7 +2785,9 @@ add address=160.191.226.0/23 list=GEO_AU comment=AU
 add address=160.202.140.0/22 list=GEO_AU comment=AU
 add address=160.206.0.0/16 list=GEO_AU comment=AU
 add address=160.222.64.0/18 list=GEO_AU comment=AU
-add address=160.222.128.0/18 list=GEO_AU comment=AU
+add address=160.222.128.0/19 list=GEO_AU comment=AU
+add address=160.222.160.0/21 list=GEO_AU comment=AU
+add address=160.222.176.0/20 list=GEO_AU comment=AU
 add address=160.222.196.0/22 list=GEO_AU comment=AU
 add address=160.222.200.0/21 list=GEO_AU comment=AU
 add address=160.222.208.0/20 list=GEO_AU comment=AU
@@ -3595,7 +3597,6 @@ add address=202.65.64.0/19 list=GEO_AU comment=AU
 add address=202.66.160.0/22 list=GEO_AU comment=AU
 add address=202.67.64.0/18 list=GEO_AU comment=AU
 add address=202.68.64.0/20 list=GEO_AU comment=AU
-add address=202.68.96.0/21 list=GEO_AU comment=AU
 add address=202.68.112.0/21 list=GEO_AU comment=AU
 add address=202.68.160.0/20 list=GEO_AU comment=AU
 add address=202.69.132.0/22 list=GEO_AU comment=AU
