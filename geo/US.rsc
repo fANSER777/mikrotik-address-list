@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — US
-# Generated: 2026-12-01 08:47 UTC
+# Generated: 2026-12-01 14:48 UTC
 # Source: RIR delegated (5 registries)
-# Countries: US | Subnets: 29824 (was 70624, collapsed 40800) | IPs: ~1,606,282,656
-# RIR data dates: afrinic=2026-12-01, apnic=2026-11-30, arin=2026-11-30, lacnic=2026-11-30, ripencc=2026-11-30
+# Countries: US | Subnets: 29834 (was 70625, collapsed 40791) | IPs: ~1,606,253,728
+# RIR data dates: afrinic=2026-12-01, apnic=2026-11-30, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
 #
 /ip firewall address-list
 remove [find where list=GEO_US and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -3543,7 +3543,8 @@ add address=50.86.0.0/15 list=GEO_US comment=US
 add address=50.88.0.0/14 list=GEO_US comment=US
 add address=50.93.128.0/19 list=GEO_US comment=US
 add address=50.93.176.0/20 list=GEO_US comment=US
-add address=50.93.192.0/18 list=GEO_US comment=US
+add address=50.93.208.0/20 list=GEO_US comment=US
+add address=50.93.224.0/19 list=GEO_US comment=US
 add address=50.94.0.0/15 list=GEO_US comment=US
 add address=50.96.0.0/15 list=GEO_US comment=US
 add address=50.100.0.0/21 list=GEO_US comment=US
@@ -4190,7 +4191,6 @@ add address=64.74.48.0/22 list=GEO_US comment=US
 add address=64.74.52.0/23 list=GEO_US comment=US
 add address=64.74.55.0/24 list=GEO_US comment=US
 add address=64.74.56.0/23 list=GEO_US comment=US
-add address=64.74.59.0/24 list=GEO_US comment=US
 add address=64.74.60.0/22 list=GEO_US comment=US
 add address=64.74.64.0/18 list=GEO_US comment=US
 add address=64.74.128.0/17 list=GEO_US comment=US
@@ -10107,7 +10107,11 @@ add address=138.88.0.0/14 list=GEO_US comment=US
 add address=138.92.0.0/15 list=GEO_US comment=US
 add address=138.95.0.0/16 list=GEO_US comment=US
 add address=138.98.0.0/16 list=GEO_US comment=US
-add address=138.108.0.0/14 list=GEO_US comment=US
+add address=138.108.0.0/15 list=GEO_US comment=US
+add address=138.110.0.0/17 list=GEO_US comment=US
+add address=138.110.128.0/18 list=GEO_US comment=US
+add address=138.110.224.0/19 list=GEO_US comment=US
+add address=138.111.0.0/16 list=GEO_US comment=US
 add address=138.112.0.0/16 list=GEO_US comment=US
 add address=138.114.0.0/15 list=GEO_US comment=US
 add address=138.116.0.0/16 list=GEO_US comment=US
@@ -10781,10 +10785,7 @@ add address=143.203.152.0/21 list=GEO_US comment=US
 add address=143.203.160.0/20 list=GEO_US comment=US
 add address=143.203.176.0/22 list=GEO_US comment=US
 add address=143.203.184.0/21 list=GEO_US comment=US
-add address=143.203.192.0/19 list=GEO_US comment=US
-add address=143.203.224.0/21 list=GEO_US comment=US
-add address=143.203.236.0/22 list=GEO_US comment=US
-add address=143.203.240.0/20 list=GEO_US comment=US
+add address=143.203.192.0/18 list=GEO_US comment=US
 add address=143.204.0.0/16 list=GEO_US comment=US
 add address=143.206.0.0/15 list=GEO_US comment=US
 add address=143.211.0.0/16 list=GEO_US comment=US
@@ -14093,7 +14094,11 @@ add address=168.4.0.0/14 list=GEO_US comment=US
 add address=168.8.0.0/13 list=GEO_US comment=US
 add address=168.16.0.0/12 list=GEO_US comment=US
 add address=168.32.0.0/11 list=GEO_US comment=US
-add address=168.64.0.0/14 list=GEO_US comment=US
+add address=168.64.0.0/16 list=GEO_US comment=US
+add address=168.65.0.0/17 list=GEO_US comment=US
+add address=168.65.128.0/18 list=GEO_US comment=US
+add address=168.65.224.0/19 list=GEO_US comment=US
+add address=168.66.0.0/15 list=GEO_US comment=US
 add address=168.68.0.0/15 list=GEO_US comment=US
 add address=168.71.0.0/16 list=GEO_US comment=US
 add address=168.72.0.0/15 list=GEO_US comment=US
@@ -21557,7 +21562,7 @@ add address=198.133.224.0/23 list=GEO_US comment=US
 add address=198.133.232.0/21 list=GEO_US comment=US
 add address=198.133.240.0/20 list=GEO_US comment=US
 add address=198.134.0.0/20 list=GEO_US comment=US
-add address=198.134.20.0/22 list=GEO_US comment=US
+add address=198.134.16.0/21 list=GEO_US comment=US
 add address=198.134.24.0/22 list=GEO_US comment=US
 add address=198.134.32.0/19 list=GEO_US comment=US
 add address=198.134.64.0/18 list=GEO_US comment=US
@@ -28318,7 +28323,9 @@ add address=209.94.95.0/24 list=GEO_US comment=US
 add address=209.94.96.0/19 list=GEO_US comment=US
 add address=209.94.128.0/18 list=GEO_US comment=US
 add address=209.94.224.0/19 list=GEO_US comment=US
-add address=209.95.0.0/16 list=GEO_US comment=US
+add address=209.95.0.0/17 list=GEO_US comment=US
+add address=209.95.128.0/19 list=GEO_US comment=US
+add address=209.95.192.0/18 list=GEO_US comment=US
 add address=209.96.0.0/16 list=GEO_US comment=US
 add address=209.97.0.0/17 list=GEO_US comment=US
 add address=209.97.128.0/18 list=GEO_US comment=US
@@ -28960,7 +28967,10 @@ add address=216.37.0.0/18 list=GEO_US comment=US
 add address=216.37.64.0/19 list=GEO_US comment=US
 add address=216.37.96.0/20 list=GEO_US comment=US
 add address=216.37.128.0/17 list=GEO_US comment=US
-add address=216.38.0.0/17 list=GEO_US comment=US
+add address=216.38.0.0/18 list=GEO_US comment=US
+add address=216.38.64.0/19 list=GEO_US comment=US
+add address=216.38.104.0/21 list=GEO_US comment=US
+add address=216.38.112.0/20 list=GEO_US comment=US
 add address=216.38.128.0/19 list=GEO_US comment=US
 add address=216.38.160.0/22 list=GEO_US comment=US
 add address=216.38.164.0/23 list=GEO_US comment=US
