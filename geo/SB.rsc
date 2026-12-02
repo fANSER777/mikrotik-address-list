@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SB
-# Generated: 2026-12-02 05:25 UTC
+# Generated: 2026-12-02 20:48 UTC
 # Source: RIR delegated (5 registries)
 # Countries: SB | Subnets: 12 (was 12, collapsed 0) | IPs: ~14,336
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-12-01, ripencc=2026-12-01
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-01
 #
 /ip firewall address-list
 remove [find where list=GEO_SB and (comment~"^PANEL-TEMP-GEO:")=false]

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — JP
-# Generated: 2026-12-02 05:25 UTC
+# Generated: 2026-12-02 20:48 UTC
 # Source: RIR delegated (5 registries)
-# Countries: JP | Subnets: 3211 (was 4810, collapsed 1599) | IPs: ~188,722,496
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-12-01, ripencc=2026-12-01
+# Countries: JP | Subnets: 3210 (was 4809, collapsed 1599) | IPs: ~188,721,472
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-01
 #
 /ip firewall address-list
 remove [find where list=GEO_JP and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -922,7 +922,6 @@ add address=103.212.32.0/22 list=GEO_JP comment=JP
 add address=103.212.76.0/22 list=GEO_JP comment=JP
 add address=103.212.188.0/22 list=GEO_JP comment=JP
 add address=103.213.248.0/22 list=GEO_JP comment=JP
-add address=103.214.72.0/22 list=GEO_JP comment=JP
 add address=103.214.152.0/22 list=GEO_JP comment=JP
 add address=103.214.168.0/23 list=GEO_JP comment=JP
 add address=103.215.56.0/22 list=GEO_JP comment=JP
