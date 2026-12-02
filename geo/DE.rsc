@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — DE
-# Generated: 2026-12-01 20:56 UTC
+# Generated: 2026-12-02 02:57 UTC
 # Source: RIR delegated (5 registries)
-# Countries: DE | Subnets: 8732 (was 11089, collapsed 2357) | IPs: ~126,433,600
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
+# Countries: DE | Subnets: 8738 (was 11092, collapsed 2354) | IPs: ~126,434,368
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-12-01
 #
 /ip firewall address-list
 remove [find where list=GEO_DE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1373,6 +1373,7 @@ add address=80.208.232.0/21 list=GEO_DE comment=DE
 add address=80.208.255.0/24 list=GEO_DE comment=DE
 add address=80.209.192.0/19 list=GEO_DE comment=DE
 add address=80.209.244.0/22 list=GEO_DE comment=DE
+add address=80.224.178.0/23 list=GEO_DE comment=DE
 add address=80.224.218.0/23 list=GEO_DE comment=DE
 add address=80.224.236.0/23 list=GEO_DE comment=DE
 add address=80.224.252.0/24 list=GEO_DE comment=DE
@@ -2530,6 +2531,7 @@ add address=94.79.128.0/18 list=GEO_DE comment=DE
 add address=94.100.64.0/20 list=GEO_DE comment=DE
 add address=94.100.128.0/20 list=GEO_DE comment=DE
 add address=94.100.240.0/20 list=GEO_DE comment=DE
+add address=94.101.2.0/23 list=GEO_DE comment=DE
 add address=94.101.32.0/20 list=GEO_DE comment=DE
 add address=94.101.99.0/24 list=GEO_DE comment=DE
 add address=94.101.112.0/22 list=GEO_DE comment=DE
@@ -2617,7 +2619,9 @@ add address=95.129.48.0/21 list=GEO_DE comment=DE
 add address=95.129.208.0/21 list=GEO_DE comment=DE
 add address=95.130.0.0/22 list=GEO_DE comment=DE
 add address=95.130.16.0/21 list=GEO_DE comment=DE
-add address=95.130.112.0/21 list=GEO_DE comment=DE
+add address=95.130.112.0/23 list=GEO_DE comment=DE
+add address=95.130.114.0/24 list=GEO_DE comment=DE
+add address=95.130.116.0/22 list=GEO_DE comment=DE
 add address=95.130.160.0/21 list=GEO_DE comment=DE
 add address=95.130.248.0/21 list=GEO_DE comment=DE
 add address=95.131.64.0/21 list=GEO_DE comment=DE
@@ -2930,6 +2934,7 @@ add address=134.255.251.0/24 list=GEO_DE comment=DE
 add address=134.255.252.0/22 list=GEO_DE comment=DE
 add address=135.132.144.0/20 list=GEO_DE comment=DE
 add address=135.181.0.0/16 list=GEO_DE comment=DE
+add address=136.148.176.0/24 list=GEO_DE comment=DE
 add address=136.157.0.0/16 list=GEO_DE comment=DE
 add address=136.172.0.0/16 list=GEO_DE comment=DE
 add address=136.199.0.0/16 list=GEO_DE comment=DE
@@ -3179,6 +3184,7 @@ add address=149.249.0.0/16 list=GEO_DE comment=DE
 add address=149.250.0.0/16 list=GEO_DE comment=DE
 add address=150.5.0.0/18 list=GEO_DE comment=DE
 add address=150.237.64.0/23 list=GEO_DE comment=DE
+add address=150.237.112.0/24 list=GEO_DE comment=DE
 add address=150.237.116.0/23 list=GEO_DE comment=DE
 add address=150.251.96.0/20 list=GEO_DE comment=DE
 add address=151.106.0.0/17 list=GEO_DE comment=DE
@@ -5422,7 +5428,7 @@ add address=192.76.123.0/24 list=GEO_DE comment=DE
 add address=192.76.124.0/22 list=GEO_DE comment=DE
 add address=192.76.128.0/22 list=GEO_DE comment=DE
 add address=192.76.132.0/24 list=GEO_DE comment=DE
-add address=192.76.134.0/23 list=GEO_DE comment=DE
+add address=192.76.134.0/24 list=GEO_DE comment=DE
 add address=192.76.136.0/21 list=GEO_DE comment=DE
 add address=192.76.144.0/22 list=GEO_DE comment=DE
 add address=192.76.148.0/24 list=GEO_DE comment=DE
@@ -8185,7 +8191,7 @@ add address=212.3.64.0/19 list=GEO_DE comment=DE
 add address=212.4.160.0/19 list=GEO_DE comment=DE
 add address=212.4.224.0/19 list=GEO_DE comment=DE
 add address=212.5.0.0/19 list=GEO_DE comment=DE
-add address=212.6.40.0/23 list=GEO_DE comment=DE
+add address=212.6.40.0/24 list=GEO_DE comment=DE
 add address=212.6.43.0/24 list=GEO_DE comment=DE
 add address=212.6.64.0/18 list=GEO_DE comment=DE
 add address=212.6.128.0/17 list=GEO_DE comment=DE

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NL
-# Generated: 2026-12-01 20:56 UTC
+# Generated: 2026-12-02 02:57 UTC
 # Source: RIR delegated (5 registries)
-# Countries: NL | Subnets: 5726 (was 6369, collapsed 643) | IPs: ~47,985,696
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-11-30
+# Countries: NL | Subnets: 5726 (was 6370, collapsed 644) | IPs: ~47,985,440
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-01, arin=2026-12-01, lacnic=2026-11-30, ripencc=2026-12-01
 #
 /ip firewall address-list
 remove [find where list=GEO_NL and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -2329,7 +2329,8 @@ add address=145.8.0.0/15 list=GEO_NL comment=NL
 add address=145.10.0.0/16 list=GEO_NL comment=NL
 add address=145.11.48.0/20 list=GEO_NL comment=NL
 add address=145.11.128.0/20 list=GEO_NL comment=NL
-add address=145.11.144.0/22 list=GEO_NL comment=NL
+add address=145.11.145.0/24 list=GEO_NL comment=NL
+add address=145.11.146.0/23 list=GEO_NL comment=NL
 add address=145.11.152.0/21 list=GEO_NL comment=NL
 add address=145.11.192.0/18 list=GEO_NL comment=NL
 add address=145.12.0.0/15 list=GEO_NL comment=NL
@@ -2474,7 +2475,7 @@ add address=150.237.88.0/22 list=GEO_NL comment=NL
 add address=150.237.92.0/23 list=GEO_NL comment=NL
 add address=150.237.94.0/24 list=GEO_NL comment=NL
 add address=150.237.96.0/20 list=GEO_NL comment=NL
-add address=150.237.112.0/22 list=GEO_NL comment=NL
+add address=150.237.113.0/24 list=GEO_NL comment=NL
 add address=150.237.120.0/24 list=GEO_NL comment=NL
 add address=150.251.32.0/21 list=GEO_NL comment=NL
 add address=150.251.44.0/23 list=GEO_NL comment=NL
@@ -2484,7 +2485,6 @@ add address=150.251.52.0/22 list=GEO_NL comment=NL
 add address=150.251.58.0/23 list=GEO_NL comment=NL
 add address=150.251.60.0/22 list=GEO_NL comment=NL
 add address=150.251.129.0/24 list=GEO_NL comment=NL
-add address=150.251.131.0/24 list=GEO_NL comment=NL
 add address=150.251.132.0/22 list=GEO_NL comment=NL
 add address=150.251.136.0/21 list=GEO_NL comment=NL
 add address=150.251.144.0/20 list=GEO_NL comment=NL
@@ -3109,7 +3109,7 @@ add address=185.80.88.0/24 list=GEO_NL comment=NL
 add address=185.80.232.0/22 list=GEO_NL comment=NL
 add address=185.80.244.0/22 list=GEO_NL comment=NL
 add address=185.81.8.0/22 list=GEO_NL comment=NL
-add address=185.82.72.0/22 list=GEO_NL comment=NL
+add address=185.82.72.0/21 list=GEO_NL comment=NL
 add address=185.82.88.0/22 list=GEO_NL comment=NL
 add address=185.82.140.0/22 list=GEO_NL comment=NL
 add address=185.82.152.0/23 list=GEO_NL comment=NL
