@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — RU
-# Generated: 2026-12-02 20:48 UTC
+# Generated: 2026-12-03 03:02 UTC
 # Source: RIR delegated (5 registries)
-# Countries: RU | Subnets: 8693 (was 11517, collapsed 2824) | IPs: ~45,280,576
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-01
+# Countries: RU | Subnets: 8698 (was 11522, collapsed 2824) | IPs: ~45,293,376
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-02
 #
 /ip firewall address-list
 remove [find where list=GEO_RU and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -4383,6 +4383,7 @@ add address=111.88.176.0/21 list=GEO_RU comment=RU
 add address=111.88.192.0/19 list=GEO_RU comment=RU
 add address=111.88.224.0/21 list=GEO_RU comment=RU
 add address=111.88.240.0/20 list=GEO_RU comment=RU
+add address=115.186.6.0/23 list=GEO_RU comment=RU
 add address=128.0.24.0/21 list=GEO_RU comment=RU
 add address=128.0.66.0/23 list=GEO_RU comment=RU
 add address=128.0.80.0/20 list=GEO_RU comment=RU
@@ -4409,6 +4410,9 @@ add address=130.49.164.0/22 list=GEO_RU comment=RU
 add address=130.49.172.0/22 list=GEO_RU comment=RU
 add address=130.49.176.0/20 list=GEO_RU comment=RU
 add address=130.49.192.0/18 list=GEO_RU comment=RU
+add address=130.78.192.0/20 list=GEO_RU comment=RU
+add address=130.78.208.0/21 list=GEO_RU comment=RU
+add address=130.78.248.0/21 list=GEO_RU comment=RU
 add address=130.193.32.0/19 list=GEO_RU comment=RU
 add address=130.193.64.0/21 list=GEO_RU comment=RU
 add address=130.193.73.0/24 list=GEO_RU comment=RU
@@ -4462,6 +4466,7 @@ add address=139.45.224.0/19 list=GEO_RU comment=RU
 add address=139.100.160.0/20 list=GEO_RU comment=RU
 add address=139.100.192.0/18 list=GEO_RU comment=RU
 add address=140.225.112.0/20 list=GEO_RU comment=RU
+add address=140.225.176.0/20 list=GEO_RU comment=RU
 add address=141.0.176.0/21 list=GEO_RU comment=RU
 add address=141.8.128.0/18 list=GEO_RU comment=RU
 add address=141.8.192.0/21 list=GEO_RU comment=RU

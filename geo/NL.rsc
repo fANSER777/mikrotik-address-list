@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NL
-# Generated: 2026-12-02 20:48 UTC
+# Generated: 2026-12-03 03:02 UTC
 # Source: RIR delegated (5 registries)
-# Countries: NL | Subnets: 5726 (was 6370, collapsed 644) | IPs: ~47,985,440
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-01
+# Countries: NL | Subnets: 5728 (was 6372, collapsed 644) | IPs: ~47,989,024
+# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-02
 #
 /ip firewall address-list
 remove [find where list=GEO_NL and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1129,6 +1129,7 @@ add address=80.114.0.0/16 list=GEO_NL comment=NL
 add address=80.115.0.0/17 list=GEO_NL comment=NL
 add address=80.115.128.0/18 list=GEO_NL comment=NL
 add address=80.115.224.0/19 list=GEO_NL comment=NL
+add address=80.173.96.0/20 list=GEO_NL comment=NL
 add address=80.209.252.0/23 list=GEO_NL comment=NL
 add address=80.242.224.0/19 list=GEO_NL comment=NL
 add address=80.244.4.0/24 list=GEO_NL comment=NL
@@ -2331,7 +2332,9 @@ add address=145.11.48.0/20 list=GEO_NL comment=NL
 add address=145.11.128.0/20 list=GEO_NL comment=NL
 add address=145.11.145.0/24 list=GEO_NL comment=NL
 add address=145.11.146.0/23 list=GEO_NL comment=NL
-add address=145.11.152.0/21 list=GEO_NL comment=NL
+add address=145.11.152.0/22 list=GEO_NL comment=NL
+add address=145.11.156.0/24 list=GEO_NL comment=NL
+add address=145.11.158.0/23 list=GEO_NL comment=NL
 add address=145.11.192.0/18 list=GEO_NL comment=NL
 add address=145.12.0.0/15 list=GEO_NL comment=NL
 add address=145.14.0.0/22 list=GEO_NL comment=NL
@@ -2463,7 +2466,6 @@ add address=149.245.223.0/24 list=GEO_NL comment=NL
 add address=149.245.224.0/21 list=GEO_NL comment=NL
 add address=149.245.239.0/24 list=GEO_NL comment=NL
 add address=149.245.246.0/23 list=GEO_NL comment=NL
-add address=149.245.248.0/24 list=GEO_NL comment=NL
 add address=149.245.250.0/23 list=GEO_NL comment=NL
 add address=149.245.254.0/23 list=GEO_NL comment=NL
 add address=150.129.8.0/22 list=GEO_NL comment=NL
