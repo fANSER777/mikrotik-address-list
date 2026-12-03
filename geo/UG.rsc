@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — UG
-# Generated: 2026-12-03 03:02 UTC
+# Generated: 2026-12-03 05:36 UTC
 # Source: RIR delegated (5 registries)
-# Countries: UG | Subnets: 109 (was 112, collapsed 3) | IPs: ~1,426,176
-# RIR data dates: afrinic=2026-12-01, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-01, ripencc=2026-12-02
+# Countries: UG | Subnets: 110 (was 113, collapsed 3) | IPs: ~1,426,432
+# RIR data dates: afrinic=2026-12-03, apnic=2026-12-02, arin=2026-12-02, lacnic=2026-12-02, ripencc=2026-12-02
 #
 /ip firewall address-list
 remove [find where list=GEO_UG and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -29,6 +29,7 @@ add address=102.80.0.0/13 list=GEO_UG comment=UG
 add address=102.134.140.0/22 list=GEO_UG comment=UG
 add address=102.134.144.0/21 list=GEO_UG comment=UG
 add address=102.164.120.0/24 list=GEO_UG comment=UG
+add address=102.200.127.0/24 list=GEO_UG comment=UG
 add address=102.201.60.0/22 list=GEO_UG comment=UG
 add address=102.201.172.0/22 list=GEO_UG comment=UG
 add address=102.201.208.0/23 list=GEO_UG comment=UG
