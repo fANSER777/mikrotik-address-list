@@ -1,13 +1,14 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — UZ
-# Generated: 2026-12-04 17:14 UTC
+# Generated: 2026-12-04 23:24 UTC
 # Source: RIR delegated (5 registries)
-# Countries: UZ | Subnets: 182 (was 227, collapsed 45) | IPs: ~337,408
-# RIR data dates: afrinic=2026-12-04, apnic=2026-12-04, arin=2026-12-04, lacnic=2026-12-03, ripencc=2026-12-03
+# Countries: UZ | Subnets: 184 (was 229, collapsed 45) | IPs: ~338,176
+# RIR data dates: afrinic=2026-12-04, apnic=2026-12-04, arin=2026-12-04, lacnic=2026-12-03, ripencc=2026-12-04
 #
 /ip firewall address-list
 remove [find where list=GEO_UZ and (comment~"^PANEL-TEMP-GEO:")=false]
 add address=5.133.120.0/22 list=GEO_UZ comment=UZ
+add address=31.25.62.0/24 list=GEO_UZ comment=UZ
 add address=31.40.24.0/21 list=GEO_UZ comment=UZ
 add address=31.135.208.0/21 list=GEO_UZ comment=UZ
 add address=37.110.208.0/21 list=GEO_UZ comment=UZ
@@ -100,6 +101,7 @@ add address=130.49.168.0/22 list=GEO_UZ comment=UZ
 add address=130.193.29.0/24 list=GEO_UZ comment=UZ
 add address=139.28.44.0/22 list=GEO_UZ comment=UZ
 add address=141.133.148.0/22 list=GEO_UZ comment=UZ
+add address=141.133.152.0/23 list=GEO_UZ comment=UZ
 add address=144.124.192.0/20 list=GEO_UZ comment=UZ
 add address=157.22.128.0/20 list=GEO_UZ comment=UZ
 add address=157.22.144.0/21 list=GEO_UZ comment=UZ
