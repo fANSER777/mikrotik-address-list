@@ -1,14 +1,16 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CO
-# Generated: 2026-12-03 16:42 UTC
+# Generated: 2026-12-04 03:42 UTC
 # Source: RIR delegated (5 registries)
-# Countries: CO | Subnets: 523 (was 651, collapsed 128) | IPs: ~17,523,712
-# RIR data dates: afrinic=2026-12-03, apnic=2026-12-03, arin=2026-12-03, lacnic=2026-12-02, ripencc=2026-12-02
+# Countries: CO | Subnets: 525 (was 653, collapsed 128) | IPs: ~17,524,224
+# RIR data dates: afrinic=2026-12-03, apnic=2026-12-03, arin=2026-12-03, lacnic=2026-12-03, ripencc=2026-12-03
 #
 /ip firewall address-list
 remove [find where list=GEO_CO and (comment~"^PANEL-TEMP-GEO:")=false]
 add address=2.152.8.0/21 list=GEO_CO comment=CO
 add address=2.152.33.0/24 list=GEO_CO comment=CO
+add address=2.152.44.0/24 list=GEO_CO comment=CO
+add address=2.152.209.0/24 list=GEO_CO comment=CO
 add address=2.152.224.0/20 list=GEO_CO comment=CO
 add address=2.152.240.0/22 list=GEO_CO comment=CO
 add address=2.152.244.0/23 list=GEO_CO comment=CO

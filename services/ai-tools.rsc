@@ -1,8 +1,8 @@
 # AI TOOLS address list — OpenAI + Claude + Grok + Cursor
-# Generated: 2026-12-02 14:27
+# Generated: 2026-12-04 06:43
 # Sources: openai.com/chatgpt-user.json, live OpenAI DNS, docs.claude.com, xAI/Grok and Cursor DNS
 # Note: Google Gemini IPs are included in Google list (/rsc/google.rsc)
-# Subnets: 368 (OpenAI: 367, Claude: 1) | OpenAI DNS /32: 89 | Grok: 6 DNS /32 + 9 FQDN | Cursor: 951 DNS /32 + 15 FQDN
+# Subnets: 367 (OpenAI: 366, Claude: 1) | OpenAI DNS /32: 89 | Grok: 6 DNS /32 + 9 FQDN | Cursor: 951 DNS /32 + 15 FQDN
 # Upstream FQDN wildcard policy: *.x.ai, *.grok.com, grok.x.com, *.cursor.sh, *.gcpp.cursor.sh, *.cursorvm.com, *.*.cursorvm.com, *.cursor-cdn.com, *.cursorapi.com, downloads.cursor.com, cursor.com
 # Disable TLS inspection for these hosts; it can break HTTP/2 streaming
 #
@@ -319,7 +319,6 @@ add address=135.116.136.160/28 list=AI_TOOLS comment=OpenAI
 add address=135.119.98.112/28 list=AI_TOOLS comment=OpenAI
 add address=135.220.73.208/28 list=AI_TOOLS comment=OpenAI
 add address=135.220.73.240/28 list=AI_TOOLS comment=OpenAI
-add address=135.222.99.32/28 list=AI_TOOLS comment=OpenAI
 add address=135.233.181.16/28 list=AI_TOOLS comment=OpenAI
 add address=135.237.131.208/28 list=AI_TOOLS comment=OpenAI
 add address=135.237.133.48/28 list=AI_TOOLS comment=OpenAI
