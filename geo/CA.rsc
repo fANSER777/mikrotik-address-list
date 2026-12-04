@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CA
-# Generated: 2026-12-04 05:41 UTC
+# Generated: 2026-12-04 14:18 UTC
 # Source: RIR delegated (5 registries)
 # Countries: CA | Subnets: 6445 (was 9355, collapsed 2910) | IPs: ~67,476,992
-# RIR data dates: afrinic=2026-12-04, apnic=2026-12-03, arin=2026-12-03, lacnic=2026-12-03, ripencc=2026-12-03
+# RIR data dates: afrinic=2026-12-04, apnic=2026-12-03, arin=2026-12-04, lacnic=2026-12-03, ripencc=2026-12-03
 #
 /ip firewall address-list
 remove [find where list=GEO_CA and (comment~"^PANEL-TEMP-GEO:")=false]
