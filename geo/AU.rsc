@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AU
-# Generated: 2026-12-04 14:18 UTC
+# Generated: 2026-12-04 17:14 UTC
 # Source: RIR delegated (5 registries)
-# Countries: AU | Subnets: 5675 (was 9963, collapsed 4288) | IPs: ~46,015,488
-# RIR data dates: afrinic=2026-12-04, apnic=2026-12-03, arin=2026-12-04, lacnic=2026-12-03, ripencc=2026-12-03
+# Countries: AU | Subnets: 5676 (was 9964, collapsed 4288) | IPs: ~46,015,744
+# RIR data dates: afrinic=2026-12-04, apnic=2026-12-04, arin=2026-12-04, lacnic=2026-12-03, ripencc=2026-12-03
 #
 /ip firewall address-list
 remove [find where list=GEO_AU and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -3173,6 +3173,7 @@ add address=192.101.134.0/24 list=GEO_AU comment=AU
 add address=192.101.254.0/24 list=GEO_AU comment=AU
 add address=192.102.239.0/24 list=GEO_AU comment=AU
 add address=192.102.250.0/23 list=GEO_AU comment=AU
+add address=192.104.40.0/24 list=GEO_AU comment=AU
 add address=192.104.43.0/24 list=GEO_AU comment=AU
 add address=192.104.44.0/23 list=GEO_AU comment=AU
 add address=192.107.9.0/24 list=GEO_AU comment=AU
