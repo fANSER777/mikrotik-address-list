@@ -1,7 +1,7 @@
 # Source data: fresh
-# Source observed at: 2026-12-05T09:14:35.517503+00:00
+# Source observed at: 2026-12-05T09:28:31.349268+00:00
 # Telegram IPv4 address list
-# Generated: 2026-12-05 12:16
+# Generated: 2026-12-05 12:30
 # Source: https://core.telegram.org/resources/cidr.txt
 # Subnets: 9 | IPs: ~11,008
 #
