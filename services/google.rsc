@@ -1,7 +1,7 @@
 # Source data: fresh
-# Source observed at: 2026-12-05T15:31:53.485596+00:00
+# Source observed at: 2026-12-05T18:45:02.166890+00:00
 # Google (YouTube, Search, Gmail, etc.) IPv4 address list
-# Generated: 2026-12-05 18:31
+# Generated: 2026-12-05 21:47
 # Source: https://www.gstatic.com/ipranges/goog.json
 # Subnets: 132 | IPs: ~24,235,776
 #
