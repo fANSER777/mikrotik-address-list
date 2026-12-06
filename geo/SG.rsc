@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SG
-# Generated: 2026-12-06 14:29 UTC
+# Generated: 2026-12-06 16:02 UTC
 # Source: RIR delegated (5 registries)
 # Countries: SG | Subnets: 1764 (was 1912, collapsed 148) | IPs: ~29,485,632
-# RIR data dates: afrinic=2026-12-06, apnic=2026-12-05, arin=2026-12-06, lacnic=2026-12-04, ripencc=2026-12-05
+# RIR data dates: afrinic=2026-12-06, apnic=2026-12-06, arin=2026-12-06, lacnic=2026-12-04, ripencc=2026-12-05
 #
 /ip firewall address-list
 remove [find where list=GEO_SG and (comment~"^PANEL-TEMP-GEO:")=false]
