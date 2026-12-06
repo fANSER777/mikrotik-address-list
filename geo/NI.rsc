@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NI
-# Generated: 2026-12-05 15:31 UTC
+# Generated: 2026-12-06 00:47 UTC
 # Source: RIR delegated (5 registries)
 # Countries: NI | Subnets: 49 (was 53, collapsed 4) | IPs: ~411,136
-# RIR data dates: afrinic=2026-12-05, apnic=2026-12-05, arin=2026-12-05, lacnic=2026-12-04, ripencc=2026-12-04
+# RIR data dates: afrinic=2026-12-05, apnic=2026-12-05, arin=2026-12-05, lacnic=2026-12-04, ripencc=2026-12-05
 #
 /ip firewall address-list
 remove [find where list=GEO_NI and (comment~"^PANEL-TEMP-GEO:")=false]
