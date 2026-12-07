@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — VA
-# Generated: 2026-12-07 03:46 UTC
+# Generated: 2026-12-07 05:54 UTC
 # Source: RIR delegated (5 registries)
 # Countries: VA | Subnets: 4 (was 4, collapsed 0) | IPs: ~10,752
-# RIR data dates: afrinic=2026-12-06, apnic=2026-12-06, arin=2026-12-06, lacnic=2026-12-04, ripencc=2026-12-06
+# RIR data dates: afrinic=2026-12-07, apnic=2026-12-06, arin=2026-12-06, lacnic=2026-12-04, ripencc=2026-12-06
 #
 /ip firewall address-list
 remove [find where list=GEO_VA and (comment~"^PANEL-TEMP-GEO:")=false]
