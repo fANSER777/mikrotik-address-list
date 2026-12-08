@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AE
-# Generated: 2026-12-07 05:53 UTC
+# Generated: 2026-12-08 05:52 UTC
 # Source: RIR delegated (5 registries)
-# Countries: AE | Subnets: 1231 (was 1316, collapsed 85) | IPs: ~7,280,896
-# RIR data dates: afrinic=2026-12-07, apnic=2026-12-06, arin=2026-12-06, lacnic=2026-12-04, ripencc=2026-12-06
+# Countries: AE | Subnets: 1232 (was 1317, collapsed 85) | IPs: ~7,281,920
+# RIR data dates: afrinic=2026-12-08, apnic=2026-12-07, arin=2026-12-07, lacnic=2026-12-07, ripencc=2026-12-07
 #
 /ip firewall address-list
 remove [find where list=GEO_AE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -509,6 +509,7 @@ add address=91.246.41.0/24 list=GEO_AE comment=AE
 add address=92.62.119.0/24 list=GEO_AE comment=AE
 add address=92.63.176.0/21 list=GEO_AE comment=AE
 add address=92.63.188.0/22 list=GEO_AE comment=AE
+add address=92.63.224.0/22 list=GEO_AE comment=AE
 add address=92.96.0.0/14 list=GEO_AE comment=AE
 add address=92.114.32.0/24 list=GEO_AE comment=AE
 add address=92.114.54.0/24 list=GEO_AE comment=AE
