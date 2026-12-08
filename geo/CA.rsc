@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CA
-# Generated: 2026-12-08 05:52 UTC
+# Generated: 2026-12-08 19:38 UTC
 # Source: RIR delegated (5 registries)
-# Countries: CA | Subnets: 6445 (was 9355, collapsed 2910) | IPs: ~67,478,784
-# RIR data dates: afrinic=2026-12-08, apnic=2026-12-07, arin=2026-12-07, lacnic=2026-12-07, ripencc=2026-12-07
+# Countries: CA | Subnets: 6442 (was 9351, collapsed 2909) | IPs: ~67,475,200
+# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-07, ripencc=2026-12-07
 #
 /ip firewall address-list
 remove [find where list=GEO_CA and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -57,7 +57,6 @@ add address=23.132.28.0/24 list=GEO_CA comment=CA
 add address=23.132.108.0/24 list=GEO_CA comment=CA
 add address=23.132.148.0/24 list=GEO_CA comment=CA
 add address=23.132.176.0/24 list=GEO_CA comment=CA
-add address=23.132.192.0/23 list=GEO_CA comment=CA
 add address=23.132.200.0/24 list=GEO_CA comment=CA
 add address=23.132.248.0/24 list=GEO_CA comment=CA
 add address=23.133.40.0/24 list=GEO_CA comment=CA
@@ -116,7 +115,6 @@ add address=23.142.228.0/24 list=GEO_CA comment=CA
 add address=23.142.232.0/24 list=GEO_CA comment=CA
 add address=23.143.20.0/24 list=GEO_CA comment=CA
 add address=23.143.56.0/24 list=GEO_CA comment=CA
-add address=23.143.60.0/24 list=GEO_CA comment=CA
 add address=23.143.80.0/24 list=GEO_CA comment=CA
 add address=23.143.108.0/24 list=GEO_CA comment=CA
 add address=23.143.112.0/24 list=GEO_CA comment=CA
@@ -1474,7 +1472,6 @@ add address=104.143.8.0/24 list=GEO_CA comment=CA
 add address=104.151.128.0/21 list=GEO_CA comment=CA
 add address=104.152.28.0/22 list=GEO_CA comment=CA
 add address=104.152.120.0/22 list=GEO_CA comment=CA
-add address=104.152.152.0/22 list=GEO_CA comment=CA
 add address=104.152.160.0/21 list=GEO_CA comment=CA
 add address=104.152.168.0/22 list=GEO_CA comment=CA
 add address=104.152.208.0/22 list=GEO_CA comment=CA
@@ -1870,7 +1867,7 @@ add address=139.64.144.0/22 list=GEO_CA comment=CA
 add address=139.64.208.0/21 list=GEO_CA comment=CA
 add address=139.64.216.0/23 list=GEO_CA comment=CA
 add address=139.64.224.0/22 list=GEO_CA comment=CA
-add address=139.64.240.0/21 list=GEO_CA comment=CA
+add address=139.64.240.0/22 list=GEO_CA comment=CA
 add address=139.99.0.0/16 list=GEO_CA comment=CA
 add address=139.103.0.0/16 list=GEO_CA comment=CA
 add address=139.142.0.0/16 list=GEO_CA comment=CA
@@ -2276,7 +2273,6 @@ add address=158.51.112.0/23 list=GEO_CA comment=CA
 add address=158.51.120.0/22 list=GEO_CA comment=CA
 add address=158.51.210.0/23 list=GEO_CA comment=CA
 add address=158.51.216.0/21 list=GEO_CA comment=CA
-add address=158.51.228.0/22 list=GEO_CA comment=CA
 add address=158.51.236.0/22 list=GEO_CA comment=CA
 add address=158.51.244.0/22 list=GEO_CA comment=CA
 add address=158.69.0.0/16 list=GEO_CA comment=CA
@@ -2804,6 +2800,7 @@ add address=174.142.0.0/16 list=GEO_CA comment=CA
 add address=176.10.90.0/24 list=GEO_CA comment=CA
 add address=176.67.248.0/21 list=GEO_CA comment=CA
 add address=176.116.152.0/21 list=GEO_CA comment=CA
+add address=176.120.20.0/24 list=GEO_CA comment=CA
 add address=176.122.128.0/18 list=GEO_CA comment=CA
 add address=178.157.48.0/20 list=GEO_CA comment=CA
 add address=179.66.0.0/17 list=GEO_CA comment=CA
