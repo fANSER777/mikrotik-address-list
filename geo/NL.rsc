@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NL
-# Generated: 2026-12-08 19:38 UTC
+# Generated: 2026-12-09 04:09 UTC
 # Source: RIR delegated (5 registries)
-# Countries: NL | Subnets: 5731 (was 6374, collapsed 643) | IPs: ~47,987,232
-# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-07, ripencc=2026-12-07
+# Countries: NL | Subnets: 5797 (was 6455, collapsed 658) | IPs: ~48,037,408
+# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-08, ripencc=2026-12-08
 #
 /ip firewall address-list
 remove [find where list=GEO_NL and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -170,6 +170,7 @@ add address=31.217.248.0/24 list=GEO_NL comment=NL
 add address=31.220.24.0/22 list=GEO_NL comment=NL
 add address=31.222.208.0/21 list=GEO_NL comment=NL
 add address=31.222.216.0/22 list=GEO_NL comment=NL
+add address=31.222.238.0/24 list=GEO_NL comment=NL
 add address=31.222.252.0/24 list=GEO_NL comment=NL
 add address=31.223.160.0/20 list=GEO_NL comment=NL
 add address=37.0.8.0/21 list=GEO_NL comment=NL
@@ -266,6 +267,7 @@ add address=37.218.240.0/21 list=GEO_NL comment=NL
 add address=37.220.32.0/21 list=GEO_NL comment=NL
 add address=37.220.144.0/21 list=GEO_NL comment=NL
 add address=37.220.168.0/21 list=GEO_NL comment=NL
+add address=37.221.124.0/22 list=GEO_NL comment=NL
 add address=37.230.96.0/21 list=GEO_NL comment=NL
 add address=37.230.128.0/21 list=GEO_NL comment=NL
 add address=37.230.136.0/23 list=GEO_NL comment=NL
@@ -356,6 +358,7 @@ add address=45.66.96.0/22 list=GEO_NL comment=NL
 add address=45.66.112.0/22 list=GEO_NL comment=NL
 add address=45.67.96.0/22 list=GEO_NL comment=NL
 add address=45.67.104.0/21 list=GEO_NL comment=NL
+add address=45.67.228.0/22 list=GEO_NL comment=NL
 add address=45.80.36.0/22 list=GEO_NL comment=NL
 add address=45.80.100.0/22 list=GEO_NL comment=NL
 add address=45.80.156.0/22 list=GEO_NL comment=NL
@@ -468,6 +471,7 @@ add address=45.94.188.0/22 list=GEO_NL comment=NL
 add address=45.94.196.0/22 list=GEO_NL comment=NL
 add address=45.94.200.0/21 list=GEO_NL comment=NL
 add address=45.94.220.0/22 list=GEO_NL comment=NL
+add address=45.95.11.0/24 list=GEO_NL comment=NL
 add address=45.95.40.0/22 list=GEO_NL comment=NL
 add address=45.95.68.0/22 list=GEO_NL comment=NL
 add address=45.95.144.0/22 list=GEO_NL comment=NL
@@ -481,6 +485,7 @@ add address=45.113.236.0/23 list=GEO_NL comment=NL
 add address=45.115.108.0/22 list=GEO_NL comment=NL
 add address=45.116.104.0/22 list=GEO_NL comment=NL
 add address=45.116.184.0/22 list=GEO_NL comment=NL
+add address=45.120.176.0/22 list=GEO_NL comment=NL
 add address=45.123.40.0/22 list=GEO_NL comment=NL
 add address=45.128.0.0/22 list=GEO_NL comment=NL
 add address=45.128.64.0/22 list=GEO_NL comment=NL
@@ -843,6 +848,7 @@ add address=46.255.104.0/21 list=GEO_NL comment=NL
 add address=51.163.160.0/19 list=GEO_NL comment=NL
 add address=51.163.192.0/18 list=GEO_NL comment=NL
 add address=62.3.5.0/24 list=GEO_NL comment=NL
+add address=62.3.12.0/24 list=GEO_NL comment=NL
 add address=62.3.19.0/24 list=GEO_NL comment=NL
 add address=62.3.22.0/24 list=GEO_NL comment=NL
 add address=62.3.37.0/24 list=GEO_NL comment=NL
@@ -1009,6 +1015,7 @@ add address=68.67.120.0/24 list=GEO_NL comment=NL
 add address=69.5.189.0/24 list=GEO_NL comment=NL
 add address=69.48.159.0/24 list=GEO_NL comment=NL
 add address=69.161.192.0/21 list=GEO_NL comment=NL
+add address=74.119.192.0/22 list=GEO_NL comment=NL
 add address=74.209.165.0/24 list=GEO_NL comment=NL
 add address=77.60.0.0/14 list=GEO_NL comment=NL
 add address=77.72.82.0/24 list=GEO_NL comment=NL
@@ -1021,6 +1028,7 @@ add address=77.74.48.0/21 list=GEO_NL comment=NL
 add address=77.74.124.0/22 list=GEO_NL comment=NL
 add address=77.75.48.0/22 list=GEO_NL comment=NL
 add address=77.75.229.0/24 list=GEO_NL comment=NL
+add address=77.75.230.0/24 list=GEO_NL comment=NL
 add address=77.81.0.0/24 list=GEO_NL comment=NL
 add address=77.81.3.0/24 list=GEO_NL comment=NL
 add address=77.83.160.0/22 list=GEO_NL comment=NL
@@ -1097,6 +1105,7 @@ add address=80.67.64.0/19 list=GEO_NL comment=NL
 add address=80.68.155.0/24 list=GEO_NL comment=NL
 add address=80.69.64.0/19 list=GEO_NL comment=NL
 add address=80.71.151.0/24 list=GEO_NL comment=NL
+add address=80.71.157.0/24 list=GEO_NL comment=NL
 add address=80.73.128.0/22 list=GEO_NL comment=NL
 add address=80.73.132.0/23 list=GEO_NL comment=NL
 add address=80.73.136.0/21 list=GEO_NL comment=NL
@@ -1119,6 +1128,8 @@ add address=80.85.160.0/20 list=GEO_NL comment=NL
 add address=80.89.224.0/20 list=GEO_NL comment=NL
 add address=80.91.219.0/24 list=GEO_NL comment=NL
 add address=80.92.144.0/20 list=GEO_NL comment=NL
+add address=80.92.204.0/23 list=GEO_NL comment=NL
+add address=80.92.206.0/24 list=GEO_NL comment=NL
 add address=80.94.64.0/20 list=GEO_NL comment=NL
 add address=80.94.88.0/22 list=GEO_NL comment=NL
 add address=80.95.160.0/20 list=GEO_NL comment=NL
@@ -1282,6 +1293,7 @@ add address=84.244.128.0/18 list=GEO_NL comment=NL
 add address=84.245.0.0/18 list=GEO_NL comment=NL
 add address=84.246.0.0/18 list=GEO_NL comment=NL
 add address=84.246.83.0/24 list=GEO_NL comment=NL
+add address=84.246.85.0/24 list=GEO_NL comment=NL
 add address=84.247.8.0/21 list=GEO_NL comment=NL
 add address=84.247.24.0/22 list=GEO_NL comment=NL
 add address=84.247.44.0/23 list=GEO_NL comment=NL
@@ -1346,6 +1358,7 @@ add address=86.80.0.0/13 list=GEO_NL comment=NL
 add address=86.88.0.0/15 list=GEO_NL comment=NL
 add address=86.90.0.0/16 list=GEO_NL comment=NL
 add address=86.92.0.0/14 list=GEO_NL comment=NL
+add address=86.104.72.0/22 list=GEO_NL comment=NL
 add address=86.104.127.0/24 list=GEO_NL comment=NL
 add address=86.104.134.0/24 list=GEO_NL comment=NL
 add address=86.105.24.0/24 list=GEO_NL comment=NL
@@ -1541,6 +1554,7 @@ add address=89.219.162.0/24 list=GEO_NL comment=NL
 add address=89.219.168.0/24 list=GEO_NL comment=NL
 add address=89.220.0.0/16 list=GEO_NL comment=NL
 add address=89.221.176.0/20 list=GEO_NL comment=NL
+add address=89.221.224.0/23 list=GEO_NL comment=NL
 add address=89.248.64.0/23 list=GEO_NL comment=NL
 add address=89.248.128.0/20 list=GEO_NL comment=NL
 add address=89.248.160.0/20 list=GEO_NL comment=NL
@@ -1560,6 +1574,8 @@ add address=91.108.191.0/24 list=GEO_NL comment=NL
 add address=91.123.0.0/20 list=GEO_NL comment=NL
 add address=91.123.240.0/20 list=GEO_NL comment=NL
 add address=91.132.40.0/22 list=GEO_NL comment=NL
+add address=91.132.132.0/22 list=GEO_NL comment=NL
+add address=91.132.140.0/22 list=GEO_NL comment=NL
 add address=91.132.225.0/24 list=GEO_NL comment=NL
 add address=91.132.240.0/22 list=GEO_NL comment=NL
 add address=91.141.128.0/17 list=GEO_NL comment=NL
@@ -1583,6 +1599,7 @@ add address=91.194.0.0/23 list=GEO_NL comment=NL
 add address=91.194.8.0/23 list=GEO_NL comment=NL
 add address=91.194.14.0/23 list=GEO_NL comment=NL
 add address=91.194.136.0/23 list=GEO_NL comment=NL
+add address=91.194.160.0/23 list=GEO_NL comment=NL
 add address=91.194.192.0/22 list=GEO_NL comment=NL
 add address=91.194.218.0/23 list=GEO_NL comment=NL
 add address=91.194.224.0/23 list=GEO_NL comment=NL
@@ -1784,6 +1801,8 @@ add address=91.224.122.0/23 list=GEO_NL comment=NL
 add address=91.224.141.0/24 list=GEO_NL comment=NL
 add address=91.224.242.0/23 list=GEO_NL comment=NL
 add address=91.224.248.0/23 list=GEO_NL comment=NL
+add address=91.225.217.0/24 list=GEO_NL comment=NL
+add address=91.225.218.0/23 list=GEO_NL comment=NL
 add address=91.226.32.0/23 list=GEO_NL comment=NL
 add address=91.226.168.0/23 list=GEO_NL comment=NL
 add address=91.226.227.0/24 list=GEO_NL comment=NL
@@ -1791,6 +1810,7 @@ add address=91.227.75.0/24 list=GEO_NL comment=NL
 add address=91.227.179.0/24 list=GEO_NL comment=NL
 add address=91.227.192.0/24 list=GEO_NL comment=NL
 add address=91.227.229.0/24 list=GEO_NL comment=NL
+add address=91.228.10.0/24 list=GEO_NL comment=NL
 add address=91.228.56.0/24 list=GEO_NL comment=NL
 add address=91.228.151.0/24 list=GEO_NL comment=NL
 add address=91.228.231.0/24 list=GEO_NL comment=NL
@@ -1863,6 +1883,7 @@ add address=91.241.6.0/23 list=GEO_NL comment=NL
 add address=91.241.29.0/24 list=GEO_NL comment=NL
 add address=91.242.160.0/24 list=GEO_NL comment=NL
 add address=91.242.223.0/24 list=GEO_NL comment=NL
+add address=91.242.229.0/24 list=GEO_NL comment=NL
 add address=91.242.233.0/24 list=GEO_NL comment=NL
 add address=91.242.242.0/24 list=GEO_NL comment=NL
 add address=91.242.244.0/23 list=GEO_NL comment=NL
@@ -2011,6 +2032,12 @@ add address=94.126.64.0/21 list=GEO_NL comment=NL
 add address=94.127.72.0/21 list=GEO_NL comment=NL
 add address=94.127.96.0/21 list=GEO_NL comment=NL
 add address=94.127.112.0/21 list=GEO_NL comment=NL
+add address=94.131.2.0/23 list=GEO_NL comment=NL
+add address=94.131.8.0/21 list=GEO_NL comment=NL
+add address=94.131.20.0/24 list=GEO_NL comment=NL
+add address=94.131.96.0/20 list=GEO_NL comment=NL
+add address=94.131.112.0/21 list=GEO_NL comment=NL
+add address=94.131.120.0/22 list=GEO_NL comment=NL
 add address=94.131.192.0/19 list=GEO_NL comment=NL
 add address=94.139.62.0/23 list=GEO_NL comment=NL
 add address=94.141.96.0/22 list=GEO_NL comment=NL
@@ -2046,6 +2073,7 @@ add address=94.229.48.0/20 list=GEO_NL comment=NL
 add address=94.231.213.0/24 list=GEO_NL comment=NL
 add address=94.231.240.0/20 list=GEO_NL comment=NL
 add address=94.232.160.0/21 list=GEO_NL comment=NL
+add address=94.232.244.0/22 list=GEO_NL comment=NL
 add address=94.247.0.0/21 list=GEO_NL comment=NL
 add address=94.247.72.0/21 list=GEO_NL comment=NL
 add address=94.247.136.0/24 list=GEO_NL comment=NL
@@ -2082,6 +2110,7 @@ add address=95.214.156.0/22 list=GEO_NL comment=NL
 add address=95.215.184.0/21 list=GEO_NL comment=NL
 add address=95.215.204.0/22 list=GEO_NL comment=NL
 add address=103.7.54.0/23 list=GEO_NL comment=NL
+add address=103.35.188.0/22 list=GEO_NL comment=NL
 add address=103.55.100.0/22 list=GEO_NL comment=NL
 add address=103.56.172.0/24 list=GEO_NL comment=NL
 add address=103.57.40.0/22 list=GEO_NL comment=NL
@@ -2091,7 +2120,9 @@ add address=103.75.36.0/22 list=GEO_NL comment=NL
 add address=103.101.215.0/24 list=GEO_NL comment=NL
 add address=103.104.60.0/22 list=GEO_NL comment=NL
 add address=103.104.244.0/22 list=GEO_NL comment=NL
+add address=103.106.0.0/22 list=GEO_NL comment=NL
 add address=103.107.17.0/24 list=GEO_NL comment=NL
+add address=103.113.68.0/22 list=GEO_NL comment=NL
 add address=103.125.76.0/22 list=GEO_NL comment=NL
 add address=103.138.78.0/23 list=GEO_NL comment=NL
 add address=103.147.153.0/24 list=GEO_NL comment=NL
@@ -2109,6 +2140,7 @@ add address=103.213.212.0/22 list=GEO_NL comment=NL
 add address=103.214.4.0/22 list=GEO_NL comment=NL
 add address=103.219.152.0/22 list=GEO_NL comment=NL
 add address=103.229.81.0/24 list=GEO_NL comment=NL
+add address=103.231.72.0/22 list=GEO_NL comment=NL
 add address=103.232.44.0/22 list=GEO_NL comment=NL
 add address=103.246.144.0/22 list=GEO_NL comment=NL
 add address=103.248.249.0/24 list=GEO_NL comment=NL
@@ -2329,7 +2361,10 @@ add address=145.4.0.0/14 list=GEO_NL comment=NL
 add address=145.8.0.0/15 list=GEO_NL comment=NL
 add address=145.10.0.0/16 list=GEO_NL comment=NL
 add address=145.11.48.0/20 list=GEO_NL comment=NL
-add address=145.11.128.0/20 list=GEO_NL comment=NL
+add address=145.11.128.0/21 list=GEO_NL comment=NL
+add address=145.11.137.0/24 list=GEO_NL comment=NL
+add address=145.11.138.0/23 list=GEO_NL comment=NL
+add address=145.11.140.0/22 list=GEO_NL comment=NL
 add address=145.11.145.0/24 list=GEO_NL comment=NL
 add address=145.11.146.0/23 list=GEO_NL comment=NL
 add address=145.11.152.0/22 list=GEO_NL comment=NL
@@ -2402,6 +2437,8 @@ add address=146.19.46.0/24 list=GEO_NL comment=NL
 add address=146.19.48.0/24 list=GEO_NL comment=NL
 add address=146.19.66.0/23 list=GEO_NL comment=NL
 add address=146.19.69.0/24 list=GEO_NL comment=NL
+add address=146.19.75.0/24 list=GEO_NL comment=NL
+add address=146.19.80.0/24 list=GEO_NL comment=NL
 add address=146.19.97.0/24 list=GEO_NL comment=NL
 add address=146.19.103.0/24 list=GEO_NL comment=NL
 add address=146.19.105.0/24 list=GEO_NL comment=NL
@@ -2419,6 +2456,7 @@ add address=146.19.158.0/23 list=GEO_NL comment=NL
 add address=146.19.160.0/24 list=GEO_NL comment=NL
 add address=146.19.162.0/24 list=GEO_NL comment=NL
 add address=146.19.165.0/24 list=GEO_NL comment=NL
+add address=146.19.170.0/24 list=GEO_NL comment=NL
 add address=146.19.172.0/24 list=GEO_NL comment=NL
 add address=146.19.177.0/24 list=GEO_NL comment=NL
 add address=146.19.182.0/24 list=GEO_NL comment=NL
@@ -2456,6 +2494,7 @@ add address=149.59.0.0/16 list=GEO_NL comment=NL
 add address=149.126.10.0/23 list=GEO_NL comment=NL
 add address=149.143.0.0/17 list=GEO_NL comment=NL
 add address=149.146.0.0/16 list=GEO_NL comment=NL
+add address=149.154.184.0/22 list=GEO_NL comment=NL
 add address=149.210.128.0/17 list=GEO_NL comment=NL
 add address=149.245.0.0/17 list=GEO_NL comment=NL
 add address=149.245.129.0/24 list=GEO_NL comment=NL
@@ -2653,11 +2692,14 @@ add address=176.118.194.0/24 list=GEO_NL comment=NL
 add address=176.119.128.0/22 list=GEO_NL comment=NL
 add address=176.119.211.0/24 list=GEO_NL comment=NL
 add address=176.119.215.0/24 list=GEO_NL comment=NL
+add address=176.120.64.0/22 list=GEO_NL comment=NL
+add address=176.120.72.0/22 list=GEO_NL comment=NL
 add address=176.124.71.0/24 list=GEO_NL comment=NL
 add address=176.124.253.0/24 list=GEO_NL comment=NL
 add address=176.124.254.0/23 list=GEO_NL comment=NL
 add address=176.126.100.0/24 list=GEO_NL comment=NL
 add address=176.126.108.0/24 list=GEO_NL comment=NL
+add address=176.126.113.0/24 list=GEO_NL comment=NL
 add address=176.126.119.0/24 list=GEO_NL comment=NL
 add address=176.126.124.0/23 list=GEO_NL comment=NL
 add address=176.126.126.0/24 list=GEO_NL comment=NL
@@ -2680,7 +2722,7 @@ add address=178.22.29.0/24 list=GEO_NL comment=NL
 add address=178.22.56.0/21 list=GEO_NL comment=NL
 add address=178.22.80.0/21 list=GEO_NL comment=NL
 add address=178.22.232.0/21 list=GEO_NL comment=NL
-add address=178.23.191.0/24 list=GEO_NL comment=NL
+add address=178.23.190.0/23 list=GEO_NL comment=NL
 add address=178.84.0.0/15 list=GEO_NL comment=NL
 add address=178.132.0.0/21 list=GEO_NL comment=NL
 add address=178.132.208.0/21 list=GEO_NL comment=NL
@@ -2980,6 +3022,7 @@ add address=185.52.224.0/22 list=GEO_NL comment=NL
 add address=185.52.236.0/22 list=GEO_NL comment=NL
 add address=185.53.8.0/22 list=GEO_NL comment=NL
 add address=185.53.16.0/22 list=GEO_NL comment=NL
+add address=185.53.46.0/24 list=GEO_NL comment=NL
 add address=185.53.48.0/22 list=GEO_NL comment=NL
 add address=185.53.160.0/22 list=GEO_NL comment=NL
 add address=185.53.236.0/22 list=GEO_NL comment=NL
@@ -3040,6 +3083,7 @@ add address=185.64.120.0/22 list=GEO_NL comment=NL
 add address=185.64.192.0/22 list=GEO_NL comment=NL
 add address=185.65.52.0/22 list=GEO_NL comment=NL
 add address=185.65.70.0/24 list=GEO_NL comment=NL
+add address=185.65.105.0/24 list=GEO_NL comment=NL
 add address=185.65.124.0/22 list=GEO_NL comment=NL
 add address=185.65.212.0/22 list=GEO_NL comment=NL
 add address=185.66.80.0/22 list=GEO_NL comment=NL
@@ -3062,6 +3106,7 @@ add address=185.68.160.0/22 list=GEO_NL comment=NL
 add address=185.68.172.0/22 list=GEO_NL comment=NL
 add address=185.68.180.0/22 list=GEO_NL comment=NL
 add address=185.68.196.0/22 list=GEO_NL comment=NL
+add address=185.69.16.0/22 list=GEO_NL comment=NL
 add address=185.69.32.0/22 list=GEO_NL comment=NL
 add address=185.69.60.0/22 list=GEO_NL comment=NL
 add address=185.69.100.0/22 list=GEO_NL comment=NL
@@ -3300,6 +3345,7 @@ add address=185.119.28.0/22 list=GEO_NL comment=NL
 add address=185.119.88.0/22 list=GEO_NL comment=NL
 add address=185.119.188.0/22 list=GEO_NL comment=NL
 add address=185.119.192.0/22 list=GEO_NL comment=NL
+add address=185.119.196.0/24 list=GEO_NL comment=NL
 add address=185.120.116.0/22 list=GEO_NL comment=NL
 add address=185.121.8.0/22 list=GEO_NL comment=NL
 add address=185.121.92.0/22 list=GEO_NL comment=NL
@@ -3364,7 +3410,7 @@ add address=185.137.200.0/22 list=GEO_NL comment=NL
 add address=185.137.208.0/22 list=GEO_NL comment=NL
 add address=185.138.56.0/22 list=GEO_NL comment=NL
 add address=185.138.80.0/22 list=GEO_NL comment=NL
-add address=185.138.165.0/24 list=GEO_NL comment=NL
+add address=185.138.164.0/23 list=GEO_NL comment=NL
 add address=185.138.166.0/24 list=GEO_NL comment=NL
 add address=185.138.208.0/22 list=GEO_NL comment=NL
 add address=185.138.240.0/22 list=GEO_NL comment=NL
@@ -3674,6 +3720,7 @@ add address=185.215.40.0/22 list=GEO_NL comment=NL
 add address=185.215.96.0/22 list=GEO_NL comment=NL
 add address=185.215.252.0/22 list=GEO_NL comment=NL
 add address=185.216.0.0/22 list=GEO_NL comment=NL
+add address=185.216.13.0/24 list=GEO_NL comment=NL
 add address=185.216.140.0/22 list=GEO_NL comment=NL
 add address=185.216.160.0/22 list=GEO_NL comment=NL
 add address=185.217.32.0/22 list=GEO_NL comment=NL
@@ -3682,7 +3729,7 @@ add address=185.217.92.0/22 list=GEO_NL comment=NL
 add address=185.217.116.0/22 list=GEO_NL comment=NL
 add address=185.217.160.0/22 list=GEO_NL comment=NL
 add address=185.217.208.0/22 list=GEO_NL comment=NL
-add address=185.218.2.0/24 list=GEO_NL comment=NL
+add address=185.218.2.0/23 list=GEO_NL comment=NL
 add address=185.218.72.0/22 list=GEO_NL comment=NL
 add address=185.218.164.0/22 list=GEO_NL comment=NL
 add address=185.218.186.0/24 list=GEO_NL comment=NL
@@ -3776,6 +3823,8 @@ add address=185.233.212.0/22 list=GEO_NL comment=NL
 add address=185.233.216.0/24 list=GEO_NL comment=NL
 add address=185.234.13.0/24 list=GEO_NL comment=NL
 add address=185.234.15.0/24 list=GEO_NL comment=NL
+add address=185.234.56.0/22 list=GEO_NL comment=NL
+add address=185.234.64.0/22 list=GEO_NL comment=NL
 add address=185.234.96.0/22 list=GEO_NL comment=NL
 add address=185.234.152.0/22 list=GEO_NL comment=NL
 add address=185.234.217.0/24 list=GEO_NL comment=NL
@@ -3787,11 +3836,14 @@ add address=185.235.216.0/22 list=GEO_NL comment=NL
 add address=185.235.224.0/23 list=GEO_NL comment=NL
 add address=185.235.227.0/24 list=GEO_NL comment=NL
 add address=185.235.228.0/24 list=GEO_NL comment=NL
+add address=185.235.240.0/22 list=GEO_NL comment=NL
 add address=185.236.4.0/22 list=GEO_NL comment=NL
 add address=185.236.16.0/22 list=GEO_NL comment=NL
 add address=185.236.176.0/22 list=GEO_NL comment=NL
+add address=185.236.232.0/22 list=GEO_NL comment=NL
 add address=185.237.104.0/22 list=GEO_NL comment=NL
 add address=185.237.165.0/24 list=GEO_NL comment=NL
+add address=185.237.220.0/22 list=GEO_NL comment=NL
 add address=185.238.8.0/22 list=GEO_NL comment=NL
 add address=185.238.52.0/22 list=GEO_NL comment=NL
 add address=185.238.108.0/22 list=GEO_NL comment=NL
@@ -3818,6 +3870,7 @@ add address=185.241.208.0/21 list=GEO_NL comment=NL
 add address=185.242.0.0/22 list=GEO_NL comment=NL
 add address=185.242.52.0/22 list=GEO_NL comment=NL
 add address=185.242.64.0/22 list=GEO_NL comment=NL
+add address=185.242.84.0/22 list=GEO_NL comment=NL
 add address=185.242.164.0/22 list=GEO_NL comment=NL
 add address=185.242.220.0/22 list=GEO_NL comment=NL
 add address=185.243.32.0/22 list=GEO_NL comment=NL
@@ -3848,6 +3901,7 @@ add address=185.247.152.0/22 list=GEO_NL comment=NL
 add address=185.248.68.0/22 list=GEO_NL comment=NL
 add address=185.248.88.0/22 list=GEO_NL comment=NL
 add address=185.248.135.0/24 list=GEO_NL comment=NL
+add address=185.248.144.0/24 list=GEO_NL comment=NL
 add address=185.248.228.0/22 list=GEO_NL comment=NL
 add address=185.248.236.0/22 list=GEO_NL comment=NL
 add address=185.249.4.0/22 list=GEO_NL comment=NL
@@ -3858,6 +3912,7 @@ add address=185.249.136.0/22 list=GEO_NL comment=NL
 add address=185.249.252.0/24 list=GEO_NL comment=NL
 add address=185.250.52.0/22 list=GEO_NL comment=NL
 add address=185.250.136.0/22 list=GEO_NL comment=NL
+add address=185.250.148.0/22 list=GEO_NL comment=NL
 add address=185.250.160.0/22 list=GEO_NL comment=NL
 add address=185.250.204.0/22 list=GEO_NL comment=NL
 add address=185.251.0.0/22 list=GEO_NL comment=NL
@@ -3873,6 +3928,7 @@ add address=185.252.194.0/24 list=GEO_NL comment=NL
 add address=185.252.209.0/24 list=GEO_NL comment=NL
 add address=185.252.211.0/24 list=GEO_NL comment=NL
 add address=185.252.212.0/23 list=GEO_NL comment=NL
+add address=185.252.215.0/24 list=GEO_NL comment=NL
 add address=185.252.244.0/22 list=GEO_NL comment=NL
 add address=185.252.252.0/22 list=GEO_NL comment=NL
 add address=185.253.7.0/24 list=GEO_NL comment=NL
@@ -4532,6 +4588,7 @@ add address=193.202.88.0/23 list=GEO_NL comment=NL
 add address=193.202.96.0/21 list=GEO_NL comment=NL
 add address=193.202.104.0/24 list=GEO_NL comment=NL
 add address=193.202.109.0/24 list=GEO_NL comment=NL
+add address=193.203.202.0/23 list=GEO_NL comment=NL
 add address=193.203.220.0/23 list=GEO_NL comment=NL
 add address=193.203.225.0/24 list=GEO_NL comment=NL
 add address=193.203.226.0/24 list=GEO_NL comment=NL
@@ -4808,12 +4865,14 @@ add address=194.53.212.0/23 list=GEO_NL comment=NL
 add address=194.53.216.0/21 list=GEO_NL comment=NL
 add address=194.53.224.0/19 list=GEO_NL comment=NL
 add address=194.54.146.0/24 list=GEO_NL comment=NL
+add address=194.54.156.0/22 list=GEO_NL comment=NL
 add address=194.55.128.0/23 list=GEO_NL comment=NL
 add address=194.55.132.0/23 list=GEO_NL comment=NL
 add address=194.56.84.0/22 list=GEO_NL comment=NL
 add address=194.56.149.0/24 list=GEO_NL comment=NL
 add address=194.59.136.0/22 list=GEO_NL comment=NL
 add address=194.59.216.0/22 list=GEO_NL comment=NL
+add address=194.59.247.0/24 list=GEO_NL comment=NL
 add address=194.60.71.0/24 list=GEO_NL comment=NL
 add address=194.60.207.0/24 list=GEO_NL comment=NL
 add address=194.61.4.0/22 list=GEO_NL comment=NL
@@ -4832,6 +4891,7 @@ add address=194.62.6.0/24 list=GEO_NL comment=NL
 add address=194.62.12.0/24 list=GEO_NL comment=NL
 add address=194.62.16.0/24 list=GEO_NL comment=NL
 add address=194.62.29.0/24 list=GEO_NL comment=NL
+add address=194.62.42.0/24 list=GEO_NL comment=NL
 add address=194.62.104.0/23 list=GEO_NL comment=NL
 add address=194.62.107.0/24 list=GEO_NL comment=NL
 add address=194.62.114.0/24 list=GEO_NL comment=NL
@@ -4887,6 +4947,7 @@ add address=194.104.124.0/23 list=GEO_NL comment=NL
 add address=194.104.129.0/24 list=GEO_NL comment=NL
 add address=194.104.133.0/24 list=GEO_NL comment=NL
 add address=194.104.135.0/24 list=GEO_NL comment=NL
+add address=194.104.136.0/24 list=GEO_NL comment=NL
 add address=194.104.150.0/23 list=GEO_NL comment=NL
 add address=194.104.157.0/24 list=GEO_NL comment=NL
 add address=194.104.159.0/24 list=GEO_NL comment=NL
@@ -5081,6 +5142,7 @@ add address=194.164.116.0/22 list=GEO_NL comment=NL
 add address=194.164.216.0/23 list=GEO_NL comment=NL
 add address=194.164.234.0/23 list=GEO_NL comment=NL
 add address=194.165.34.0/24 list=GEO_NL comment=NL
+add address=194.165.59.0/24 list=GEO_NL comment=NL
 add address=194.169.60.0/22 list=GEO_NL comment=NL
 add address=194.169.124.0/24 list=GEO_NL comment=NL
 add address=194.169.168.0/22 list=GEO_NL comment=NL
@@ -5120,6 +5182,7 @@ add address=194.242.54.0/24 list=GEO_NL comment=NL
 add address=194.242.64.0/19 list=GEO_NL comment=NL
 add address=194.246.39.64/26 list=GEO_NL comment=NL
 add address=194.246.39.224/27 list=GEO_NL comment=NL
+add address=194.246.114.0/23 list=GEO_NL comment=NL
 add address=194.247.30.0/23 list=GEO_NL comment=NL
 add address=194.247.38.0/24 list=GEO_NL comment=NL
 add address=194.247.63.0/24 list=GEO_NL comment=NL
@@ -5173,6 +5236,7 @@ add address=195.39.214.0/23 list=GEO_NL comment=NL
 add address=195.42.134.0/23 list=GEO_NL comment=NL
 add address=195.42.224.0/22 list=GEO_NL comment=NL
 add address=195.42.228.0/23 list=GEO_NL comment=NL
+add address=195.42.232.0/22 list=GEO_NL comment=NL
 add address=195.43.158.0/24 list=GEO_NL comment=NL
 add address=195.46.38.0/24 list=GEO_NL comment=NL
 add address=195.49.128.0/22 list=GEO_NL comment=NL
@@ -5204,7 +5268,7 @@ add address=195.69.163.0/24 list=GEO_NL comment=NL
 add address=195.69.225.0/24 list=GEO_NL comment=NL
 add address=195.72.120.0/21 list=GEO_NL comment=NL
 add address=195.73.0.0/16 list=GEO_NL comment=NL
-add address=195.74.87.0/24 list=GEO_NL comment=NL
+add address=195.74.86.0/23 list=GEO_NL comment=NL
 add address=195.75.0.0/16 list=GEO_NL comment=NL
 add address=195.78.84.0/23 list=GEO_NL comment=NL
 add address=195.79.0.0/16 list=GEO_NL comment=NL
@@ -5214,6 +5278,7 @@ add address=195.80.230.0/23 list=GEO_NL comment=NL
 add address=195.82.132.0/23 list=GEO_NL comment=NL
 add address=195.85.128.0/18 list=GEO_NL comment=NL
 add address=195.85.225.0/24 list=GEO_NL comment=NL
+add address=195.85.250.0/24 list=GEO_NL comment=NL
 add address=195.88.136.0/23 list=GEO_NL comment=NL
 add address=195.88.160.0/23 list=GEO_NL comment=NL
 add address=195.88.190.0/23 list=GEO_NL comment=NL
@@ -5266,7 +5331,7 @@ add address=195.144.5.0/24 list=GEO_NL comment=NL
 add address=195.144.10.0/24 list=GEO_NL comment=NL
 add address=195.144.17.0/24 list=GEO_NL comment=NL
 add address=195.144.18.0/23 list=GEO_NL comment=NL
-add address=195.149.86.0/24 list=GEO_NL comment=NL
+add address=195.149.86.0/23 list=GEO_NL comment=NL
 add address=195.158.244.0/23 list=GEO_NL comment=NL
 add address=195.160.186.0/23 list=GEO_NL comment=NL
 add address=195.160.216.0/22 list=GEO_NL comment=NL
@@ -5587,6 +5652,7 @@ add address=213.154.224.0/19 list=GEO_NL comment=NL
 add address=213.156.0.0/19 list=GEO_NL comment=NL
 add address=213.159.16.0/21 list=GEO_NL comment=NL
 add address=213.159.24.0/23 list=GEO_NL comment=NL
+add address=213.159.64.0/20 list=GEO_NL comment=NL
 add address=213.160.192.0/19 list=GEO_NL comment=NL
 add address=213.160.248.0/21 list=GEO_NL comment=NL
 add address=213.162.160.0/19 list=GEO_NL comment=NL

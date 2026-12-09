@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — GB
-# Generated: 2026-12-08 19:38 UTC
+# Generated: 2026-12-09 04:09 UTC
 # Source: RIR delegated (5 registries)
-# Countries: GB | Subnets: 8259 (was 9316, collapsed 1057) | IPs: ~138,986,240
-# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-07, ripencc=2026-12-07
+# Countries: GB | Subnets: 8259 (was 9316, collapsed 1057) | IPs: ~138,984,960
+# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-08, ripencc=2026-12-08
 #
 /ip firewall address-list
 remove [find where list=GEO_GB and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -3229,7 +3229,8 @@ add address=136.144.64.0/19 list=GEO_GB comment=GB
 add address=136.148.32.0/19 list=GEO_GB comment=GB
 add address=136.148.96.0/19 list=GEO_GB comment=GB
 add address=136.148.144.0/20 list=GEO_GB comment=GB
-add address=136.148.160.0/20 list=GEO_GB comment=GB
+add address=136.148.164.0/22 list=GEO_GB comment=GB
+add address=136.148.168.0/21 list=GEO_GB comment=GB
 add address=136.148.177.0/24 list=GEO_GB comment=GB
 add address=136.148.178.0/23 list=GEO_GB comment=GB
 add address=136.148.180.0/22 list=GEO_GB comment=GB
@@ -4130,7 +4131,6 @@ add address=185.27.244.0/22 list=GEO_GB comment=GB
 add address=185.28.32.0/22 list=GEO_GB comment=GB
 add address=185.28.88.0/21 list=GEO_GB comment=GB
 add address=185.28.112.0/22 list=GEO_GB comment=GB
-add address=185.28.119.0/24 list=GEO_GB comment=GB
 add address=185.28.164.0/22 list=GEO_GB comment=GB
 add address=185.28.200.0/22 list=GEO_GB comment=GB
 add address=185.28.212.0/22 list=GEO_GB comment=GB

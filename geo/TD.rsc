@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — TD
-# Generated: 2026-12-08 19:38 UTC
+# Generated: 2026-12-09 04:10 UTC
 # Source: RIR delegated (5 registries)
 # Countries: TD | Subnets: 19 (was 19, collapsed 0) | IPs: ~25,600
-# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-07, ripencc=2026-12-07
+# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-08, ripencc=2026-12-08
 #
 /ip firewall address-list
 remove [find where list=GEO_TD and (comment~"^PANEL-TEMP-GEO:")=false]

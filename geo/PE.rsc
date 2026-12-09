@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — PE
-# Generated: 2026-12-08 19:38 UTC
+# Generated: 2026-12-09 04:09 UTC
 # Source: RIR delegated (5 registries)
-# Countries: PE | Subnets: 235 (was 270, collapsed 35) | IPs: ~3,250,688
-# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-07, ripencc=2026-12-07
+# Countries: PE | Subnets: 233 (was 268, collapsed 35) | IPs: ~3,248,640
+# RIR data dates: afrinic=2026-12-08, apnic=2026-12-08, arin=2026-12-08, lacnic=2026-12-08, ripencc=2026-12-08
 #
 /ip firewall address-list
 remove [find where list=GEO_PE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -75,7 +75,6 @@ add address=138.36.144.0/23 list=GEO_PE comment=PE
 add address=138.36.147.0/24 list=GEO_PE comment=PE
 add address=138.59.64.0/22 list=GEO_PE comment=PE
 add address=138.117.160.0/22 list=GEO_PE comment=PE
-add address=138.185.116.0/22 list=GEO_PE comment=PE
 add address=138.186.76.0/22 list=GEO_PE comment=PE
 add address=138.204.12.0/22 list=GEO_PE comment=PE
 add address=138.204.168.0/22 list=GEO_PE comment=PE
@@ -232,7 +231,6 @@ add address=201.130.24.0/22 list=GEO_PE comment=PE
 add address=201.131.67.0/24 list=GEO_PE comment=PE
 add address=201.131.121.0/24 list=GEO_PE comment=PE
 add address=201.131.220.0/22 list=GEO_PE comment=PE
-add address=201.150.60.0/22 list=GEO_PE comment=PE
 add address=201.158.52.0/22 list=GEO_PE comment=PE
 add address=201.230.0.0/16 list=GEO_PE comment=PE
 add address=201.240.0.0/16 list=GEO_PE comment=PE
