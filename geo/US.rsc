@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — US
-# Generated: 2026-12-10 10:46 UTC
+# Generated: 2026-12-10 16:47 UTC
 # Source: RIR delegated (5 registries)
-# Countries: US | Subnets: 29864 (was 70616, collapsed 40752) | IPs: ~1,606,214,304
-# RIR data dates: afrinic=2026-12-10, apnic=2026-12-09, arin=2026-12-09, lacnic=2026-12-09, ripencc=2026-12-09
+# Countries: US | Subnets: 29863 (was 70617, collapsed 40754) | IPs: ~1,606,214,560
+# RIR data dates: afrinic=2026-12-10, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-09, ripencc=2026-12-09
 #
 /ip firewall address-list
 remove [find where list=GEO_US and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -2136,6 +2136,7 @@ add address=23.168.204.0/24 list=GEO_US comment=US
 add address=23.168.212.0/24 list=GEO_US comment=US
 add address=23.168.216.0/24 list=GEO_US comment=US
 add address=23.168.224.0/24 list=GEO_US comment=US
+add address=23.168.236.0/24 list=GEO_US comment=US
 add address=23.168.240.0/23 list=GEO_US comment=US
 add address=23.169.0.0/24 list=GEO_US comment=US
 add address=23.169.8.0/24 list=GEO_US comment=US
@@ -11065,8 +11066,7 @@ add address=146.88.29.0/24 list=GEO_US comment=US
 add address=146.88.30.0/23 list=GEO_US comment=US
 add address=146.88.96.0/19 list=GEO_US comment=US
 add address=146.88.136.0/21 list=GEO_US comment=US
-add address=146.88.148.0/24 list=GEO_US comment=US
-add address=146.88.150.0/23 list=GEO_US comment=US
+add address=146.88.148.0/22 list=GEO_US comment=US
 add address=146.88.176.0/20 list=GEO_US comment=US
 add address=146.88.192.0/22 list=GEO_US comment=US
 add address=146.88.208.0/20 list=GEO_US comment=US
@@ -21325,7 +21325,6 @@ add address=198.73.16.0/21 list=GEO_US comment=US
 add address=198.73.24.0/22 list=GEO_US comment=US
 add address=198.73.28.0/23 list=GEO_US comment=US
 add address=198.73.30.0/24 list=GEO_US comment=US
-add address=198.73.32.0/24 list=GEO_US comment=US
 add address=198.73.38.0/24 list=GEO_US comment=US
 add address=198.73.55.0/24 list=GEO_US comment=US
 add address=198.73.58.0/24 list=GEO_US comment=US

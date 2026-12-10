@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — HK
-# Generated: 2026-12-10 10:46 UTC
+# Generated: 2026-12-10 16:47 UTC
 # Source: RIR delegated (5 registries)
-# Countries: HK | Subnets: 3077 (was 3438, collapsed 361) | IPs: ~16,191,808
-# RIR data dates: afrinic=2026-12-10, apnic=2026-12-09, arin=2026-12-09, lacnic=2026-12-09, ripencc=2026-12-09
+# Countries: HK | Subnets: 3076 (was 3437, collapsed 361) | IPs: ~16,191,552
+# RIR data dates: afrinic=2026-12-10, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-09, ripencc=2026-12-09
 #
 /ip firewall address-list
 remove [find where list=GEO_HK and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1753,7 +1753,6 @@ add address=116.92.192.0/19 list=GEO_HK comment=HK
 add address=116.92.224.0/20 list=GEO_HK comment=HK
 add address=116.92.240.0/21 list=GEO_HK comment=HK
 add address=116.193.152.0/22 list=GEO_HK comment=HK
-add address=116.193.159.0/24 list=GEO_HK comment=HK
 add address=116.193.164.0/22 list=GEO_HK comment=HK
 add address=116.193.168.0/22 list=GEO_HK comment=HK
 add address=116.197.176.0/20 list=GEO_HK comment=HK
