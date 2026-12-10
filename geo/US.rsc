@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — US
-# Generated: 2026-12-09 16:43 UTC
+# Generated: 2026-12-10 04:45 UTC
 # Source: RIR delegated (5 registries)
-# Countries: US | Subnets: 29863 (was 70614, collapsed 40751) | IPs: ~1,606,213,536
-# RIR data dates: afrinic=2026-12-09, apnic=2026-12-09, arin=2026-12-09, lacnic=2026-12-08, ripencc=2026-12-08
+# Countries: US | Subnets: 29864 (was 70616, collapsed 40752) | IPs: ~1,606,214,304
+# RIR data dates: afrinic=2026-12-09, apnic=2026-12-09, arin=2026-12-09, lacnic=2026-12-09, ripencc=2026-12-09
 #
 /ip firewall address-list
 remove [find where list=GEO_US and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -11643,9 +11643,10 @@ add address=149.234.228.0/22 list=GEO_US comment=US
 add address=149.234.234.0/23 list=GEO_US comment=US
 add address=149.234.236.0/22 list=GEO_US comment=US
 add address=149.234.240.0/20 list=GEO_US comment=US
-add address=149.245.128.0/24 list=GEO_US comment=US
+add address=149.245.128.0/23 list=GEO_US comment=US
 add address=149.245.218.0/23 list=GEO_US comment=US
 add address=149.245.248.0/24 list=GEO_US comment=US
+add address=149.245.250.0/23 list=GEO_US comment=US
 add address=149.248.0.0/18 list=GEO_US comment=US
 add address=149.248.64.0/20 list=GEO_US comment=US
 add address=149.248.128.0/19 list=GEO_US comment=US
