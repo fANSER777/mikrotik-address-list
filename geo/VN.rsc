@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — VN
-# Generated: 2026-12-11 09:06 UTC
+# Generated: 2026-12-11 17:24 UTC
 # Source: RIR delegated (5 registries)
-# Countries: VN | Subnets: 1273 (was 1669, collapsed 396) | IPs: ~16,504,320
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-10, ripencc=2026-12-10
+# Countries: VN | Subnets: 1274 (was 1670, collapsed 396) | IPs: ~16,504,832
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
 #
 /ip firewall address-list
 remove [find where list=GEO_VN and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -894,6 +894,7 @@ add address=138.252.244.0/23 list=GEO_VN comment=VN
 add address=141.229.46.0/23 list=GEO_VN comment=VN
 add address=141.229.74.0/23 list=GEO_VN comment=VN
 add address=141.229.100.0/23 list=GEO_VN comment=VN
+add address=141.229.184.0/23 list=GEO_VN comment=VN
 add address=144.48.20.0/22 list=GEO_VN comment=VN
 add address=144.48.24.0/22 list=GEO_VN comment=VN
 add address=144.79.12.0/22 list=GEO_VN comment=VN

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AD,AE,AF,AG,AI,AL,AM,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BW,BY,BZ,CA,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CU,CV,CW,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,ER,ES,ET,EU,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GT,GU,GW,GY,HK,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SI,SK,SL,SM,SN,SO,SR,SS,ST,SV,SX,SY,SZ,TC,TD,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,YE,YT,ZA,ZM,ZW,ZZ
-# Generated: 2026-12-11 09:07 UTC
+# Generated: 2026-12-11 17:25 UTC
 # Source: RIR delegated (5 registries)
-# Countries: AD,AE,AF,AG,AI,AL,AM,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BW,BY,BZ,CA,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CU,CV,CW,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,ER,ES,ET,EU,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GT,GU,GW,GY,HK,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SI,SK,SL,SM,SN,SO,SR,SS,ST,SV,SX,SY,SZ,TC,TD,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,YE,YT,ZA,ZM,ZW,ZZ | Subnets: 180285 (was 265288, collapsed 85003) | IPs: ~3,692,833,056
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-10, ripencc=2026-12-10
+# Countries: AD,AE,AF,AG,AI,AL,AM,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BW,BY,BZ,CA,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CU,CV,CW,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,ER,ES,ET,EU,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GT,GU,GW,GY,HK,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SI,SK,SL,SM,SN,SO,SR,SS,ST,SV,SX,SY,SZ,TC,TD,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,YE,YT,ZA,ZM,ZW,ZZ | Subnets: 180290 (was 265292, collapsed 85002) | IPs: ~3,692,803,616
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
 #
 /ip firewall address-list
 remove [find where list=GEO and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -23971,6 +23971,7 @@ add address=158.51.112.0/23 list=GEO comment=CA
 add address=158.51.120.0/22 list=GEO comment=CA
 add address=158.51.210.0/23 list=GEO comment=CA
 add address=158.51.216.0/21 list=GEO comment=CA
+add address=158.51.228.0/22 list=GEO comment=CA
 add address=158.51.236.0/22 list=GEO comment=CA
 add address=158.51.244.0/22 list=GEO comment=CA
 add address=158.69.0.0/16 list=GEO comment=CA
@@ -78478,6 +78479,7 @@ add address=192.149.149.0/24 list=GEO comment=ID
 add address=192.149.239.0/24 list=GEO comment=ID
 add address=192.150.200.0/24 list=GEO comment=ID
 add address=192.150.220.0/24 list=GEO comment=ID
+add address=192.152.86.0/23 list=GEO comment=ID
 add address=192.152.146.0/24 list=GEO comment=ID
 add address=192.156.142.0/24 list=GEO comment=ID
 add address=192.172.246.0/24 list=GEO comment=ID
@@ -86247,6 +86249,7 @@ add address=141.229.130.0/23 list=GEO comment=IN
 add address=141.229.136.0/23 list=GEO comment=IN
 add address=141.229.144.0/23 list=GEO comment=IN
 add address=141.229.148.0/22 list=GEO comment=IN
+add address=141.229.188.0/23 list=GEO comment=IN
 add address=142.79.224.0/19 list=GEO comment=IN
 add address=144.16.0.0/16 list=GEO comment=IN
 add address=144.36.70.0/23 list=GEO comment=IN
@@ -115279,6 +115282,7 @@ add address=138.252.226.0/23 list=GEO comment=PH
 add address=139.135.64.0/18 list=GEO comment=PH
 add address=139.135.128.0/17 list=GEO comment=PH
 add address=141.229.6.0/23 list=GEO comment=PH
+add address=141.229.186.0/23 list=GEO comment=PH
 add address=143.9.0.0/16 list=GEO comment=PH
 add address=143.44.128.0/17 list=GEO comment=PH
 add address=144.48.28.0/22 list=GEO comment=PH
@@ -148214,6 +148218,7 @@ add address=23.168.204.0/24 list=GEO comment=US
 add address=23.168.212.0/24 list=GEO comment=US
 add address=23.168.216.0/24 list=GEO comment=US
 add address=23.168.224.0/24 list=GEO comment=US
+add address=23.168.228.0/24 list=GEO comment=US
 add address=23.168.236.0/24 list=GEO comment=US
 add address=23.168.240.0/23 list=GEO comment=US
 add address=23.169.0.0/24 list=GEO comment=US
@@ -156026,7 +156031,7 @@ add address=137.42.0.0/16 list=GEO comment=US
 add address=137.45.0.0/16 list=GEO comment=US
 add address=137.46.0.0/16 list=GEO comment=US
 add address=137.48.0.0/16 list=GEO comment=US
-add address=137.49.0.0/17 list=GEO comment=US
+add address=137.49.0.0/18 list=GEO comment=US
 add address=137.49.224.0/19 list=GEO comment=US
 add address=137.51.0.0/16 list=GEO comment=US
 add address=137.52.0.0/15 list=GEO comment=US
@@ -177542,6 +177547,7 @@ add address=138.252.244.0/23 list=GEO comment=VN
 add address=141.229.46.0/23 list=GEO comment=VN
 add address=141.229.74.0/23 list=GEO comment=VN
 add address=141.229.100.0/23 list=GEO comment=VN
+add address=141.229.184.0/23 list=GEO comment=VN
 add address=144.48.20.0/22 list=GEO comment=VN
 add address=144.48.24.0/22 list=GEO comment=VN
 add address=144.79.12.0/22 list=GEO comment=VN
