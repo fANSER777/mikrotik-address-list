@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — VG
-# Generated: 2026-12-11 17:24 UTC
+# Generated: 2026-12-11 23:26 UTC
 # Source: RIR delegated (5 registries)
 # Countries: VG | Subnets: 202 (was 203, collapsed 1) | IPs: ~1,107,456
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_VG and (comment~"^PANEL-TEMP-GEO:")=false]

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BM
-# Generated: 2026-12-11 17:24 UTC
+# Generated: 2026-12-11 23:26 UTC
 # Source: RIR delegated (5 registries)
 # Countries: BM | Subnets: 47 (was 47, collapsed 0) | IPs: ~108,800
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_BM and (comment~"^PANEL-TEMP-GEO:")=false]

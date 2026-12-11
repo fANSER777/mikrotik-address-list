@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — QA
-# Generated: 2026-12-11 17:24 UTC
+# Generated: 2026-12-11 23:26 UTC
 # Source: RIR delegated (5 registries)
-# Countries: QA | Subnets: 49 (was 53, collapsed 4) | IPs: ~856,192
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
+# Countries: QA | Subnets: 50 (was 54, collapsed 4) | IPs: ~856,704
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_QA and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -22,6 +22,7 @@ add address=86.36.0.0/15 list=GEO_QA comment=QA
 add address=86.62.192.0/18 list=GEO_QA comment=QA
 add address=87.61.192.0/19 list=GEO_QA comment=QA
 add address=89.211.0.0/16 list=GEO_QA comment=QA
+add address=89.213.144.0/23 list=GEO_QA comment=QA
 add address=91.228.176.0/24 list=GEO_QA comment=QA
 add address=92.42.103.0/24 list=GEO_QA comment=QA
 add address=94.125.224.0/21 list=GEO_QA comment=QA

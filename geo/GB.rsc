@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — GB
-# Generated: 2026-12-11 17:24 UTC
+# Generated: 2026-12-11 23:26 UTC
 # Source: RIR delegated (5 registries)
-# Countries: GB | Subnets: 8259 (was 9317, collapsed 1058) | IPs: ~138,984,960
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
+# Countries: GB | Subnets: 8283 (was 9329, collapsed 1046) | IPs: ~138,981,888
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_GB and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -91,7 +91,14 @@ add address=5.148.128.0/19 list=GEO_GB comment=GB
 add address=5.149.8.0/21 list=GEO_GB comment=GB
 add address=5.150.0.0/17 list=GEO_GB comment=GB
 add address=5.150.160.0/19 list=GEO_GB comment=GB
-add address=5.151.0.0/16 list=GEO_GB comment=GB
+add address=5.151.1.0/24 list=GEO_GB comment=GB
+add address=5.151.2.0/23 list=GEO_GB comment=GB
+add address=5.151.4.0/22 list=GEO_GB comment=GB
+add address=5.151.8.0/21 list=GEO_GB comment=GB
+add address=5.151.16.0/20 list=GEO_GB comment=GB
+add address=5.151.32.0/19 list=GEO_GB comment=GB
+add address=5.151.64.0/18 list=GEO_GB comment=GB
+add address=5.151.128.0/17 list=GEO_GB comment=GB
 add address=5.152.192.0/19 list=GEO_GB comment=GB
 add address=5.153.64.0/19 list=GEO_GB comment=GB
 add address=5.153.96.0/21 list=GEO_GB comment=GB
@@ -601,7 +608,8 @@ add address=45.145.180.0/22 list=GEO_GB comment=GB
 add address=45.146.8.0/22 list=GEO_GB comment=GB
 add address=45.146.60.0/22 list=GEO_GB comment=GB
 add address=45.146.68.0/22 list=GEO_GB comment=GB
-add address=45.146.72.0/22 list=GEO_GB comment=GB
+add address=45.146.72.0/24 list=GEO_GB comment=GB
+add address=45.146.74.0/23 list=GEO_GB comment=GB
 add address=45.146.116.0/22 list=GEO_GB comment=GB
 add address=45.146.120.0/22 list=GEO_GB comment=GB
 add address=45.146.144.0/22 list=GEO_GB comment=GB
@@ -2057,7 +2065,22 @@ add address=89.207.48.0/21 list=GEO_GB comment=GB
 add address=89.207.160.0/22 list=GEO_GB comment=GB
 add address=89.207.168.0/21 list=GEO_GB comment=GB
 add address=89.207.208.0/21 list=GEO_GB comment=GB
-add address=89.213.0.0/16 list=GEO_GB comment=GB
+add address=89.213.0.0/19 list=GEO_GB comment=GB
+add address=89.213.32.0/21 list=GEO_GB comment=GB
+add address=89.213.41.0/24 list=GEO_GB comment=GB
+add address=89.213.42.0/23 list=GEO_GB comment=GB
+add address=89.213.44.0/22 list=GEO_GB comment=GB
+add address=89.213.48.0/20 list=GEO_GB comment=GB
+add address=89.213.64.0/18 list=GEO_GB comment=GB
+add address=89.213.128.0/23 list=GEO_GB comment=GB
+add address=89.213.130.0/24 list=GEO_GB comment=GB
+add address=89.213.132.0/22 list=GEO_GB comment=GB
+add address=89.213.136.0/21 list=GEO_GB comment=GB
+add address=89.213.146.0/24 list=GEO_GB comment=GB
+add address=89.213.148.0/22 list=GEO_GB comment=GB
+add address=89.213.152.0/21 list=GEO_GB comment=GB
+add address=89.213.160.0/19 list=GEO_GB comment=GB
+add address=89.213.192.0/18 list=GEO_GB comment=GB
 add address=89.222.0.0/18 list=GEO_GB comment=GB
 add address=89.222.96.0/19 list=GEO_GB comment=GB
 add address=89.234.0.0/18 list=GEO_GB comment=GB
@@ -3230,7 +3253,7 @@ add address=136.148.32.0/19 list=GEO_GB comment=GB
 add address=136.148.96.0/19 list=GEO_GB comment=GB
 add address=136.148.144.0/20 list=GEO_GB comment=GB
 add address=136.148.164.0/22 list=GEO_GB comment=GB
-add address=136.148.168.0/21 list=GEO_GB comment=GB
+add address=136.148.168.0/22 list=GEO_GB comment=GB
 add address=136.148.177.0/24 list=GEO_GB comment=GB
 add address=136.148.178.0/23 list=GEO_GB comment=GB
 add address=136.148.180.0/22 list=GEO_GB comment=GB
@@ -3508,6 +3531,7 @@ add address=149.255.184.0/21 list=GEO_GB comment=GB
 add address=150.204.0.0/16 list=GEO_GB comment=GB
 add address=150.206.0.0/16 list=GEO_GB comment=GB
 add address=150.237.0.0/18 list=GEO_GB comment=GB
+add address=150.237.113.0/24 list=GEO_GB comment=GB
 add address=150.237.128.0/17 list=GEO_GB comment=GB
 add address=150.251.120.0/22 list=GEO_GB comment=GB
 add address=150.251.160.0/20 list=GEO_GB comment=GB
@@ -6556,6 +6580,7 @@ add address=193.203.20.0/23 list=GEO_GB comment=GB
 add address=193.203.64.0/19 list=GEO_GB comment=GB
 add address=193.203.116.0/23 list=GEO_GB comment=GB
 add address=193.203.192.0/23 list=GEO_GB comment=GB
+add address=193.203.210.0/23 list=GEO_GB comment=GB
 add address=193.203.240.0/21 list=GEO_GB comment=GB
 add address=193.203.248.0/22 list=GEO_GB comment=GB
 add address=193.203.255.0/24 list=GEO_GB comment=GB
@@ -8242,7 +8267,6 @@ add address=217.179.192.0/19 list=GEO_GB comment=GB
 add address=217.179.224.0/22 list=GEO_GB comment=GB
 add address=217.179.232.0/21 list=GEO_GB comment=GB
 add address=217.179.240.0/20 list=GEO_GB comment=GB
-add address=217.180.4.0/22 list=GEO_GB comment=GB
 add address=217.180.8.0/22 list=GEO_GB comment=GB
 add address=217.180.15.0/24 list=GEO_GB comment=GB
 add address=217.180.24.0/21 list=GEO_GB comment=GB

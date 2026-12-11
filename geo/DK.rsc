@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — DK
-# Generated: 2026-12-11 17:24 UTC
+# Generated: 2026-12-11 23:26 UTC
 # Source: RIR delegated (5 registries)
-# Countries: DK | Subnets: 1297 (was 1582, collapsed 285) | IPs: ~12,008,224
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-10
+# Countries: DK | Subnets: 1296 (was 1581, collapsed 285) | IPs: ~12,007,712
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_DK and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1020,7 +1020,6 @@ add address=193.200.225.0/24 list=GEO_DK comment=DK
 add address=193.201.39.0/24 list=GEO_DK comment=DK
 add address=193.202.19.0/24 list=GEO_DK comment=DK
 add address=193.202.110.0/24 list=GEO_DK comment=DK
-add address=193.203.210.0/23 list=GEO_DK comment=DK
 add address=193.219.16.0/21 list=GEO_DK comment=DK
 add address=193.219.24.0/22 list=GEO_DK comment=DK
 add address=193.219.31.0/24 list=GEO_DK comment=DK
