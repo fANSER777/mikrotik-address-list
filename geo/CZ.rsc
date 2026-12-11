@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CZ
-# Generated: 2026-12-10 16:47 UTC
+# Generated: 2026-12-11 03:05 UTC
 # Source: RIR delegated (5 registries)
-# Countries: CZ | Subnets: 1586 (was 1807, collapsed 221) | IPs: ~9,560,768
-# RIR data dates: afrinic=2026-12-10, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-09, ripencc=2026-12-09
+# Countries: CZ | Subnets: 1585 (was 1806, collapsed 221) | IPs: ~9,558,720
+# RIR data dates: afrinic=2026-12-10, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-10, ripencc=2026-12-10
 #
 /ip firewall address-list
 remove [find where list=GEO_CZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1304,7 +1304,6 @@ add address=193.150.24.0/23 list=GEO_CZ comment=CZ
 add address=193.150.35.0/24 list=GEO_CZ comment=CZ
 add address=193.150.38.0/23 list=GEO_CZ comment=CZ
 add address=193.150.128.0/20 list=GEO_CZ comment=CZ
-add address=193.150.144.0/21 list=GEO_CZ comment=CZ
 add address=193.161.84.0/22 list=GEO_CZ comment=CZ
 add address=193.164.32.0/19 list=GEO_CZ comment=CZ
 add address=193.164.64.0/20 list=GEO_CZ comment=CZ

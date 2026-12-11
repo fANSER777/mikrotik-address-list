@@ -1,7 +1,7 @@
 # OpenAI / ChatGPT IPv4 address list
-# Generated: 2026-12-09 15:12
+# Generated: 2026-12-11 06:05
 # Sources: https://openai.com/chatgpt-user.json, live DNS (chatgpt.com, ws.chatgpt.com, chat.openai.com, auth.openai.com, auth0.openai.com, setup.auth.openai.com, api.openai.com, platform.openai.com, cdn.openai.com, cdn.oaistatic.com, persistent.oaistatic.com, files.oaiusercontent.com, ab.chatgpt.com, android.chat.openai.com, ios.chat.openai.com, tcr9i.chat.openai.com, cdn.openaimerge.com, challenges.cloudflare.com, oaistatsig.com)
-# CIDR subnets: 366 | CIDR IPs: ~71,376 | DNS /32: 92
+# CIDR subnets: 364 | CIDR IPs: ~71,344 | DNS /32: 92
 #
 /ip firewall address-list
 remove [find list=OPENAI]
@@ -20,7 +20,6 @@ add address=4.197.115.112/28 list=OPENAI
 add address=4.201.52.48/28 list=OPENAI
 add address=4.201.58.144/28 list=OPENAI
 add address=4.201.67.32/28 list=OPENAI
-add address=4.201.67.144/28 list=OPENAI
 add address=4.201.102.32/28 list=OPENAI
 add address=4.201.102.48/28 list=OPENAI
 add address=4.201.102.96/28 list=OPENAI
@@ -123,7 +122,6 @@ add address=20.189.206.112/28 list=OPENAI
 add address=20.192.5.176/28 list=OPENAI
 add address=20.194.1.0/28 list=OPENAI
 add address=20.195.206.224/28 list=OPENAI
-add address=20.195.206.240/28 list=OPENAI
 add address=20.196.92.176/28 list=OPENAI
 add address=20.196.213.160/28 list=OPENAI
 add address=20.197.251.144/28 list=OPENAI

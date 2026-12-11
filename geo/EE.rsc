@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — EE
-# Generated: 2026-12-10 16:47 UTC
+# Generated: 2026-12-11 03:05 UTC
 # Source: RIR delegated (5 registries)
-# Countries: EE | Subnets: 475 (was 505, collapsed 30) | IPs: ~1,361,704
-# RIR data dates: afrinic=2026-12-10, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-09, ripencc=2026-12-09
+# Countries: EE | Subnets: 473 (was 503, collapsed 30) | IPs: ~1,360,168
+# RIR data dates: afrinic=2026-12-10, apnic=2026-12-10, arin=2026-12-10, lacnic=2026-12-10, ripencc=2026-12-10
 #
 /ip firewall address-list
 remove [find where list=GEO_EE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -119,6 +119,7 @@ add address=85.234.242.0/23 list=GEO_EE comment=EE
 add address=85.234.244.0/22 list=GEO_EE comment=EE
 add address=85.253.0.0/16 list=GEO_EE comment=EE
 add address=86.105.204.0/23 list=GEO_EE comment=EE
+add address=86.106.128.0/24 list=GEO_EE comment=EE
 add address=86.110.32.0/19 list=GEO_EE comment=EE
 add address=87.119.160.0/19 list=GEO_EE comment=EE
 add address=87.192.81.0/24 list=GEO_EE comment=EE
@@ -317,8 +318,6 @@ add address=185.161.249.0/24 list=GEO_EE comment=EE
 add address=185.162.128.0/22 list=GEO_EE comment=EE
 add address=185.169.68.0/22 list=GEO_EE comment=EE
 add address=185.170.144.0/24 list=GEO_EE comment=EE
-add address=185.170.224.0/24 list=GEO_EE comment=EE
-add address=185.170.226.0/23 list=GEO_EE comment=EE
 add address=185.172.24.0/22 list=GEO_EE comment=EE
 add address=185.174.160.0/22 list=GEO_EE comment=EE
 add address=185.180.196.0/22 list=GEO_EE comment=EE
@@ -395,7 +394,6 @@ add address=194.0.51.0/24 list=GEO_EE comment=EE
 add address=194.0.177.0/24 list=GEO_EE comment=EE
 add address=194.0.203.0/24 list=GEO_EE comment=EE
 add address=194.1.209.0/24 list=GEO_EE comment=EE
-add address=194.4.168.0/22 list=GEO_EE comment=EE
 add address=194.15.248.0/22 list=GEO_EE comment=EE
 add address=194.26.141.0/24 list=GEO_EE comment=EE
 add address=194.29.54.0/24 list=GEO_EE comment=EE
