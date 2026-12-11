@@ -1,7 +1,7 @@
 # OpenAI / ChatGPT IPv4 address list
-# Generated: 2026-12-11 06:05
+# Generated: 2026-12-11 13:37
 # Sources: https://openai.com/chatgpt-user.json, live DNS (chatgpt.com, ws.chatgpt.com, chat.openai.com, auth.openai.com, auth0.openai.com, setup.auth.openai.com, api.openai.com, platform.openai.com, cdn.openai.com, cdn.oaistatic.com, persistent.oaistatic.com, files.oaiusercontent.com, ab.chatgpt.com, android.chat.openai.com, ios.chat.openai.com, tcr9i.chat.openai.com, cdn.openaimerge.com, challenges.cloudflare.com, oaistatsig.com)
-# CIDR subnets: 364 | CIDR IPs: ~71,344 | DNS /32: 92
+# CIDR subnets: 364 | CIDR IPs: ~71,344 | DNS /32: 93
 #
 /ip firewall address-list
 remove [find list=OPENAI]
@@ -411,6 +411,7 @@ add address=150.171.109.36/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
 add address=150.171.109.37/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
 add address=150.171.109.51/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
 add address=150.171.109.53/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
+add address=150.171.109.99/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
 add address=150.171.109.100/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
 add address=150.171.109.101/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
 add address=150.171.109.103/32 list=OPENAI comment=OpenAI-DNS-cdn.openai.com
