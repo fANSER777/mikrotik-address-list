@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BR
-# Generated: 2026-12-11 23:26 UTC
+# Generated: 2026-12-12 05:27 UTC
 # Source: RIR delegated (5 registries)
-# Countries: BR | Subnets: 4938 (was 13121, collapsed 8183) | IPs: ~78,935,808
-# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-10, ripencc=2026-12-11
+# Countries: BR | Subnets: 4932 (was 13125, collapsed 8193) | IPs: ~78,936,064
+# RIR data dates: afrinic=2026-12-11, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-11, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_BR and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -4619,13 +4619,7 @@ add address=200.219.32.0/21 list=GEO_BR comment=BR
 add address=200.219.48.0/22 list=GEO_BR comment=BR
 add address=200.219.56.0/21 list=GEO_BR comment=BR
 add address=200.219.80.0/20 list=GEO_BR comment=BR
-add address=200.219.128.0/21 list=GEO_BR comment=BR
-add address=200.219.136.0/22 list=GEO_BR comment=BR
-add address=200.219.140.0/23 list=GEO_BR comment=BR
-add address=200.219.143.0/24 list=GEO_BR comment=BR
-add address=200.219.144.0/20 list=GEO_BR comment=BR
-add address=200.219.160.0/19 list=GEO_BR comment=BR
-add address=200.219.192.0/18 list=GEO_BR comment=BR
+add address=200.219.128.0/17 list=GEO_BR comment=BR
 add address=200.220.0.0/15 list=GEO_BR comment=BR
 add address=200.222.0.0/17 list=GEO_BR comment=BR
 add address=200.222.128.0/19 list=GEO_BR comment=BR
