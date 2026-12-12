@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — US
-# Generated: 2026-12-12 11:29 UTC
+# Generated: 2026-12-12 17:30 UTC
 # Source: RIR delegated (5 registries)
-# Countries: US | Subnets: 29864 (was 70617, collapsed 40753) | IPs: ~1,606,198,432
-# RIR data dates: afrinic=2026-12-12, apnic=2026-12-11, arin=2026-12-11, lacnic=2026-12-11, ripencc=2026-12-11
+# Countries: US | Subnets: 29862 (was 70615, collapsed 40753) | IPs: ~1,606,197,920
+# RIR data dates: afrinic=2026-12-12, apnic=2026-12-11, arin=2026-12-12, lacnic=2026-12-11, ripencc=2026-12-11
 #
 /ip firewall address-list
 remove [find where list=GEO_US and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -2050,10 +2050,8 @@ add address=23.166.128.0/24 list=GEO_US comment=US
 add address=23.166.140.0/24 list=GEO_US comment=US
 add address=23.166.144.0/24 list=GEO_US comment=US
 add address=23.166.152.0/24 list=GEO_US comment=US
-add address=23.166.156.0/24 list=GEO_US comment=US
 add address=23.166.160.0/24 list=GEO_US comment=US
 add address=23.166.168.0/24 list=GEO_US comment=US
-add address=23.166.172.0/24 list=GEO_US comment=US
 add address=23.166.176.0/24 list=GEO_US comment=US
 add address=23.166.184.0/24 list=GEO_US comment=US
 add address=23.166.192.0/24 list=GEO_US comment=US
@@ -2085,7 +2083,6 @@ add address=23.167.84.0/24 list=GEO_US comment=US
 add address=23.167.88.0/24 list=GEO_US comment=US
 add address=23.167.96.0/24 list=GEO_US comment=US
 add address=23.167.104.0/24 list=GEO_US comment=US
-add address=23.167.116.0/24 list=GEO_US comment=US
 add address=23.167.120.0/24 list=GEO_US comment=US
 add address=23.167.128.0/24 list=GEO_US comment=US
 add address=23.167.132.0/24 list=GEO_US comment=US
@@ -2139,6 +2136,7 @@ add address=23.168.224.0/24 list=GEO_US comment=US
 add address=23.168.228.0/24 list=GEO_US comment=US
 add address=23.168.236.0/24 list=GEO_US comment=US
 add address=23.168.240.0/23 list=GEO_US comment=US
+add address=23.168.252.0/24 list=GEO_US comment=US
 add address=23.169.0.0/24 list=GEO_US comment=US
 add address=23.169.8.0/24 list=GEO_US comment=US
 add address=23.169.16.0/24 list=GEO_US comment=US
