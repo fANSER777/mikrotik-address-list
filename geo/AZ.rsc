@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AZ
-# Generated: 2026-12-14 03:40 UTC
+# Generated: 2026-12-14 13:03 UTC
 # Source: RIR delegated (5 registries)
 # Countries: AZ | Subnets: 187 (was 232, collapsed 45) | IPs: ~773,376
-# RIR data dates: afrinic=2026-12-13, apnic=2026-12-13, arin=2026-12-13, lacnic=2026-12-12, ripencc=2026-12-13
+# RIR data dates: afrinic=2026-12-14, apnic=2026-12-13, arin=2026-12-13, lacnic=2026-12-12, ripencc=2026-12-13
 #
 /ip firewall address-list
 remove [find where list=GEO_AZ and (comment~"^PANEL-TEMP-GEO:")=false]
