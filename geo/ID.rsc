@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ID
-# Generated: 2026-12-14 14:08 UTC
+# Generated: 2026-12-14 17:27 UTC
 # Source: RIR delegated (5 registries)
-# Countries: ID | Subnets: 4881 (was 6407, collapsed 1526) | IPs: ~17,849,856
-# RIR data dates: afrinic=2026-12-14, apnic=2026-12-13, arin=2026-12-14, lacnic=2026-12-12, ripencc=2026-12-13
+# Countries: ID | Subnets: 4884 (was 6411, collapsed 1527) | IPs: ~17,851,648
+# RIR data dates: afrinic=2026-12-14, apnic=2026-12-14, arin=2026-12-14, lacnic=2026-12-12, ripencc=2026-12-13
 #
 /ip firewall address-list
 remove [find where list=GEO_ID and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -3619,6 +3619,8 @@ add address=141.229.140.0/22 list=GEO_ID comment=ID
 add address=141.229.166.0/23 list=GEO_ID comment=ID
 add address=141.229.168.0/22 list=GEO_ID comment=ID
 add address=141.229.176.0/21 list=GEO_ID comment=ID
+add address=141.229.190.0/23 list=GEO_ID comment=ID
+add address=141.229.192.0/22 list=GEO_ID comment=ID
 add address=144.48.12.0/22 list=GEO_ID comment=ID
 add address=144.79.9.0/24 list=GEO_ID comment=ID
 add address=144.79.17.0/24 list=GEO_ID comment=ID
@@ -4406,6 +4408,7 @@ add address=192.150.220.0/24 list=GEO_ID comment=ID
 add address=192.152.86.0/23 list=GEO_ID comment=ID
 add address=192.152.146.0/24 list=GEO_ID comment=ID
 add address=192.156.142.0/24 list=GEO_ID comment=ID
+add address=192.156.156.0/24 list=GEO_ID comment=ID
 add address=192.172.246.0/24 list=GEO_ID comment=ID
 add address=192.188.80.0/24 list=GEO_ID comment=ID
 add address=192.188.85.0/24 list=GEO_ID comment=ID
