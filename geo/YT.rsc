@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — YT
-# Generated: 2026-12-14 13:03 UTC
+# Generated: 2026-12-14 14:08 UTC
 # Source: RIR delegated (5 registries)
 # Countries: YT | Subnets: 1 (was 1, collapsed 0) | IPs: ~1,024
-# RIR data dates: afrinic=2026-12-14, apnic=2026-12-13, arin=2026-12-13, lacnic=2026-12-12, ripencc=2026-12-13
+# RIR data dates: afrinic=2026-12-14, apnic=2026-12-13, arin=2026-12-14, lacnic=2026-12-12, ripencc=2026-12-13
 #
 /ip firewall address-list
 remove [find where list=GEO_YT and (comment~"^PANEL-TEMP-GEO:")=false]
