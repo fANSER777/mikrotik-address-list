@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — MW
-# Generated: 2026-12-15 08:04 UTC
+# Generated: 2026-12-15 17:39 UTC
 # Source: RIR delegated (5 registries)
 # Countries: MW | Subnets: 51 (was 51, collapsed 0) | IPs: ~556,544
-# RIR data dates: afrinic=2026-12-15, apnic=2026-12-14, arin=2026-12-14, lacnic=2026-12-14, ripencc=2026-12-14
+# RIR data dates: afrinic=2026-12-15, apnic=2026-12-15, arin=2026-12-15, lacnic=2026-12-14, ripencc=2026-12-14
 #
 /ip firewall address-list
 remove [find where list=GEO_MW and (comment~"^PANEL-TEMP-GEO:")=false]

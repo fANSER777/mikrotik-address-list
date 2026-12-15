@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — KR
-# Generated: 2026-12-15 08:04 UTC
+# Generated: 2026-12-15 17:39 UTC
 # Source: RIR delegated (5 registries)
-# Countries: KR | Subnets: 1000 (was 2432, collapsed 1432) | IPs: ~112,499,008
-# RIR data dates: afrinic=2026-12-15, apnic=2026-12-14, arin=2026-12-14, lacnic=2026-12-14, ripencc=2026-12-14
+# Countries: KR | Subnets: 1001 (was 2433, collapsed 1432) | IPs: ~112,499,520
+# RIR data dates: afrinic=2026-12-15, apnic=2026-12-15, arin=2026-12-15, lacnic=2026-12-14, ripencc=2026-12-14
 #
 /ip firewall address-list
 remove [find where list=GEO_KR and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -687,6 +687,7 @@ add address=139.150.0.0/16 list=GEO_KR comment=KR
 add address=141.223.0.0/16 list=GEO_KR comment=KR
 add address=141.229.86.0/23 list=GEO_KR comment=KR
 add address=141.229.88.0/23 list=GEO_KR comment=KR
+add address=141.229.198.0/23 list=GEO_KR comment=KR
 add address=143.248.0.0/16 list=GEO_KR comment=KR
 add address=144.48.40.0/21 list=GEO_KR comment=KR
 add address=144.48.92.0/22 list=GEO_KR comment=KR
