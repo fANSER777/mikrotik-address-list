@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BG
-# Generated: 2026-12-14 17:26 UTC
+# Generated: 2026-12-15 02:02 UTC
 # Source: RIR delegated (5 registries)
-# Countries: BG | Subnets: 1351 (was 1842, collapsed 491) | IPs: ~4,350,784
-# RIR data dates: afrinic=2026-12-14, apnic=2026-12-14, arin=2026-12-14, lacnic=2026-12-12, ripencc=2026-12-13
+# Countries: BG | Subnets: 1350 (was 1841, collapsed 491) | IPs: ~4,350,528
+# RIR data dates: afrinic=2026-12-14, apnic=2026-12-14, arin=2026-12-14, lacnic=2026-12-12, ripencc=2026-12-14
 #
 /ip firewall address-list
 remove [find where list=GEO_BG and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -601,7 +601,6 @@ add address=93.123.109.0/24 list=GEO_BG comment=BG
 add address=93.123.110.0/24 list=GEO_BG comment=BG
 add address=93.123.112.0/24 list=GEO_BG comment=BG
 add address=93.123.114.0/23 list=GEO_BG comment=BG
-add address=93.123.116.0/24 list=GEO_BG comment=BG
 add address=93.123.118.0/24 list=GEO_BG comment=BG
 add address=93.123.120.0/21 list=GEO_BG comment=BG
 add address=93.152.128.0/17 list=GEO_BG comment=BG
