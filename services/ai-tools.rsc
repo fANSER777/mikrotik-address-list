@@ -1,5 +1,5 @@
 # AI TOOLS address list — OpenAI + Claude + Grok + Cursor
-# Generated: 2026-12-16 12:57
+# Generated: 2026-12-16 16:12
 # Sources: openai.com/chatgpt-user.json, live OpenAI DNS, docs.claude.com, xAI/Grok and Cursor DNS
 # Note: Google Gemini IPs are included in Google list (/rsc/google.rsc)
 # Subnets: 365 (OpenAI: 364, Claude: 1) | OpenAI DNS /32: 98 | Grok: 6 DNS /32 + 9 FQDN | Cursor: 951 DNS /32 + 15 FQDN
@@ -762,8 +762,8 @@ add address=34.204.57.95/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.204.66.17/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.205.197.108/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.206.11.52/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
-add address=34.206.44.189/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
-add address=34.206.135.75/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
+add address=34.206.44.189/32 list=AI_TOOLS comment=Cursor-DNS
+add address=34.206.135.75/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.206.158.236/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.206.216.145/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.206.242.231/32 list=AI_TOOLS comment=Cursor-DNS
@@ -771,7 +771,7 @@ add address=34.224.77.88/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.224.121.23/32 list=AI_TOOLS comment=Cursor-DNS-repo42.cursor.sh
 add address=34.224.129.253/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.225.66.161/32 list=AI_TOOLS comment=Cursor-DNS
-add address=34.225.159.174/32 list=AI_TOOLS comment=Cursor-DNS
+add address=34.225.159.174/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.225.210.72/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.225.232.4/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.226.46.186/32 list=AI_TOOLS comment=Cursor-DNS
@@ -958,7 +958,7 @@ add address=52.20.228.219/32 list=AI_TOOLS comment=Cursor-DNS
 add address=52.20.230.27/32 list=AI_TOOLS comment=Cursor-DNS
 add address=52.21.84.137/32 list=AI_TOOLS comment=Cursor-DNS
 add address=52.21.101.153/32 list=AI_TOOLS comment=Cursor-DNS
-add address=52.21.130.202/32 list=AI_TOOLS comment=Cursor-DNS
+add address=52.21.130.202/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=52.21.203.67/32 list=AI_TOOLS comment=Cursor-DNS
 add address=52.21.229.22/32 list=AI_TOOLS comment=Cursor-DNS
 add address=52.22.82.129/32 list=AI_TOOLS comment=Cursor-DNS
