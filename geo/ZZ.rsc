@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ZZ
-# Generated: 2026-12-15 23:41 UTC
+# Generated: 2026-12-16 05:42 UTC
 # Source: RIR delegated (5 registries)
-# Countries: ZZ | Subnets: 606 (was 607, collapsed 1) | IPs: ~5,096,192
-# RIR data dates: afrinic=2026-12-15, apnic=2026-12-15, arin=2026-12-15, lacnic=2026-12-14, ripencc=2026-12-15
+# Countries: ZZ | Subnets: 608 (was 609, collapsed 1) | IPs: ~5,094,656
+# RIR data dates: afrinic=2026-12-16, apnic=2026-12-15, arin=2026-12-15, lacnic=2026-12-15, ripencc=2026-12-15
 #
 /ip firewall address-list
 remove [find where list=GEO_ZZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -173,7 +173,8 @@ add address=102.200.13.0/24 list=GEO_ZZ comment=ZZ
 add address=102.200.24.0/21 list=GEO_ZZ comment=ZZ
 add address=102.200.32.0/19 list=GEO_ZZ comment=ZZ
 add address=102.200.64.0/19 list=GEO_ZZ comment=ZZ
-add address=102.200.96.0/20 list=GEO_ZZ comment=ZZ
+add address=102.200.96.0/21 list=GEO_ZZ comment=ZZ
+add address=102.200.104.0/22 list=GEO_ZZ comment=ZZ
 add address=102.200.124.0/23 list=GEO_ZZ comment=ZZ
 add address=102.200.212.0/22 list=GEO_ZZ comment=ZZ
 add address=102.203.20.0/22 list=GEO_ZZ comment=ZZ
@@ -490,7 +491,7 @@ add address=196.49.119.0/24 list=GEO_ZZ comment=ZZ
 add address=196.49.123.0/24 list=GEO_ZZ comment=ZZ
 add address=196.49.125.0/24 list=GEO_ZZ comment=ZZ
 add address=196.49.129.0/24 list=GEO_ZZ comment=ZZ
-add address=196.49.130.0/23 list=GEO_ZZ comment=ZZ
+add address=196.49.131.0/24 list=GEO_ZZ comment=ZZ
 add address=196.49.132.0/22 list=GEO_ZZ comment=ZZ
 add address=196.49.136.0/21 list=GEO_ZZ comment=ZZ
 add address=196.49.144.0/20 list=GEO_ZZ comment=ZZ
@@ -557,7 +558,8 @@ add address=196.60.161.0/24 list=GEO_ZZ comment=ZZ
 add address=196.60.165.0/24 list=GEO_ZZ comment=ZZ
 add address=196.60.167.0/24 list=GEO_ZZ comment=ZZ
 add address=196.60.171.0/24 list=GEO_ZZ comment=ZZ
-add address=196.60.172.0/22 list=GEO_ZZ comment=ZZ
+add address=196.60.173.0/24 list=GEO_ZZ comment=ZZ
+add address=196.60.174.0/23 list=GEO_ZZ comment=ZZ
 add address=196.60.176.0/20 list=GEO_ZZ comment=ZZ
 add address=196.60.192.0/19 list=GEO_ZZ comment=ZZ
 add address=196.60.224.0/20 list=GEO_ZZ comment=ZZ
