@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SK
-# Generated: 2026-12-17 03:39 UTC
+# Generated: 2026-12-17 09:41 UTC
 # Source: RIR delegated (5 registries)
 # Countries: SK | Subnets: 413 (was 449, collapsed 36) | IPs: ~2,684,672
-# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-16, ripencc=2026-12-16
+# RIR data dates: afrinic=2026-12-17, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-16, ripencc=2026-12-16
 #
 /ip firewall address-list
 remove [find where list=GEO_SK and (comment~"^PANEL-TEMP-GEO:")=false]
