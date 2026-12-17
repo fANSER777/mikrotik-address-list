@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — AL
-# Generated: 2026-12-16 21:37 UTC
+# Generated: 2026-12-17 03:39 UTC
 # Source: RIR delegated (5 registries)
-# Countries: AL | Subnets: 236 (was 246, collapsed 10) | IPs: ~507,968
-# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-15, ripencc=2026-12-15
+# Countries: AL | Subnets: 237 (was 247, collapsed 10) | IPs: ~508,480
+# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-16, ripencc=2026-12-16
 #
 /ip firewall address-list
 remove [find where list=GEO_AL and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -120,6 +120,7 @@ add address=144.48.52.0/22 list=GEO_AL comment=AL
 add address=146.0.16.0/21 list=GEO_AL comment=AL
 add address=147.78.160.0/22 list=GEO_AL comment=AL
 add address=149.245.214.0/23 list=GEO_AL comment=AL
+add address=149.245.230.0/23 list=GEO_AL comment=AL
 add address=151.123.186.0/23 list=GEO_AL comment=AL
 add address=153.56.250.0/24 list=GEO_AL comment=AL
 add address=157.173.38.0/23 list=GEO_AL comment=AL

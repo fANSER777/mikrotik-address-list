@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — GR
-# Generated: 2026-12-16 21:37 UTC
+# Generated: 2026-12-17 03:39 UTC
 # Source: RIR delegated (5 registries)
-# Countries: GR | Subnets: 445 (was 477, collapsed 32) | IPs: ~5,726,336
-# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-15, ripencc=2026-12-15
+# Countries: GR | Subnets: 446 (was 478, collapsed 32) | IPs: ~5,727,360
+# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-16, ripencc=2026-12-16
 #
 /ip firewall address-list
 remove [find where list=GEO_GR and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -281,6 +281,7 @@ add address=185.220.16.0/22 list=GEO_GR comment=GR
 add address=185.226.64.0/22 list=GEO_GR comment=GR
 add address=185.229.132.0/24 list=GEO_GR comment=GR
 add address=185.232.240.0/22 list=GEO_GR comment=GR
+add address=185.234.16.0/22 list=GEO_GR comment=GR
 add address=185.236.140.0/24 list=GEO_GR comment=GR
 add address=185.237.216.0/23 list=GEO_GR comment=GR
 add address=185.243.2.0/24 list=GEO_GR comment=GR

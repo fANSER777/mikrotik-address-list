@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — DE
-# Generated: 2026-12-16 21:37 UTC
+# Generated: 2026-12-17 03:39 UTC
 # Source: RIR delegated (5 registries)
-# Countries: DE | Subnets: 8749 (was 11100, collapsed 2351) | IPs: ~126,455,360
-# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-15, ripencc=2026-12-15
+# Countries: DE | Subnets: 8754 (was 11105, collapsed 2351) | IPs: ~126,449,472
+# RIR data dates: afrinic=2026-12-16, apnic=2026-12-16, arin=2026-12-16, lacnic=2026-12-16, ripencc=2026-12-16
 #
 /ip firewall address-list
 remove [find where list=GEO_DE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1361,15 +1361,19 @@ add address=80.94.128.0/20 list=GEO_DE comment=DE
 add address=80.95.144.0/20 list=GEO_DE comment=DE
 add address=80.128.0.0/11 list=GEO_DE comment=DE
 add address=80.171.0.0/16 list=GEO_DE comment=DE
+add address=80.173.120.0/21 list=GEO_DE comment=DE
 add address=80.173.138.0/23 list=GEO_DE comment=DE
 add address=80.173.208.0/20 list=GEO_DE comment=DE
 add address=80.187.0.0/16 list=GEO_DE comment=DE
 add address=80.190.4.0/22 list=GEO_DE comment=DE
-add address=80.190.8.0/21 list=GEO_DE comment=DE
-add address=80.190.16.0/20 list=GEO_DE comment=DE
-add address=80.190.32.0/19 list=GEO_DE comment=DE
+add address=80.190.24.0/21 list=GEO_DE comment=DE
+add address=80.190.32.0/21 list=GEO_DE comment=DE
+add address=80.190.48.0/20 list=GEO_DE comment=DE
 add address=80.190.64.0/18 list=GEO_DE comment=DE
-add address=80.190.128.0/17 list=GEO_DE comment=DE
+add address=80.190.128.0/18 list=GEO_DE comment=DE
+add address=80.190.192.0/19 list=GEO_DE comment=DE
+add address=80.190.224.0/21 list=GEO_DE comment=DE
+add address=80.190.240.0/20 list=GEO_DE comment=DE
 add address=80.208.208.0/21 list=GEO_DE comment=DE
 add address=80.208.232.0/21 list=GEO_DE comment=DE
 add address=80.208.255.0/24 list=GEO_DE comment=DE
@@ -1620,6 +1624,7 @@ add address=84.200.0.0/16 list=GEO_DE comment=DE
 add address=84.201.0.0/17 list=GEO_DE comment=DE
 add address=84.207.0.0/16 list=GEO_DE comment=DE
 add address=84.242.16.0/20 list=GEO_DE comment=DE
+add address=84.243.190.0/24 list=GEO_DE comment=DE
 add address=84.245.128.0/18 list=GEO_DE comment=DE
 add address=84.246.64.0/21 list=GEO_DE comment=DE
 add address=84.246.120.0/21 list=GEO_DE comment=DE
