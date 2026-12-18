@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — MD
-# Generated: 2026-12-17 18:04 UTC
+# Generated: 2026-12-18 00:05 UTC
 # Source: RIR delegated (5 registries)
-# Countries: MD | Subnets: 346 (was 348, collapsed 2) | IPs: ~1,210,112
-# RIR data dates: afrinic=2026-12-17, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-16, ripencc=2026-12-16
+# Countries: MD | Subnets: 347 (was 349, collapsed 2) | IPs: ~1,226,496
+# RIR data dates: afrinic=2026-12-17, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-16, ripencc=2026-12-17
 #
 /ip firewall address-list
 remove [find where list=GEO_MD and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -343,6 +343,7 @@ add address=195.216.156.0/22 list=GEO_MD comment=MD
 add address=195.216.248.0/24 list=GEO_MD comment=MD
 add address=195.226.210.0/24 list=GEO_MD comment=MD
 add address=206.15.48.0/20 list=GEO_MD comment=MD
+add address=206.187.128.0/18 list=GEO_MD comment=MD
 add address=212.0.192.0/19 list=GEO_MD comment=MD
 add address=212.6.48.0/24 list=GEO_MD comment=MD
 add address=212.28.64.0/19 list=GEO_MD comment=MD

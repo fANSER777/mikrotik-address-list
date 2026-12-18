@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NL
-# Generated: 2026-12-17 18:04 UTC
+# Generated: 2026-12-18 00:05 UTC
 # Source: RIR delegated (5 registries)
-# Countries: NL | Subnets: 5797 (was 6458, collapsed 661) | IPs: ~48,039,200
-# RIR data dates: afrinic=2026-12-17, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-16, ripencc=2026-12-16
+# Countries: NL | Subnets: 5796 (was 6457, collapsed 661) | IPs: ~48,038,176
+# RIR data dates: afrinic=2026-12-17, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-16, ripencc=2026-12-17
 #
 /ip firewall address-list
 remove [find where list=GEO_NL and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -3055,7 +3055,6 @@ add address=185.58.56.0/22 list=GEO_NL comment=NL
 add address=185.58.148.0/22 list=GEO_NL comment=NL
 add address=185.58.236.0/22 list=GEO_NL comment=NL
 add address=185.59.36.0/22 list=GEO_NL comment=NL
-add address=185.60.60.0/22 list=GEO_NL comment=NL
 add address=185.60.156.0/22 list=GEO_NL comment=NL
 add address=185.60.252.0/22 list=GEO_NL comment=NL
 add address=185.61.52.0/22 list=GEO_NL comment=NL
