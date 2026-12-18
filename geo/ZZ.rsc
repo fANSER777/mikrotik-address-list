@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ZZ
-# Generated: 2026-12-18 00:05 UTC
+# Generated: 2026-12-18 06:06 UTC
 # Source: RIR delegated (5 registries)
-# Countries: ZZ | Subnets: 606 (was 607, collapsed 1) | IPs: ~5,091,072
-# RIR data dates: afrinic=2026-12-17, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-16, ripencc=2026-12-17
+# Countries: ZZ | Subnets: 606 (was 607, collapsed 1) | IPs: ~5,088,000
+# RIR data dates: afrinic=2026-12-18, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-17, ripencc=2026-12-17
 #
 /ip firewall address-list
 remove [find where list=GEO_ZZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -172,8 +172,8 @@ add address=102.192.0.0/13 list=GEO_ZZ comment=ZZ
 add address=102.200.13.0/24 list=GEO_ZZ comment=ZZ
 add address=102.200.28.0/22 list=GEO_ZZ comment=ZZ
 add address=102.200.32.0/19 list=GEO_ZZ comment=ZZ
-add address=102.200.64.0/19 list=GEO_ZZ comment=ZZ
-add address=102.200.96.0/22 list=GEO_ZZ comment=ZZ
+add address=102.200.64.0/20 list=GEO_ZZ comment=ZZ
+add address=102.200.80.0/21 list=GEO_ZZ comment=ZZ
 add address=102.200.212.0/22 list=GEO_ZZ comment=ZZ
 add address=102.203.20.0/22 list=GEO_ZZ comment=ZZ
 add address=102.203.24.0/21 list=GEO_ZZ comment=ZZ
