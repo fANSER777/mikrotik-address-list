@@ -1,12 +1,13 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BR
-# Generated: 2026-12-18 06:06 UTC
+# Generated: 2026-12-18 18:10 UTC
 # Source: RIR delegated (5 registries)
-# Countries: BR | Subnets: 5247 (was 13407, collapsed 8160) | IPs: ~77,960,704
-# RIR data dates: afrinic=2026-12-18, apnic=2026-12-17, arin=2026-12-17, lacnic=2026-12-17, ripencc=2026-12-17
+# Countries: BR | Subnets: 5248 (was 13408, collapsed 8160) | IPs: ~77,960,960
+# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-17
 #
 /ip firewall address-list
 remove [find where list=GEO_BR and (comment~"^PANEL-TEMP-GEO:")=false]
+add address=23.143.252.0/24 list=GEO_BR comment=BR
 add address=23.167.244.0/24 list=GEO_BR comment=BR
 add address=23.168.164.0/24 list=GEO_BR comment=BR
 add address=23.168.188.0/24 list=GEO_BR comment=BR
