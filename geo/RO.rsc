@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — RO
-# Generated: 2026-12-18 18:10 UTC
+# Generated: 2026-12-19 00:11 UTC
 # Source: RIR delegated (5 registries)
-# Countries: RO | Subnets: 2467 (was 2867, collapsed 400) | IPs: ~7,885,184
-# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-17
+# Countries: RO | Subnets: 2465 (was 2865, collapsed 400) | IPs: ~7,883,136
+# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-18
 #
 /ip firewall address-list
 remove [find where list=GEO_RO and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -136,7 +136,6 @@ add address=45.134.48.0/22 list=GEO_RO comment=RO
 add address=45.134.160.0/22 list=GEO_RO comment=RO
 add address=45.134.242.0/24 list=GEO_RO comment=RO
 add address=45.135.224.0/22 list=GEO_RO comment=RO
-add address=45.136.40.0/22 list=GEO_RO comment=RO
 add address=45.137.0.0/22 list=GEO_RO comment=RO
 add address=45.138.64.0/22 list=GEO_RO comment=RO
 add address=45.138.96.0/22 list=GEO_RO comment=RO
@@ -1548,7 +1547,6 @@ add address=185.63.4.0/22 list=GEO_RO comment=RO
 add address=185.63.136.0/22 list=GEO_RO comment=RO
 add address=185.64.92.0/22 list=GEO_RO comment=RO
 add address=185.69.240.0/22 list=GEO_RO comment=RO
-add address=185.72.240.0/22 list=GEO_RO comment=RO
 add address=185.75.52.0/22 list=GEO_RO comment=RO
 add address=185.75.240.0/22 list=GEO_RO comment=RO
 add address=185.76.52.0/22 list=GEO_RO comment=RO

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — HU
-# Generated: 2026-12-18 18:10 UTC
+# Generated: 2026-12-19 00:11 UTC
 # Source: RIR delegated (5 registries)
-# Countries: HU | Subnets: 656 (was 920, collapsed 264) | IPs: ~5,922,048
-# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-17
+# Countries: HU | Subnets: 657 (was 921, collapsed 264) | IPs: ~5,922,560
+# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-18
 #
 /ip firewall address-list
 remove [find where list=GEO_HU and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -203,6 +203,7 @@ add address=89.147.112.0/21 list=GEO_HU comment=HU
 add address=89.147.124.0/22 list=GEO_HU comment=HU
 add address=89.148.64.0/18 list=GEO_HU comment=HU
 add address=89.186.96.0/19 list=GEO_HU comment=HU
+add address=89.213.136.0/23 list=GEO_HU comment=HU
 add address=89.223.128.0/17 list=GEO_HU comment=HU
 add address=89.251.32.0/20 list=GEO_HU comment=HU
 add address=91.82.0.0/15 list=GEO_HU comment=HU

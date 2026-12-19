@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — DE
-# Generated: 2026-12-18 18:10 UTC
+# Generated: 2026-12-19 00:11 UTC
 # Source: RIR delegated (5 registries)
-# Countries: DE | Subnets: 8757 (was 11108, collapsed 2351) | IPs: ~126,451,776
-# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-17
+# Countries: DE | Subnets: 8762 (was 11113, collapsed 2351) | IPs: ~126,649,664
+# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-18
 #
 /ip firewall address-list
 remove [find where list=GEO_DE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -1038,7 +1038,9 @@ add address=51.8.0.0/16 list=GEO_DE comment=DE
 add address=51.18.0.0/16 list=GEO_DE comment=DE
 add address=51.72.0.0/15 list=GEO_DE comment=DE
 add address=51.74.0.0/16 list=GEO_DE comment=DE
+add address=51.151.0.0/16 list=GEO_DE comment=DE
 add address=51.172.0.0/15 list=GEO_DE comment=DE
+add address=51.180.0.0/15 list=GEO_DE comment=DE
 add address=51.224.0.0/15 list=GEO_DE comment=DE
 add address=53.0.0.0/8 list=GEO_DE comment=DE
 add address=61.8.128.0/19 list=GEO_DE comment=DE
@@ -3041,6 +3043,7 @@ add address=144.145.0.0/16 list=GEO_DE comment=DE
 add address=145.11.64.0/18 list=GEO_DE comment=DE
 add address=145.11.128.0/22 list=GEO_DE comment=DE
 add address=145.11.136.0/24 list=GEO_DE comment=DE
+add address=145.11.158.0/23 list=GEO_DE comment=DE
 add address=145.14.128.0/19 list=GEO_DE comment=DE
 add address=145.14.192.0/20 list=GEO_DE comment=DE
 add address=145.14.224.0/20 list=GEO_DE comment=DE
@@ -3192,6 +3195,7 @@ add address=149.245.192.0/20 list=GEO_DE comment=DE
 add address=149.245.208.0/24 list=GEO_DE comment=DE
 add address=149.245.221.0/24 list=GEO_DE comment=DE
 add address=149.245.222.0/24 list=GEO_DE comment=DE
+add address=149.245.226.0/23 list=GEO_DE comment=DE
 add address=149.245.238.0/24 list=GEO_DE comment=DE
 add address=149.245.243.0/24 list=GEO_DE comment=DE
 add address=149.246.0.0/15 list=GEO_DE comment=DE
@@ -3226,6 +3230,7 @@ add address=153.17.0.0/16 list=GEO_DE comment=DE
 add address=153.52.64.0/18 list=GEO_DE comment=DE
 add address=153.56.143.0/24 list=GEO_DE comment=DE
 add address=153.56.228.0/22 list=GEO_DE comment=DE
+add address=153.56.248.0/24 list=GEO_DE comment=DE
 add address=153.60.32.0/19 list=GEO_DE comment=DE
 add address=153.60.192.0/18 list=GEO_DE comment=DE
 add address=153.76.32.0/19 list=GEO_DE comment=DE
