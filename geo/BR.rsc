@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — BR
-# Generated: 2026-12-19 00:11 UTC
+# Generated: 2026-12-19 06:13 UTC
 # Source: RIR delegated (5 registries)
-# Countries: BR | Subnets: 5248 (was 13408, collapsed 8160) | IPs: ~77,960,960
-# RIR data dates: afrinic=2026-12-18, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-17, ripencc=2026-12-18
+# Countries: BR | Subnets: 5241 (was 13414, collapsed 8173) | IPs: ~77,964,288
+# RIR data dates: afrinic=2026-12-19, apnic=2026-12-18, arin=2026-12-18, lacnic=2026-12-18, ripencc=2026-12-18
 #
 /ip firewall address-list
 remove [find where list=GEO_BR and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -107,8 +107,7 @@ add address=45.65.184.0/22 list=GEO_BR comment=BR
 add address=45.65.192.0/21 list=GEO_BR comment=BR
 add address=45.65.201.0/24 list=GEO_BR comment=BR
 add address=45.65.204.0/22 list=GEO_BR comment=BR
-add address=45.65.208.0/21 list=GEO_BR comment=BR
-add address=45.65.220.0/22 list=GEO_BR comment=BR
+add address=45.65.208.0/20 list=GEO_BR comment=BR
 add address=45.65.228.0/22 list=GEO_BR comment=BR
 add address=45.65.236.0/22 list=GEO_BR comment=BR
 add address=45.65.253.0/24 list=GEO_BR comment=BR
@@ -1671,8 +1670,7 @@ add address=138.97.180.0/22 list=GEO_BR comment=BR
 add address=138.97.184.0/21 list=GEO_BR comment=BR
 add address=138.97.192.0/21 list=GEO_BR comment=BR
 add address=138.97.204.0/22 list=GEO_BR comment=BR
-add address=138.97.208.0/21 list=GEO_BR comment=BR
-add address=138.97.216.0/22 list=GEO_BR comment=BR
+add address=138.97.208.0/20 list=GEO_BR comment=BR
 add address=138.97.224.0/21 list=GEO_BR comment=BR
 add address=138.97.232.0/22 list=GEO_BR comment=BR
 add address=138.97.240.0/21 list=GEO_BR comment=BR
@@ -1734,6 +1732,7 @@ add address=138.118.64.0/20 list=GEO_BR comment=BR
 add address=138.118.84.0/22 list=GEO_BR comment=BR
 add address=138.118.88.0/21 list=GEO_BR comment=BR
 add address=138.118.96.0/21 list=GEO_BR comment=BR
+add address=138.118.108.0/22 list=GEO_BR comment=BR
 add address=138.118.120.0/22 list=GEO_BR comment=BR
 add address=138.118.128.0/20 list=GEO_BR comment=BR
 add address=138.118.148.0/22 list=GEO_BR comment=BR
@@ -3576,13 +3575,7 @@ add address=186.219.32.0/20 list=GEO_BR comment=BR
 add address=186.219.52.0/22 list=GEO_BR comment=BR
 add address=186.219.56.0/21 list=GEO_BR comment=BR
 add address=186.219.64.0/18 list=GEO_BR comment=BR
-add address=186.219.128.0/18 list=GEO_BR comment=BR
-add address=186.219.192.0/19 list=GEO_BR comment=BR
-add address=186.219.224.0/20 list=GEO_BR comment=BR
-add address=186.219.240.0/21 list=GEO_BR comment=BR
-add address=186.219.248.0/22 list=GEO_BR comment=BR
-add address=186.219.252.0/23 list=GEO_BR comment=BR
-add address=186.219.254.0/24 list=GEO_BR comment=BR
+add address=186.219.128.0/17 list=GEO_BR comment=BR
 add address=186.220.0.0/14 list=GEO_BR comment=BR
 add address=186.224.0.0/12 list=GEO_BR comment=BR
 add address=186.240.128.0/21 list=GEO_BR comment=BR
