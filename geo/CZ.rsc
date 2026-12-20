@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CZ
-# Generated: 2026-12-20 00:17 UTC
+# Generated: 2026-12-20 06:18 UTC
 # Source: RIR delegated (5 registries)
 # Countries: CZ | Subnets: 1586 (was 1807, collapsed 221) | IPs: ~9,560,768
-# RIR data dates: afrinic=2026-12-19, apnic=2026-12-19, arin=2026-12-19, lacnic=2026-12-18, ripencc=2026-12-19
+# RIR data dates: afrinic=2026-12-20, apnic=2026-12-19, arin=2026-12-19, lacnic=2026-12-18, ripencc=2026-12-19
 #
 /ip firewall address-list
 remove [find where list=GEO_CZ and (comment~"^PANEL-TEMP-GEO:")=false]
