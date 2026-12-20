@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — MV
-# Generated: 2026-12-19 18:16 UTC
+# Generated: 2026-12-20 00:17 UTC
 # Source: RIR delegated (5 registries)
 # Countries: MV | Subnets: 44 (was 46, collapsed 2) | IPs: ~93,952
-# RIR data dates: afrinic=2026-12-19, apnic=2026-12-19, arin=2026-12-19, lacnic=2026-12-18, ripencc=2026-12-18
+# RIR data dates: afrinic=2026-12-19, apnic=2026-12-19, arin=2026-12-19, lacnic=2026-12-18, ripencc=2026-12-19
 #
 /ip firewall address-list
 remove [find where list=GEO_MV and (comment~"^PANEL-TEMP-GEO:")=false]
