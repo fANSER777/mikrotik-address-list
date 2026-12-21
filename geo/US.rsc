@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — US
-# Generated: 2026-12-21 06:24 UTC
+# Generated: 2026-12-21 16:35 UTC
 # Source: RIR delegated (5 registries)
-# Countries: US | Subnets: 30265 (was 71021, collapsed 40756) | IPs: ~1,606,921,888
-# RIR data dates: afrinic=2026-12-21, apnic=2026-12-19, arin=2026-12-20, lacnic=2026-12-18, ripencc=2026-12-20
+# Countries: US | Subnets: 30271 (was 71020, collapsed 40749) | IPs: ~1,606,896,032
+# RIR data dates: afrinic=2026-12-21, apnic=2026-12-21, arin=2026-12-21, lacnic=2026-12-18, ripencc=2026-12-20
 #
 /ip firewall address-list
 remove [find where list=GEO_US and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -826,7 +826,6 @@ add address=23.140.20.0/24 list=GEO_US comment=US
 add address=23.140.24.0/24 list=GEO_US comment=US
 add address=23.140.28.0/24 list=GEO_US comment=US
 add address=23.140.32.0/24 list=GEO_US comment=US
-add address=23.140.36.0/24 list=GEO_US comment=US
 add address=23.140.44.0/24 list=GEO_US comment=US
 add address=23.140.48.0/24 list=GEO_US comment=US
 add address=23.140.56.0/24 list=GEO_US comment=US
@@ -11899,7 +11898,9 @@ add address=153.61.0.0/16 list=GEO_US comment=US
 add address=153.62.0.0/15 list=GEO_US comment=US
 add address=153.64.0.0/14 list=GEO_US comment=US
 add address=153.69.0.0/16 list=GEO_US comment=US
-add address=153.70.0.0/15 list=GEO_US comment=US
+add address=153.70.0.0/17 list=GEO_US comment=US
+add address=153.70.128.0/18 list=GEO_US comment=US
+add address=153.71.0.0/16 list=GEO_US comment=US
 add address=153.72.0.0/15 list=GEO_US comment=US
 add address=153.74.0.0/16 list=GEO_US comment=US
 add address=153.75.0.0/19 list=GEO_US comment=US
@@ -14313,7 +14314,9 @@ add address=169.128.176.0/20 list=GEO_US comment=US
 add address=169.128.192.0/20 list=GEO_US comment=US
 add address=169.128.208.0/21 list=GEO_US comment=US
 add address=169.128.220.0/22 list=GEO_US comment=US
-add address=169.128.224.0/19 list=GEO_US comment=US
+add address=169.128.228.0/22 list=GEO_US comment=US
+add address=169.128.232.0/21 list=GEO_US comment=US
+add address=169.128.240.0/20 list=GEO_US comment=US
 add address=169.130.0.0/15 list=GEO_US comment=US
 add address=169.132.0.0/14 list=GEO_US comment=US
 add address=169.136.0.0/18 list=GEO_US comment=US
@@ -26254,7 +26257,10 @@ add address=204.225.223.0/24 list=GEO_US comment=US
 add address=204.225.228.0/23 list=GEO_US comment=US
 add address=204.225.239.0/24 list=GEO_US comment=US
 add address=204.227.0.0/16 list=GEO_US comment=US
-add address=204.228.0.0/15 list=GEO_US comment=US
+add address=204.228.0.0/16 list=GEO_US comment=US
+add address=204.229.32.0/19 list=GEO_US comment=US
+add address=204.229.64.0/18 list=GEO_US comment=US
+add address=204.229.128.0/17 list=GEO_US comment=US
 add address=204.230.0.0/16 list=GEO_US comment=US
 add address=204.231.0.0/17 list=GEO_US comment=US
 add address=204.231.128.0/18 list=GEO_US comment=US

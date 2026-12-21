@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CY
-# Generated: 2026-12-21 06:24 UTC
+# Generated: 2026-12-21 16:35 UTC
 # Source: RIR delegated (5 registries)
-# Countries: CY | Subnets: 516 (was 567, collapsed 51) | IPs: ~1,325,120
-# RIR data dates: afrinic=2026-12-21, apnic=2026-12-19, arin=2026-12-20, lacnic=2026-12-18, ripencc=2026-12-20
+# Countries: CY | Subnets: 517 (was 568, collapsed 51) | IPs: ~1,325,632
+# RIR data dates: afrinic=2026-12-21, apnic=2026-12-21, arin=2026-12-21, lacnic=2026-12-18, ripencc=2026-12-20
 #
 /ip firewall address-list
 remove [find where list=GEO_CY and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -481,6 +481,7 @@ add address=195.225.112.0/22 list=GEO_CY comment=CY
 add address=195.226.82.0/23 list=GEO_CY comment=CY
 add address=195.226.84.0/22 list=GEO_CY comment=CY
 add address=195.226.88.0/21 list=GEO_CY comment=CY
+add address=202.46.134.0/23 list=GEO_CY comment=CY
 add address=202.50.102.0/24 list=GEO_CY comment=CY
 add address=203.13.32.0/24 list=GEO_CY comment=CY
 add address=203.17.126.0/24 list=GEO_CY comment=CY
