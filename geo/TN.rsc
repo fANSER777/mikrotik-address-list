@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — TN
-# Generated: 2026-12-22 04:39 UTC
+# Generated: 2026-12-22 10:40 UTC
 # Source: RIR delegated (5 registries)
 # Countries: TN | Subnets: 44 (was 45, collapsed 1) | IPs: ~7,877,632
-# RIR data dates: afrinic=2026-12-21, apnic=2026-12-21, arin=2026-12-21, lacnic=2026-12-21, ripencc=2026-12-21
+# RIR data dates: afrinic=2026-12-22, apnic=2026-12-21, arin=2026-12-21, lacnic=2026-12-21, ripencc=2026-12-21
 #
 /ip firewall address-list
 remove [find where list=GEO_TN and (comment~"^PANEL-TEMP-GEO:")=false]
