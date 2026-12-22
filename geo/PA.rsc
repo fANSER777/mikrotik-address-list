@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — PA
-# Generated: 2026-12-21 16:35 UTC
+# Generated: 2026-12-22 04:39 UTC
 # Source: RIR delegated (5 registries)
-# Countries: PA | Subnets: 159 (was 186, collapsed 27) | IPs: ~2,188,800
-# RIR data dates: afrinic=2026-12-21, apnic=2026-12-21, arin=2026-12-21, lacnic=2026-12-18, ripencc=2026-12-20
+# Countries: PA | Subnets: 160 (was 187, collapsed 27) | IPs: ~2,254,336
+# RIR data dates: afrinic=2026-12-21, apnic=2026-12-21, arin=2026-12-21, lacnic=2026-12-21, ripencc=2026-12-21
 #
 /ip firewall address-list
 remove [find where list=GEO_PA and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -55,6 +55,7 @@ add address=149.174.0.0/16 list=GEO_PA comment=PA
 add address=153.53.0.0/16 list=GEO_PA comment=PA
 add address=153.54.0.0/16 list=GEO_PA comment=PA
 add address=160.20.246.0/24 list=GEO_PA comment=PA
+add address=163.154.0.0/16 list=GEO_PA comment=PA
 add address=164.163.8.0/22 list=GEO_PA comment=PA
 add address=164.163.244.0/22 list=GEO_PA comment=PA
 add address=167.150.153.0/24 list=GEO_PA comment=PA
