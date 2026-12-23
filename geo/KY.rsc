@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — KY
-# Generated: 2026-12-23 10:46 UTC
+# Generated: 2026-12-23 16:47 UTC
 # Source: RIR delegated (5 registries)
-# Countries: KY | Subnets: 37 (was 37, collapsed 0) | IPs: ~91,136
-# RIR data dates: afrinic=2026-12-23, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-22, ripencc=2026-12-22
+# Countries: KY | Subnets: 38 (was 38, collapsed 0) | IPs: ~99,328
+# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-22, ripencc=2026-12-22
 #
 /ip firewall address-list
 remove [find where list=GEO_KY and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -39,6 +39,7 @@ add address=207.211.224.0/21 list=GEO_KY comment=KY
 add address=208.82.216.0/22 list=GEO_KY comment=KY
 add address=208.157.144.0/21 list=GEO_KY comment=KY
 add address=208.168.224.0/19 list=GEO_KY comment=KY
+add address=208.169.64.0/19 list=GEO_KY comment=KY
 add address=209.27.52.0/22 list=GEO_KY comment=KY
 add address=209.27.60.0/22 list=GEO_KY comment=KY
 add address=216.25.44.0/22 list=GEO_KY comment=KY
