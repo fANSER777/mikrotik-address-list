@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — FJ
-# Generated: 2026-12-22 16:42 UTC
+# Generated: 2026-12-23 04:45 UTC
 # Source: RIR delegated (5 registries)
 # Countries: FJ | Subnets: 39 (was 41, collapsed 2) | IPs: ~144,640
-# RIR data dates: afrinic=2026-12-22, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-21, ripencc=2026-12-21
+# RIR data dates: afrinic=2026-12-22, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-22, ripencc=2026-12-22
 #
 /ip firewall address-list
 remove [find where list=GEO_FJ and (comment~"^PANEL-TEMP-GEO:")=false]

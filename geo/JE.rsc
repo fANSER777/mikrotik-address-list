@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — JE
-# Generated: 2026-12-22 16:42 UTC
+# Generated: 2026-12-23 04:45 UTC
 # Source: RIR delegated (5 registries)
-# Countries: JE | Subnets: 47 (was 49, collapsed 2) | IPs: ~156,416
-# RIR data dates: afrinic=2026-12-22, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-21, ripencc=2026-12-21
+# Countries: JE | Subnets: 48 (was 50, collapsed 2) | IPs: ~156,672
+# RIR data dates: afrinic=2026-12-22, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-22, ripencc=2026-12-22
 #
 /ip firewall address-list
 remove [find where list=GEO_JE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -12,6 +12,7 @@ add address=5.42.128.0/21 list=GEO_JE comment=JE
 add address=31.186.112.0/21 list=GEO_JE comment=JE
 add address=37.156.38.0/23 list=GEO_JE comment=JE
 add address=46.254.248.0/21 list=GEO_JE comment=JE
+add address=80.224.176.0/24 list=GEO_JE comment=JE
 add address=81.20.176.0/20 list=GEO_JE comment=JE
 add address=82.112.128.0/19 list=GEO_JE comment=JE
 add address=83.137.248.0/21 list=GEO_JE comment=JE

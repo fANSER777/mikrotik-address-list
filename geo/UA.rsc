@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — UA
-# Generated: 2026-12-22 16:43 UTC
+# Generated: 2026-12-23 04:45 UTC
 # Source: RIR delegated (5 registries)
-# Countries: UA | Subnets: 2663 (was 2919, collapsed 256) | IPs: ~9,091,456
-# RIR data dates: afrinic=2026-12-22, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-21, ripencc=2026-12-21
+# Countries: UA | Subnets: 2666 (was 2920, collapsed 254) | IPs: ~9,088,128
+# RIR data dates: afrinic=2026-12-22, apnic=2026-12-22, arin=2026-12-22, lacnic=2026-12-22, ripencc=2026-12-22
 #
 /ip firewall address-list
 remove [find where list=GEO_UA and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -514,7 +514,8 @@ add address=91.200.40.0/22 list=GEO_UA comment=UA
 add address=91.200.52.0/22 list=GEO_UA comment=UA
 add address=91.200.56.0/22 list=GEO_UA comment=UA
 add address=91.200.60.0/24 list=GEO_UA comment=UA
-add address=91.200.72.0/22 list=GEO_UA comment=UA
+add address=91.200.72.0/23 list=GEO_UA comment=UA
+add address=91.200.74.0/24 list=GEO_UA comment=UA
 add address=91.200.80.0/22 list=GEO_UA comment=UA
 add address=91.200.112.0/22 list=GEO_UA comment=UA
 add address=91.200.124.0/22 list=GEO_UA comment=UA
@@ -1065,7 +1066,10 @@ add address=95.67.0.0/17 list=GEO_UA comment=UA
 add address=95.109.128.0/17 list=GEO_UA comment=UA
 add address=95.128.195.0/24 list=GEO_UA comment=UA
 add address=95.132.0.0/16 list=GEO_UA comment=UA
-add address=95.133.0.0/18 list=GEO_UA comment=UA
+add address=95.133.0.0/19 list=GEO_UA comment=UA
+add address=95.133.36.0/22 list=GEO_UA comment=UA
+add address=95.133.40.0/21 list=GEO_UA comment=UA
+add address=95.133.48.0/20 list=GEO_UA comment=UA
 add address=95.133.64.0/19 list=GEO_UA comment=UA
 add address=95.133.144.0/22 list=GEO_UA comment=UA
 add address=95.133.174.0/23 list=GEO_UA comment=UA
@@ -1171,7 +1175,6 @@ add address=176.97.205.0/24 list=GEO_UA comment=UA
 add address=176.98.0.0/19 list=GEO_UA comment=UA
 add address=176.98.64.0/19 list=GEO_UA comment=UA
 add address=176.100.0.0/19 list=GEO_UA comment=UA
-add address=176.100.56.0/21 list=GEO_UA comment=UA
 add address=176.101.192.0/19 list=GEO_UA comment=UA
 add address=176.102.32.0/19 list=GEO_UA comment=UA
 add address=176.102.192.0/19 list=GEO_UA comment=UA
