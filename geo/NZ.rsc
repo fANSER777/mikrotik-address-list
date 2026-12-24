@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NZ
-# Generated: 2026-12-24 10:51 UTC
+# Generated: 2026-12-24 16:52 UTC
 # Source: RIR delegated (5 registries)
-# Countries: NZ | Subnets: 1274 (was 1465, collapsed 191) | IPs: ~6,531,328
-# RIR data dates: afrinic=2026-12-24, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-23, ripencc=2026-12-23
+# Countries: NZ | Subnets: 1269 (was 1460, collapsed 191) | IPs: ~6,527,488
+# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-23
 #
 /ip firewall address-list
 remove [find where list=GEO_NZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -55,7 +55,6 @@ add address=45.112.60.0/22 list=GEO_NZ comment=NZ
 add address=45.113.8.0/22 list=GEO_NZ comment=NZ
 add address=45.117.36.0/22 list=GEO_NZ comment=NZ
 add address=45.118.188.0/22 list=GEO_NZ comment=NZ
-add address=45.119.100.0/22 list=GEO_NZ comment=NZ
 add address=45.120.116.0/22 list=GEO_NZ comment=NZ
 add address=45.123.208.0/22 list=GEO_NZ comment=NZ
 add address=45.125.168.0/22 list=GEO_NZ comment=NZ
@@ -96,7 +95,6 @@ add address=103.4.152.0/22 list=GEO_NZ comment=NZ
 add address=103.5.28.0/24 list=GEO_NZ comment=NZ
 add address=103.5.71.0/24 list=GEO_NZ comment=NZ
 add address=103.5.72.0/22 list=GEO_NZ comment=NZ
-add address=103.5.80.0/22 list=GEO_NZ comment=NZ
 add address=103.5.108.0/22 list=GEO_NZ comment=NZ
 add address=103.5.156.0/22 list=GEO_NZ comment=NZ
 add address=103.5.224.0/22 list=GEO_NZ comment=NZ
@@ -831,8 +829,6 @@ add address=202.14.142.0/24 list=GEO_NZ comment=NZ
 add address=202.14.167.0/24 list=GEO_NZ comment=NZ
 add address=202.14.168.0/24 list=GEO_NZ comment=NZ
 add address=202.14.216.0/23 list=GEO_NZ comment=NZ
-add address=202.14.252.0/23 list=GEO_NZ comment=NZ
-add address=202.14.254.0/24 list=GEO_NZ comment=NZ
 add address=202.20.0.0/21 list=GEO_NZ comment=NZ
 add address=202.20.32.0/19 list=GEO_NZ comment=NZ
 add address=202.20.65.0/24 list=GEO_NZ comment=NZ
@@ -942,7 +938,6 @@ add address=202.36.178.0/23 list=GEO_NZ comment=NZ
 add address=202.36.181.0/24 list=GEO_NZ comment=NZ
 add address=202.36.182.0/23 list=GEO_NZ comment=NZ
 add address=202.36.185.0/24 list=GEO_NZ comment=NZ
-add address=202.36.192.0/22 list=GEO_NZ comment=NZ
 add address=202.36.197.0/24 list=GEO_NZ comment=NZ
 add address=202.36.199.0/24 list=GEO_NZ comment=NZ
 add address=202.36.202.0/24 list=GEO_NZ comment=NZ

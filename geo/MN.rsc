@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — MN
-# Generated: 2026-12-24 10:51 UTC
+# Generated: 2026-12-24 16:52 UTC
 # Source: RIR delegated (5 registries)
-# Countries: MN | Subnets: 135 (was 138, collapsed 3) | IPs: ~180,992
-# RIR data dates: afrinic=2026-12-24, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-23, ripencc=2026-12-23
+# Countries: MN | Subnets: 135 (was 138, collapsed 3) | IPs: ~180,736
+# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-23
 #
 /ip firewall address-list
 remove [find where list=GEO_MN and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -126,7 +126,7 @@ add address=202.131.0.0/21 list=GEO_MN comment=MN
 add address=202.131.224.0/19 list=GEO_MN comment=MN
 add address=202.133.76.0/23 list=GEO_MN comment=MN
 add address=202.170.64.0/21 list=GEO_MN comment=MN
-add address=202.170.72.0/23 list=GEO_MN comment=MN
+add address=202.170.72.0/24 list=GEO_MN comment=MN
 add address=202.170.76.0/22 list=GEO_MN comment=MN
 add address=202.179.0.0/19 list=GEO_MN comment=MN
 add address=202.180.216.0/21 list=GEO_MN comment=MN
