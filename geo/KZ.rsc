@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — KZ
-# Generated: 2026-12-23 16:47 UTC
+# Generated: 2026-12-24 04:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: KZ | Subnets: 622 (was 707, collapsed 85) | IPs: ~3,403,520
-# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-22, ripencc=2026-12-22
+# Countries: KZ | Subnets: 623 (was 708, collapsed 85) | IPs: ~3,403,776
+# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-23, ripencc=2026-12-23
 #
 /ip firewall address-list
 remove [find where list=GEO_KZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -314,6 +314,7 @@ add address=111.88.140.0/22 list=GEO_KZ comment=KZ
 add address=128.127.96.0/21 list=GEO_KZ comment=KZ
 add address=130.193.6.0/24 list=GEO_KZ comment=KZ
 add address=132.243.189.0/24 list=GEO_KZ comment=KZ
+add address=136.148.179.0/24 list=GEO_KZ comment=KZ
 add address=141.133.134.0/23 list=GEO_KZ comment=KZ
 add address=141.133.142.0/23 list=GEO_KZ comment=KZ
 add address=141.133.144.0/22 list=GEO_KZ comment=KZ

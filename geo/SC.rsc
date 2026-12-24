@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SC
-# Generated: 2026-12-23 16:47 UTC
+# Generated: 2026-12-24 04:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: SC | Subnets: 809 (was 892, collapsed 83) | IPs: ~9,036,032
-# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-22, ripencc=2026-12-22
+# Countries: SC | Subnets: 811 (was 894, collapsed 83) | IPs: ~9,035,520
+# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-23, ripencc=2026-12-23
 #
 /ip firewall address-list
 remove [find where list=GEO_SC and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -427,7 +427,9 @@ add address=149.3.170.0/24 list=GEO_SC comment=SC
 add address=149.170.146.0/24 list=GEO_SC comment=SC
 add address=151.237.176.0/20 list=GEO_SC comment=SC
 add address=152.89.198.0/23 list=GEO_SC comment=SC
-add address=152.228.96.0/20 list=GEO_SC comment=SC
+add address=152.228.96.0/21 list=GEO_SC comment=SC
+add address=152.228.104.0/22 list=GEO_SC comment=SC
+add address=152.228.108.0/23 list=GEO_SC comment=SC
 add address=152.234.160.0/20 list=GEO_SC comment=SC
 add address=153.80.0.0/17 list=GEO_SC comment=SC
 add address=153.80.128.0/19 list=GEO_SC comment=SC

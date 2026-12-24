@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — DE
-# Generated: 2026-12-23 16:47 UTC
+# Generated: 2026-12-24 04:49 UTC
 # Source: RIR delegated (5 registries)
-# Countries: DE | Subnets: 8762 (was 11113, collapsed 2351) | IPs: ~126,642,752
-# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-22, ripencc=2026-12-22
+# Countries: DE | Subnets: 8763 (was 11116, collapsed 2353) | IPs: ~126,644,032
+# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-23, ripencc=2026-12-23
 #
 /ip firewall address-list
 remove [find where list=GEO_DE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -48,7 +48,7 @@ add address=2.152.64.0/23 list=GEO_DE comment=DE
 add address=2.152.74.0/24 list=GEO_DE comment=DE
 add address=2.152.79.0/24 list=GEO_DE comment=DE
 add address=2.152.94.0/23 list=GEO_DE comment=DE
-add address=2.152.100.0/23 list=GEO_DE comment=DE
+add address=2.152.100.0/22 list=GEO_DE comment=DE
 add address=2.160.0.0/12 list=GEO_DE comment=DE
 add address=2.200.0.0/13 list=GEO_DE comment=DE
 add address=2.208.0.0/13 list=GEO_DE comment=DE
@@ -2483,6 +2483,7 @@ add address=93.113.205.0/24 list=GEO_DE comment=DE
 add address=93.113.208.0/22 list=GEO_DE comment=DE
 add address=93.114.60.0/22 list=GEO_DE comment=DE
 add address=93.115.33.0/24 list=GEO_DE comment=DE
+add address=93.115.54.0/23 list=GEO_DE comment=DE
 add address=93.115.248.0/22 list=GEO_DE comment=DE
 add address=93.118.0.0/19 list=GEO_DE comment=DE
 add address=93.119.240.0/20 list=GEO_DE comment=DE
@@ -2949,7 +2950,7 @@ add address=135.132.144.0/20 list=GEO_DE comment=DE
 add address=135.181.0.0/16 list=GEO_DE comment=DE
 add address=136.148.160.0/22 list=GEO_DE comment=DE
 add address=136.148.168.0/22 list=GEO_DE comment=DE
-add address=136.148.176.0/24 list=GEO_DE comment=DE
+add address=136.148.176.0/23 list=GEO_DE comment=DE
 add address=136.157.0.0/16 list=GEO_DE comment=DE
 add address=136.172.0.0/16 list=GEO_DE comment=DE
 add address=136.199.0.0/16 list=GEO_DE comment=DE

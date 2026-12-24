@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — RU
-# Generated: 2026-12-23 16:47 UTC
+# Generated: 2026-12-24 04:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: RU | Subnets: 8709 (was 11542, collapsed 2833) | IPs: ~45,338,432
-# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-22, ripencc=2026-12-22
+# Countries: RU | Subnets: 8710 (was 11548, collapsed 2838) | IPs: ~45,349,696
+# RIR data dates: afrinic=2026-12-23, apnic=2026-12-23, arin=2026-12-23, lacnic=2026-12-23, ripencc=2026-12-23
 #
 /ip firewall address-list
 remove [find where list=GEO_RU and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -3958,7 +3958,7 @@ add address=94.158.220.0/23 list=GEO_RU comment=RU
 add address=94.158.222.0/24 list=GEO_RU comment=RU
 add address=94.159.0.0/17 list=GEO_RU comment=RU
 add address=94.180.0.0/15 list=GEO_RU comment=RU
-add address=94.187.192.0/20 list=GEO_RU comment=RU
+add address=94.187.192.0/19 list=GEO_RU comment=RU
 add address=94.188.0.0/17 list=GEO_RU comment=RU
 add address=94.190.0.0/17 list=GEO_RU comment=RU
 add address=94.198.0.0/21 list=GEO_RU comment=RU
@@ -4374,6 +4374,7 @@ add address=109.238.240.0/20 list=GEO_RU comment=RU
 add address=109.239.208.0/20 list=GEO_RU comment=RU
 add address=109.252.0.0/16 list=GEO_RU comment=RU
 add address=109.254.0.0/16 list=GEO_RU comment=RU
+add address=111.88.72.0/23 list=GEO_RU comment=RU
 add address=111.88.78.0/24 list=GEO_RU comment=RU
 add address=111.88.80.0/21 list=GEO_RU comment=RU
 add address=111.88.96.0/19 list=GEO_RU comment=RU
@@ -4454,8 +4455,7 @@ add address=137.22.144.0/21 list=GEO_RU comment=RU
 add address=137.22.153.0/24 list=GEO_RU comment=RU
 add address=137.22.154.0/23 list=GEO_RU comment=RU
 add address=137.22.156.0/22 list=GEO_RU comment=RU
-add address=137.44.128.0/19 list=GEO_RU comment=RU
-add address=137.44.160.0/21 list=GEO_RU comment=RU
+add address=137.44.128.0/18 list=GEO_RU comment=RU
 add address=137.44.192.0/20 list=GEO_RU comment=RU
 add address=137.44.208.0/21 list=GEO_RU comment=RU
 add address=137.44.228.0/22 list=GEO_RU comment=RU
@@ -4572,6 +4572,7 @@ add address=152.89.108.0/22 list=GEO_RU comment=RU
 add address=152.89.132.0/22 list=GEO_RU comment=RU
 add address=152.89.196.0/24 list=GEO_RU comment=RU
 add address=152.89.216.0/22 list=GEO_RU comment=RU
+add address=152.228.110.0/23 list=GEO_RU comment=RU
 add address=152.228.112.0/20 list=GEO_RU comment=RU
 add address=153.51.32.0/19 list=GEO_RU comment=RU
 add address=153.51.64.0/18 list=GEO_RU comment=RU
