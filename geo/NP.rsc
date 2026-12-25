@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NP
-# Generated: 2026-12-25 04:56 UTC
+# Generated: 2026-12-25 10:57 UTC
 # Source: RIR delegated (5 registries)
 # Countries: NP | Subnets: 276 (was 288, collapsed 12) | IPs: ~587,776
-# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-24
+# RIR data dates: afrinic=2026-12-25, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-24
 #
 /ip firewall address-list
 remove [find where list=GEO_NP and (comment~"^PANEL-TEMP-GEO:")=false]
