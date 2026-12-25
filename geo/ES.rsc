@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ES
-# Generated: 2026-12-24 16:52 UTC
+# Generated: 2026-12-25 04:56 UTC
 # Source: RIR delegated (5 registries)
-# Countries: ES | Subnets: 3445 (was 3805, collapsed 360) | IPs: ~31,901,056
-# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-23
+# Countries: ES | Subnets: 3444 (was 3804, collapsed 360) | IPs: ~31,899,008
+# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-24
 #
 /ip firewall address-list
 remove [find where list=GEO_ES and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -36,7 +36,6 @@ add address=2.152.75.0/24 list=GEO_ES comment=ES
 add address=2.152.112.0/20 list=GEO_ES comment=ES
 add address=2.152.160.0/20 list=GEO_ES comment=ES
 add address=2.152.182.0/23 list=GEO_ES comment=ES
-add address=2.152.188.0/22 list=GEO_ES comment=ES
 add address=2.152.192.0/21 list=GEO_ES comment=ES
 add address=2.152.204.0/22 list=GEO_ES comment=ES
 add address=2.152.208.0/24 list=GEO_ES comment=ES
@@ -614,7 +613,7 @@ add address=80.224.191.0/24 list=GEO_ES comment=ES
 add address=80.224.192.0/20 list=GEO_ES comment=ES
 add address=80.224.208.0/21 list=GEO_ES comment=ES
 add address=80.224.220.0/22 list=GEO_ES comment=ES
-add address=80.224.224.0/21 list=GEO_ES comment=ES
+add address=80.224.228.0/22 list=GEO_ES comment=ES
 add address=80.224.232.0/22 list=GEO_ES comment=ES
 add address=80.224.239.0/24 list=GEO_ES comment=ES
 add address=80.224.240.0/21 list=GEO_ES comment=ES

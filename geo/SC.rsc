@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — SC
-# Generated: 2026-12-24 16:52 UTC
+# Generated: 2026-12-25 04:56 UTC
 # Source: RIR delegated (5 registries)
-# Countries: SC | Subnets: 811 (was 894, collapsed 83) | IPs: ~9,035,520
-# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-23
+# Countries: SC | Subnets: 812 (was 895, collapsed 83) | IPs: ~9,035,008
+# RIR data dates: afrinic=2026-12-24, apnic=2026-12-24, arin=2026-12-24, lacnic=2026-12-23, ripencc=2026-12-24
 #
 /ip firewall address-list
 remove [find where list=GEO_SC and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -429,14 +429,15 @@ add address=151.237.176.0/20 list=GEO_SC comment=SC
 add address=152.89.198.0/23 list=GEO_SC comment=SC
 add address=152.228.96.0/21 list=GEO_SC comment=SC
 add address=152.228.104.0/22 list=GEO_SC comment=SC
-add address=152.228.108.0/23 list=GEO_SC comment=SC
+add address=152.228.108.0/24 list=GEO_SC comment=SC
 add address=152.234.160.0/20 list=GEO_SC comment=SC
 add address=153.80.0.0/17 list=GEO_SC comment=SC
 add address=153.80.128.0/19 list=GEO_SC comment=SC
 add address=153.80.160.0/23 list=GEO_SC comment=SC
 add address=153.80.162.0/24 list=GEO_SC comment=SC
 add address=153.80.164.0/22 list=GEO_SC comment=SC
-add address=153.80.168.0/22 list=GEO_SC comment=SC
+add address=153.80.168.0/23 list=GEO_SC comment=SC
+add address=153.80.170.0/24 list=GEO_SC comment=SC
 add address=154.70.160.0/19 list=GEO_SC comment=SC
 add address=154.73.48.0/22 list=GEO_SC comment=SC
 add address=154.80.0.0/12 list=GEO_SC comment=SC
