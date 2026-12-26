@@ -1,5 +1,5 @@
 # AI TOOLS address list — OpenAI + Claude + Grok + Cursor
-# Generated: 2026-12-16 16:12
+# Generated: 2026-12-26 14:03
 # Sources: openai.com/chatgpt-user.json, live OpenAI DNS, docs.claude.com, xAI/Grok and Cursor DNS
 # Note: Google Gemini IPs are included in Google list (/rsc/google.rsc)
 # Subnets: 365 (OpenAI: 364, Claude: 1) | OpenAI DNS /32: 98 | Grok: 6 DNS /32 + 9 FQDN | Cursor: 951 DNS /32 + 15 FQDN
@@ -760,8 +760,8 @@ add address=34.202.115.118/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.203.148.79/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.204.57.95/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=34.204.66.17/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
-add address=34.205.197.108/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
-add address=34.206.11.52/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
+add address=34.205.197.108/32 list=AI_TOOLS comment=Cursor-DNS
+add address=34.206.11.52/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.206.44.189/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.206.135.75/32 list=AI_TOOLS comment=Cursor-DNS
 add address=34.206.158.236/32 list=AI_TOOLS comment=Cursor-DNS
@@ -1388,8 +1388,8 @@ add address=104.18.2.46/32 list=AI_TOOLS comment=Cursor-DNS-cursor-cdn.com
 add address=104.18.3.46/32 list=AI_TOOLS comment=Cursor-DNS-cursor-cdn.com
 add address=104.18.16.128/32 list=AI_TOOLS comment=Cursor-DNS-downloads.cursor.com
 add address=104.18.17.128/32 list=AI_TOOLS comment=Cursor-DNS-downloads.cursor.com
-add address=104.18.18.125/32 list=AI_TOOLS comment=Cursor-DNS-api3.cursor.sh
-add address=104.18.19.125/32 list=AI_TOOLS comment=Cursor-DNS-api3.cursor.sh
+add address=104.18.18.125/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
+add address=104.18.19.125/32 list=AI_TOOLS comment=Cursor-DNS-api2.cursor.sh
 add address=104.18.38.202/32 list=AI_TOOLS comment=Cursor-DNS-authenticate.cursor.sh
 add address=104.20.38.66/32 list=AI_TOOLS comment=Cursor-DNS-marketplace.cursorapi.com
 add address=104.21.77.42/32 list=AI_TOOLS comment=Cursor-DNS-marketplace.cursorapi.com
