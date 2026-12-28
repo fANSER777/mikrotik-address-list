@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — MX
-# Generated: 2026-12-28 11:17 UTC
+# Generated: 2026-12-28 14:32 UTC
 # Source: RIR delegated (5 registries)
 # Countries: MX | Subnets: 811 (was 1404, collapsed 593) | IPs: ~28,969,216
-# RIR data dates: afrinic=2026-12-28, apnic=2026-12-26, arin=2026-12-27, lacnic=2026-12-23, ripencc=2026-12-27
+# RIR data dates: afrinic=2026-12-28, apnic=2026-12-26, arin=2026-12-28, lacnic=2026-12-23, ripencc=2026-12-27
 #
 /ip firewall address-list
 remove [find where list=GEO_MX and (comment~"^PANEL-TEMP-GEO:")=false]
