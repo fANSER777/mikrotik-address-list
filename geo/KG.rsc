@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — KG
-# Generated: 2026-12-28 20:33 UTC
+# Generated: 2026-12-29 02:42 UTC
 # Source: RIR delegated (5 registries)
-# Countries: KG | Subnets: 118 (was 128, collapsed 10) | IPs: ~292,608
-# RIR data dates: afrinic=2026-12-28, apnic=2026-12-28, arin=2026-12-28, lacnic=2026-12-23, ripencc=2026-12-27
+# Countries: KG | Subnets: 119 (was 129, collapsed 10) | IPs: ~293,120
+# RIR data dates: afrinic=2026-12-28, apnic=2026-12-28, arin=2026-12-28, lacnic=2026-12-23, ripencc=2026-12-28
 #
 /ip firewall address-list
 remove [find where list=GEO_KG and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -49,6 +49,7 @@ add address=95.215.244.0/22 list=GEO_KG comment=KG
 add address=109.71.224.0/21 list=GEO_KG comment=KG
 add address=109.201.160.0/19 list=GEO_KG comment=KG
 add address=131.222.133.0/24 list=GEO_KG comment=KG
+add address=131.222.246.0/23 list=GEO_KG comment=KG
 add address=139.28.28.0/22 list=GEO_KG comment=KG
 add address=141.133.155.0/24 list=GEO_KG comment=KG
 add address=146.19.220.0/24 list=GEO_KG comment=KG
