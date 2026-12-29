@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — KE
-# Generated: 2026-12-29 02:42 UTC
+# Generated: 2026-12-29 08:43 UTC
 # Source: RIR delegated (5 registries)
-# Countries: KE | Subnets: 386 (was 414, collapsed 28) | IPs: ~6,271,488
-# RIR data dates: afrinic=2026-12-28, apnic=2026-12-28, arin=2026-12-28, lacnic=2026-12-23, ripencc=2026-12-28
+# Countries: KE | Subnets: 386 (was 415, collapsed 29) | IPs: ~6,271,744
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-28, arin=2026-12-28, lacnic=2026-12-28, ripencc=2026-12-28
 #
 /ip firewall address-list
 remove [find where list=GEO_KE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -64,7 +64,7 @@ add address=102.164.56.0/21 list=GEO_KE comment=KE
 add address=102.166.0.0/15 list=GEO_KE comment=KE
 add address=102.176.180.0/22 list=GEO_KE comment=KE
 add address=102.200.8.0/22 list=GEO_KE comment=KE
-add address=102.200.12.0/24 list=GEO_KE comment=KE
+add address=102.200.12.0/23 list=GEO_KE comment=KE
 add address=102.200.14.0/24 list=GEO_KE comment=KE
 add address=102.200.92.0/22 list=GEO_KE comment=KE
 add address=102.200.108.0/22 list=GEO_KE comment=KE
