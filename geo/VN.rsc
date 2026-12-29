@@ -1,13 +1,14 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — VN
-# Generated: 2026-12-29 14:46 UTC
+# Generated: 2026-12-29 20:48 UTC
 # Source: RIR delegated (5 registries)
-# Countries: VN | Subnets: 1275 (was 1671, collapsed 396) | IPs: ~16,505,600
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-28, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: VN | Subnets: 1274 (was 1670, collapsed 396) | IPs: ~16,508,672
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
 #
 /ip firewall address-list
 remove [find where list=GEO_VN and (comment~"^PANEL-TEMP-GEO:")=false]
 add address=1.52.0.0/14 list=GEO_VN comment=VN
+add address=2.152.112.0/20 list=GEO_VN comment=VN
 add address=14.0.16.0/20 list=GEO_VN comment=VN
 add address=14.160.0.0/11 list=GEO_VN comment=VN
 add address=14.224.0.0/11 list=GEO_VN comment=VN
@@ -1011,7 +1012,6 @@ add address=160.30.200.0/23 list=GEO_VN comment=VN
 add address=160.30.204.0/23 list=GEO_VN comment=VN
 add address=160.30.252.0/22 list=GEO_VN comment=VN
 add address=160.187.0.0/22 list=GEO_VN comment=VN
-add address=160.187.10.0/23 list=GEO_VN comment=VN
 add address=160.187.38.0/23 list=GEO_VN comment=VN
 add address=160.187.58.0/23 list=GEO_VN comment=VN
 add address=160.187.74.0/23 list=GEO_VN comment=VN
@@ -1019,7 +1019,6 @@ add address=160.187.84.0/23 list=GEO_VN comment=VN
 add address=160.187.88.0/22 list=GEO_VN comment=VN
 add address=160.187.94.0/24 list=GEO_VN comment=VN
 add address=160.187.104.0/23 list=GEO_VN comment=VN
-add address=160.187.114.0/23 list=GEO_VN comment=VN
 add address=160.187.120.0/22 list=GEO_VN comment=VN
 add address=160.187.146.0/23 list=GEO_VN comment=VN
 add address=160.187.148.0/23 list=GEO_VN comment=VN

@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — DK
-# Generated: 2026-12-29 14:46 UTC
+# Generated: 2026-12-29 20:48 UTC
 # Source: RIR delegated (5 registries)
 # Countries: DK | Subnets: 1296 (was 1581, collapsed 285) | IPs: ~12,007,712
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-28, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
 #
 /ip firewall address-list
 remove [find where list=GEO_DK and (comment~"^PANEL-TEMP-GEO:")=false]

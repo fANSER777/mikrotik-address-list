@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — IN
-# Generated: 2026-12-29 14:46 UTC
+# Generated: 2026-12-29 20:48 UTC
 # Source: RIR delegated (5 registries)
-# Countries: IN | Subnets: 7261 (was 9370, collapsed 2109) | IPs: ~42,052,608
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-28, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: IN | Subnets: 7263 (was 9370, collapsed 2107) | IPs: ~42,052,864
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
 #
 /ip firewall address-list
 remove [find where list=GEO_IN and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -5299,7 +5299,8 @@ add address=103.252.192.0/23 list=GEO_IN comment=IN
 add address=103.252.212.0/22 list=GEO_IN comment=IN
 add address=103.252.216.0/21 list=GEO_IN comment=IN
 add address=103.252.236.0/22 list=GEO_IN comment=IN
-add address=103.252.240.0/22 list=GEO_IN comment=IN
+add address=103.252.240.0/23 list=GEO_IN comment=IN
+add address=103.252.242.0/24 list=GEO_IN comment=IN
 add address=103.252.245.0/24 list=GEO_IN comment=IN
 add address=103.253.28.0/22 list=GEO_IN comment=IN
 add address=103.253.32.0/22 list=GEO_IN comment=IN
@@ -5719,6 +5720,7 @@ add address=141.229.214.0/23 list=GEO_IN comment=IN
 add address=141.229.224.0/23 list=GEO_IN comment=IN
 add address=141.229.238.0/23 list=GEO_IN comment=IN
 add address=141.229.240.0/23 list=GEO_IN comment=IN
+add address=141.229.252.0/23 list=GEO_IN comment=IN
 add address=142.79.224.0/19 list=GEO_IN comment=IN
 add address=144.16.0.0/16 list=GEO_IN comment=IN
 add address=144.36.70.0/23 list=GEO_IN comment=IN
