@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CD
-# Generated: 2026-12-30 02:50 UTC
+# Generated: 2026-12-30 08:08 UTC
 # Source: RIR delegated (5 registries)
-# Countries: CD | Subnets: 82 (was 83, collapsed 1) | IPs: ~177,664
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-29
+# Countries: CD | Subnets: 83 (was 84, collapsed 1) | IPs: ~178,688
+# RIR data dates: afrinic=2026-12-30, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-29, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_CD and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -28,6 +28,7 @@ add address=102.67.60.0/22 list=GEO_CD comment=CD
 add address=102.68.56.0/21 list=GEO_CD comment=CD
 add address=102.68.152.0/22 list=GEO_CD comment=CD
 add address=102.135.176.0/21 list=GEO_CD comment=CD
+add address=102.200.64.0/22 list=GEO_CD comment=CD
 add address=102.201.4.0/22 list=GEO_CD comment=CD
 add address=102.202.248.0/22 list=GEO_CD comment=CD
 add address=102.203.4.0/22 list=GEO_CD comment=CD
