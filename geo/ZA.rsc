@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ZA
-# Generated: 2026-12-30 14:10 UTC
+# Generated: 2026-12-30 20:11 UTC
 # Source: RIR delegated (5 registries)
 # Countries: ZA | Subnets: 1605 (was 2232, collapsed 627) | IPs: ~27,189,760
-# RIR data dates: afrinic=2026-12-30, apnic=2026-12-29, arin=2026-12-30, lacnic=2026-12-29, ripencc=2026-12-29
+# RIR data dates: afrinic=2026-12-30, apnic=2026-12-30, arin=2026-12-30, lacnic=2026-12-29, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_ZA and (comment~"^PANEL-TEMP-GEO:")=false]

@@ -1,7 +1,7 @@
 # META IPv4 address list
-# Generated: 2026-12-29 11:43
+# Generated: 2026-12-30 23:11
 # Source: RIPE Stat API — ASN AS32934, AS63293
-# Subnets: 329 | IPs: ~576,256
+# Subnets: 328 | IPs: ~576,000
 #
 # MikroTik usage:
 #   /tool fetch url="http://YOUR_PANEL/rsc/meta.rsc"
@@ -250,7 +250,6 @@ add address=157.240.0.0/17 list=META
 add address=157.240.0.0/24 list=META
 add address=157.240.5.0/24 list=META
 add address=157.240.8.0/24 list=META
-add address=157.240.9.0/24 list=META
 add address=157.240.11.0/24 list=META
 add address=157.240.13.0/24 list=META
 add address=157.240.14.0/24 list=META
