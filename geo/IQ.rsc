@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — IQ
-# Generated: 2026-12-29 20:48 UTC
+# Generated: 2026-12-30 02:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: IQ | Subnets: 288 (was 345, collapsed 57) | IPs: ~453,184
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: IQ | Subnets: 289 (was 346, collapsed 57) | IPs: ~454,208
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_IQ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -113,6 +113,7 @@ add address=144.86.228.0/22 list=GEO_IQ comment=IQ
 add address=150.251.112.0/22 list=GEO_IQ comment=IQ
 add address=150.251.176.0/20 list=GEO_IQ comment=IQ
 add address=151.236.160.0/19 list=GEO_IQ comment=IQ
+add address=152.89.40.0/22 list=GEO_IQ comment=IQ
 add address=159.255.160.0/21 list=GEO_IQ comment=IQ
 add address=164.138.232.0/21 list=GEO_IQ comment=IQ
 add address=167.160.5.0/24 list=GEO_IQ comment=IQ

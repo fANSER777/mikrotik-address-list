@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ME
-# Generated: 2026-12-29 20:48 UTC
+# Generated: 2026-12-30 02:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: ME | Subnets: 41 (was 41, collapsed 0) | IPs: ~192,000
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: ME | Subnets: 40 (was 40, collapsed 0) | IPs: ~190,976
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_ME and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -13,7 +13,6 @@ add address=37.122.160.0/19 list=GEO_ME comment=ME
 add address=46.33.192.0/19 list=GEO_ME comment=ME
 add address=46.161.64.0/18 list=GEO_ME comment=ME
 add address=62.4.32.0/19 list=GEO_ME comment=ME
-add address=77.91.80.0/22 list=GEO_ME comment=ME
 add address=77.222.0.0/19 list=GEO_ME comment=ME
 add address=78.155.32.0/19 list=GEO_ME comment=ME
 add address=79.140.144.0/20 list=GEO_ME comment=ME

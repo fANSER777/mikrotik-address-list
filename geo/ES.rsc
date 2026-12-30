@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — ES
-# Generated: 2026-12-29 20:48 UTC
+# Generated: 2026-12-30 02:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: ES | Subnets: 3444 (was 3804, collapsed 360) | IPs: ~31,899,008
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: ES | Subnets: 3441 (was 3801, collapsed 360) | IPs: ~31,893,376
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_ES and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -33,7 +33,6 @@ add address=2.152.47.0/24 list=GEO_ES comment=ES
 add address=2.152.48.0/21 list=GEO_ES comment=ES
 add address=2.152.56.0/23 list=GEO_ES comment=ES
 add address=2.152.75.0/24 list=GEO_ES comment=ES
-add address=2.152.112.0/20 list=GEO_ES comment=ES
 add address=2.152.160.0/20 list=GEO_ES comment=ES
 add address=2.152.182.0/23 list=GEO_ES comment=ES
 add address=2.152.192.0/21 list=GEO_ES comment=ES
@@ -535,6 +534,7 @@ add address=77.241.168.0/21 list=GEO_ES comment=ES
 add address=77.243.192.0/20 list=GEO_ES comment=ES
 add address=77.246.176.0/20 list=GEO_ES comment=ES
 add address=77.247.120.0/22 list=GEO_ES comment=ES
+add address=77.247.193.0/24 list=GEO_ES comment=ES
 add address=78.24.136.0/21 list=GEO_ES comment=ES
 add address=78.30.0.0/18 list=GEO_ES comment=ES
 add address=78.31.165.0/24 list=GEO_ES comment=ES
@@ -601,7 +601,6 @@ add address=80.224.128.0/20 list=GEO_ES comment=ES
 add address=80.224.144.0/22 list=GEO_ES comment=ES
 add address=80.224.148.0/23 list=GEO_ES comment=ES
 add address=80.224.151.0/24 list=GEO_ES comment=ES
-add address=80.224.152.0/22 list=GEO_ES comment=ES
 add address=80.224.160.0/21 list=GEO_ES comment=ES
 add address=80.224.168.0/23 list=GEO_ES comment=ES
 add address=80.224.170.0/24 list=GEO_ES comment=ES
@@ -734,8 +733,6 @@ add address=85.137.82.0/23 list=GEO_ES comment=ES
 add address=85.137.180.0/24 list=GEO_ES comment=ES
 add address=85.152.0.0/16 list=GEO_ES comment=ES
 add address=85.155.7.0/24 list=GEO_ES comment=ES
-add address=85.155.9.0/24 list=GEO_ES comment=ES
-add address=85.155.10.0/23 list=GEO_ES comment=ES
 add address=85.155.12.0/23 list=GEO_ES comment=ES
 add address=85.155.216.0/22 list=GEO_ES comment=ES
 add address=85.155.252.0/22 list=GEO_ES comment=ES

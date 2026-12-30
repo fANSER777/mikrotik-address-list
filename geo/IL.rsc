@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — IL
-# Generated: 2026-12-29 20:48 UTC
+# Generated: 2026-12-30 02:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: IL | Subnets: 782 (was 1068, collapsed 286) | IPs: ~8,067,648
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: IL | Subnets: 784 (was 1070, collapsed 286) | IPs: ~8,068,928
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_IL and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -114,6 +114,7 @@ add address=80.47.208.0/20 list=GEO_IL comment=IL
 add address=80.70.128.0/20 list=GEO_IL comment=IL
 add address=80.74.96.0/19 list=GEO_IL comment=IL
 add address=80.178.0.0/15 list=GEO_IL comment=IL
+add address=80.224.152.0/22 list=GEO_IL comment=IL
 add address=80.230.0.0/16 list=GEO_IL comment=IL
 add address=80.240.98.0/23 list=GEO_IL comment=IL
 add address=80.240.116.0/22 list=GEO_IL comment=IL
@@ -716,6 +717,7 @@ add address=195.245.108.0/23 list=GEO_IL comment=IL
 add address=195.246.196.0/24 list=GEO_IL comment=IL
 add address=195.250.33.0/24 list=GEO_IL comment=IL
 add address=198.49.162.0/24 list=GEO_IL comment=IL
+add address=198.91.34.0/24 list=GEO_IL comment=IL
 add address=198.99.230.0/24 list=GEO_IL comment=IL
 add address=198.202.22.0/24 list=GEO_IL comment=IL
 add address=199.101.112.0/22 list=GEO_IL comment=IL

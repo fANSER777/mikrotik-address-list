@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — IE
-# Generated: 2026-12-29 20:48 UTC
+# Generated: 2026-12-30 02:50 UTC
 # Source: RIR delegated (5 registries)
-# Countries: IE | Subnets: 724 (was 764, collapsed 40) | IPs: ~9,996,352
-# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-28
+# Countries: IE | Subnets: 723 (was 762, collapsed 39) | IPs: ~9,990,208
+# RIR data dates: afrinic=2026-12-29, apnic=2026-12-29, arin=2026-12-29, lacnic=2026-12-28, ripencc=2026-12-29
 #
 /ip firewall address-list
 remove [find where list=GEO_IE and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -61,7 +61,6 @@ add address=45.158.112.0/22 list=GEO_IE comment=IE
 add address=45.158.144.0/22 list=GEO_IE comment=IE
 add address=45.158.176.0/22 list=GEO_IE comment=IE
 add address=46.7.0.0/16 list=GEO_IE comment=IE
-add address=46.17.32.0/21 list=GEO_IE comment=IE
 add address=46.19.208.0/21 list=GEO_IE comment=IE
 add address=46.22.128.0/20 list=GEO_IE comment=IE
 add address=46.51.128.0/17 list=GEO_IE comment=IE
@@ -144,7 +143,7 @@ add address=79.143.192.0/20 list=GEO_IE comment=IE
 add address=79.170.240.0/21 list=GEO_IE comment=IE
 add address=79.171.72.0/21 list=GEO_IE comment=IE
 add address=80.79.15.0/24 list=GEO_IE comment=IE
-add address=80.93.0.0/19 list=GEO_IE comment=IE
+add address=80.93.16.0/20 list=GEO_IE comment=IE
 add address=80.173.176.0/20 list=GEO_IE comment=IE
 add address=80.190.0.0/22 list=GEO_IE comment=IE
 add address=80.233.0.0/17 list=GEO_IE comment=IE
