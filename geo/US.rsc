@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — US
-# Generated: 2026-12-31 02:12 UTC
+# Generated: 2026-12-31 08:15 UTC
 # Source: RIR delegated (5 registries)
 # Countries: US | Subnets: 30324 (was 71066, collapsed 40742) | IPs: ~1,607,074,464
-# RIR data dates: afrinic=2026-12-30, apnic=2026-12-30, arin=2026-12-30, lacnic=2026-12-29, ripencc=2026-12-30
+# RIR data dates: afrinic=2026-12-31, apnic=2026-12-30, arin=2026-12-30, lacnic=2026-12-30, ripencc=2026-12-30
 #
 /ip firewall address-list
 remove [find where list=GEO_US and (comment~"^PANEL-TEMP-GEO:")=false]
