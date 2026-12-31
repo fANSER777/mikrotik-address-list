@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — CL
-# Generated: 2026-12-30 20:11 UTC
+# Generated: 2026-12-31 02:12 UTC
 # Source: RIR delegated (5 registries)
 # Countries: CL | Subnets: 635 (was 819, collapsed 184) | IPs: ~9,570,560
-# RIR data dates: afrinic=2026-12-30, apnic=2026-12-30, arin=2026-12-30, lacnic=2026-12-29, ripencc=2026-12-29
+# RIR data dates: afrinic=2026-12-30, apnic=2026-12-30, arin=2026-12-30, lacnic=2026-12-29, ripencc=2026-12-30
 #
 /ip firewall address-list
 remove [find where list=GEO_CL and (comment~"^PANEL-TEMP-GEO:")=false]
