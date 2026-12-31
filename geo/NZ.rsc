@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — NZ
-# Generated: 2026-12-31 14:16 UTC
+# Generated: 2026-12-31 20:17 UTC
 # Source: RIR delegated (5 registries)
-# Countries: NZ | Subnets: 1269 (was 1460, collapsed 191) | IPs: ~6,527,488
-# RIR data dates: afrinic=2026-12-31, apnic=2026-12-30, arin=2026-12-31, lacnic=2026-12-30, ripencc=2026-12-30
+# Countries: NZ | Subnets: 1268 (was 1459, collapsed 191) | IPs: ~6,527,232
+# RIR data dates: afrinic=2026-12-31, apnic=2026-12-31, arin=2026-12-31, lacnic=2026-12-30, ripencc=2026-12-30
 #
 /ip firewall address-list
 remove [find where list=GEO_NZ and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -676,7 +676,6 @@ add address=160.30.182.0/23 list=GEO_NZ comment=NZ
 add address=160.30.240.0/23 list=GEO_NZ comment=NZ
 add address=160.187.154.0/23 list=GEO_NZ comment=NZ
 add address=160.187.184.0/23 list=GEO_NZ comment=NZ
-add address=160.187.214.0/24 list=GEO_NZ comment=NZ
 add address=160.187.216.0/23 list=GEO_NZ comment=NZ
 add address=160.191.68.0/23 list=GEO_NZ comment=NZ
 add address=160.191.196.0/23 list=GEO_NZ comment=NZ
