@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — GH
-# Generated: 2027-01-01 14:21 UTC
+# Generated: 2027-01-01 20:22 UTC
 # Source: RIR delegated (5 registries)
 # Countries: GH | Subnets: 155 (was 158, collapsed 3) | IPs: ~2,205,184
-# RIR data dates: afrinic=2027-01-01, apnic=2026-12-31, arin=2027-01-01, lacnic=2026-12-30, ripencc=2026-12-31
+# RIR data dates: afrinic=2027-01-01, apnic=2027-01-01, arin=2027-01-01, lacnic=2026-12-30, ripencc=2026-12-31
 #
 /ip firewall address-list
 remove [find where list=GEO_GH and (comment~"^PANEL-TEMP-GEO:")=false]

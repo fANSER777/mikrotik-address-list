@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — PH
-# Generated: 2027-01-01 14:21 UTC
+# Generated: 2027-01-01 20:22 UTC
 # Source: RIR delegated (5 registries)
-# Countries: PH | Subnets: 848 (was 927, collapsed 79) | IPs: ~6,276,928
-# RIR data dates: afrinic=2027-01-01, apnic=2026-12-31, arin=2027-01-01, lacnic=2026-12-30, ripencc=2026-12-31
+# Countries: PH | Subnets: 849 (was 928, collapsed 79) | IPs: ~6,277,440
+# RIR data dates: afrinic=2027-01-01, apnic=2027-01-01, arin=2027-01-01, lacnic=2026-12-30, ripencc=2026-12-31
 #
 /ip firewall address-list
 remove [find where list=GEO_PH and (comment~"^PANEL-TEMP-GEO:")=false]
@@ -536,6 +536,7 @@ add address=151.158.208.0/24 list=GEO_PH comment=PH
 add address=151.158.244.0/24 list=GEO_PH comment=PH
 add address=151.158.247.0/24 list=GEO_PH comment=PH
 add address=151.158.251.0/24 list=GEO_PH comment=PH
+add address=151.172.12.0/23 list=GEO_PH comment=PH
 add address=152.32.64.0/18 list=GEO_PH comment=PH
 add address=155.35.1.0/24 list=GEO_PH comment=PH
 add address=155.137.64.0/18 list=GEO_PH comment=PH
