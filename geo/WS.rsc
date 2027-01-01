@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — WS
-# Generated: 2027-01-01 02:18 UTC
+# Generated: 2027-01-01 08:20 UTC
 # Source: RIR delegated (5 registries)
 # Countries: WS | Subnets: 16 (was 16, collapsed 0) | IPs: ~19,968
-# RIR data dates: afrinic=2026-12-31, apnic=2026-12-31, arin=2026-12-31, lacnic=2026-12-30, ripencc=2026-12-31
+# RIR data dates: afrinic=2027-01-01, apnic=2026-12-31, arin=2026-12-31, lacnic=2026-12-30, ripencc=2026-12-31
 #
 /ip firewall address-list
 remove [find where list=GEO_WS and (comment~"^PANEL-TEMP-GEO:")=false]
