@@ -1,9 +1,9 @@
 # Temporary GEO entries preserved v1
 # GeoIP address list — FK
-# Generated: 2027-01-01 08:19 UTC
+# Generated: 2027-01-01 14:21 UTC
 # Source: RIR delegated (5 registries)
 # Countries: FK | Subnets: 7 (was 11, collapsed 4) | IPs: ~7,168
-# RIR data dates: afrinic=2027-01-01, apnic=2026-12-31, arin=2026-12-31, lacnic=2026-12-30, ripencc=2026-12-31
+# RIR data dates: afrinic=2027-01-01, apnic=2026-12-31, arin=2027-01-01, lacnic=2026-12-30, ripencc=2026-12-31
 #
 /ip firewall address-list
 remove [find where list=GEO_FK and (comment~"^PANEL-TEMP-GEO:")=false]
